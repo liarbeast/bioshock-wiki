@@ -16,6 +16,7 @@ import json
 import os
 import pathlib
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -33,8 +34,12 @@ def call(**params):
     """Send one API request and return the answer, or stop on an error."""
     params.update(format="json", formatversion="2")
     data = urllib.parse.urlencode(params).encode()
-    with opener.open(API, data, timeout=60) as response:
-        answer = json.load(response)
+    try:
+        with opener.open(API, data, timeout=60) as response:
+            answer = json.load(response)
+    except urllib.error.HTTPError as error:
+        body = error.read().decode(errors="replace")[:600]
+        sys.exit(f"The wiki answered HTTP {error.code} ({error.headers.get('server')}):\n{body}")
     if "error" in answer:
         sys.exit(f"The wiki refused: {answer['error']['info']}")
     return answer
