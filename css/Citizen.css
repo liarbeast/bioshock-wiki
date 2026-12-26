@@ -32,6 +32,11 @@
 	--color-progressive--active: var( --bw-link-active );
 	--color-progressive--focus: var( --bw-link );
 	--border-color-progressive--focus: var( --bw-link );
+	/* Ticked boxes and other small fills: amber in both modes, so the white
+	   tick stays visible. Buttons set their own colours further down. */
+	--background-color-progressive: #8a5a00;
+	--background-color-progressive--hover: #a86e00;
+	--background-color-progressive--active: #6b4500;
 
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
@@ -173,6 +178,19 @@ h6 {
 	corner-shape: scoop;
 }
 
+/* Infoboxes. The colours are repeated here because the PortableInfobox
+   extension uses its own fixed near-black in dark mode, not the skin's. */
+.portable-infobox {
+	--pi-background: var( --color-surface-2 );
+	--pi-secondary-background: var( --color-surface-3 );
+	--pi-border-color: var( --border-color-base );
+	--bw-corner: var( --bw-scoop );
+	overflow: hidden;
+	border: 1px solid var( --border-color-base );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+}
+
 /* Browsers without corner-shape: cut the corners out with a mask instead,
    and redraw the border along each curve. */
 @supports not ( corner-shape: scoop ) {
@@ -185,7 +203,8 @@ h6 {
 	.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame,
 	.cdx-menu,
 	.oo-ui-menuSelectWidget,
-	.oo-ui-popupWidget-popup {
+	.oo-ui-popupWidget-popup,
+	.portable-infobox {
 		border-radius: 0;
 		background-image:
 			radial-gradient( circle at 0 0, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),

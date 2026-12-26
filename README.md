@@ -45,3 +45,7 @@ Links are the button yellow in dark mode and a dark amber in light mode, set by 
 ## Popups
 
 Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
+
+## Infoboxes
+
+Infoboxes use the skin's "surface 2" colour in both modes, with a thin border and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
