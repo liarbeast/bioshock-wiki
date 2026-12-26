@@ -37,3 +37,7 @@ Files used by the site design start with `Site-`, such as `Site-header.jpg`, `Si
 ## Buttons
 
 Main buttons are yellow pills with dark text, and secondary buttons are outlined pills. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because yellow is too faint on a light background.
+
+## Popups
+
+Menus, search, dialogs and notices have a solid background and small curved-in ("scooped") corners. The size is `--bw-scoop`, and `--bw-scoop-small` for small lists and the Log in and Log out buttons, both at the top of `Citizen.css`. Browsers that don't support the CSS property `corner-shape` get the same look from a mask.

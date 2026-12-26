@@ -26,6 +26,12 @@
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
 
+	/* Popups: solid instead of see-through, with small curved-in corners */
+	--opacity-glass: 1 !important;
+	--backdrop-filter-frosted-glass: none !important;
+	--bw-scoop: 10px;
+	--bw-scoop-small: 6px;
+
 	/* Background colour: hue 0-360, kept separate from the link colour */
 	--bw-background-hue: 215;
 	--color-surface-0: oklch( var( --color-surface-0-oklch__l ) var( --color-surface-0-oklch__c ) var( --bw-background-hue ) );
@@ -126,6 +132,73 @@ h6 {
 .citizen-dropdown {
 	--background-color-button-quiet--hover: var( --bw-hover );
 	--background-color-button-quiet--active: var( --bw-active );
+}
+
+/* Popups: scooped corners. Menus, search, dialogs, share and notices.
+   No shadow, because it would fill the scoops with black. */
+.citizen-menu__card,
+.citizen-command-palette,
+.citizen-share-dialog,
+.mw-notification,
+.mw-cookiewarning-container,
+.cdx-dialog,
+.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame {
+	--bw-corner: var( --bw-scoop );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+	box-shadow: none;
+}
+
+/* Smaller ones: lists under a field, help bubbles, and Log in / Log out */
+.cdx-menu,
+.oo-ui-menuSelectWidget,
+.oo-ui-popupWidget-popup,
+#pt-login a,
+#pt-login-private a,
+#pt-createaccount a,
+#pt-logout a {
+	--bw-corner: var( --bw-scoop-small );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+}
+
+/* Browsers without corner-shape: cut the corners out with a mask instead,
+   and redraw the border along each curve. Keep this list the same as the two above. */
+@supports not ( corner-shape: scoop ) {
+	.citizen-menu__card,
+	.citizen-command-palette,
+	.citizen-share-dialog,
+	.mw-notification,
+	.mw-cookiewarning-container,
+	.cdx-dialog,
+	.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame,
+	.cdx-menu,
+	.oo-ui-menuSelectWidget,
+	.oo-ui-popupWidget-popup,
+	#pt-login a,
+	#pt-login-private a,
+	#pt-createaccount a,
+	#pt-logout a {
+		--bw-cut: transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner );
+		--bw-line: var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px );
+		border-radius: 0;
+		background-image:
+			radial-gradient( circle at 0 0, var( --bw-line ) ),
+			radial-gradient( circle at 100% 0, var( --bw-line ) ),
+			radial-gradient( circle at 0 100%, var( --bw-line ) ),
+			radial-gradient( circle at 100% 100%, var( --bw-line ) );
+		background-origin: border-box;
+		-webkit-mask:
+			radial-gradient( circle at 0 0, var( --bw-cut ) ) 0 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 0, var( --bw-cut ) ) 100% 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 0 100%, var( --bw-cut ) ) 0 100% / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 100%, var( --bw-cut ) ) 100% 100% / 51% 51% no-repeat;
+		mask:
+			radial-gradient( circle at 0 0, var( --bw-cut ) ) 0 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 0, var( --bw-cut ) ) 100% 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 0 100%, var( --bw-cut ) ) 0 100% / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 100%, var( --bw-cut ) ) 100% 100% / 51% 51% no-repeat;
+	}
 }
 
 /* Header image: fades out into the background colour */
