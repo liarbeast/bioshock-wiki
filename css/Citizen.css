@@ -97,6 +97,22 @@ h6 {
 	font-family: var( --bw-font-heading );
 }
 
+/* Selected text: dark on gold in both modes, also in the editors */
+::selection,
+.ve-ce-attachedRootNode::selection,
+.ve-ce-attachedRootNode *::selection,
+.CodeMirror-line::selection,
+.CodeMirror-line > span::selection,
+.CodeMirror-line > span > span::selection {
+	color: var( --bw-button-text );
+	background-color: var( --bw-button );
+}
+
+/* The code editor draws its own highlight behind the text */
+div.cm-editor .cm-selectionBackground {
+	background-color: var( --bw-button ) !important;
+}
+
 /* Main buttons: soft gold. The wiki uses two button systems, cdx and oo-ui.
    Both read their look from variables, so only those are changed here. */
 .cdx-button--weight-primary.cdx-button--action-progressive,

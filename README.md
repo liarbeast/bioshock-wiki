@@ -12,7 +12,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 2. Test it on your personal styling page, `User:<name>/citizen.css`, which only you see.
 3. Merge it into `main`, then copy the whole file to its wiki page and save.
 
-`scripts/publish.py test` or `live` does the copying, using a [bot password](https://bioshock.miraheze.org/wiki/Special:BotPasswords) in `WIKI_BOT_USER` and `WIKI_BOT_PASSWORD`. It can't run on GitHub Actions, because Miraheze's Cloudflare check blocks GitHub's servers. It has not yet been run successfully from anywhere.
+The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
 
@@ -41,6 +41,10 @@ Main buttons are soft gold with dark text, and secondary buttons are outlined. T
 ## Links
 
 Links are the button gold in dark mode and a darker gold in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
+
+## Selected text
+
+Selected text is dark on the button gold in both modes.
 
 ## Popups
 
