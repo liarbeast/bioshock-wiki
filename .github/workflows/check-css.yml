@@ -1,0 +1,24 @@
+name: Check the CSS
+
+# Copying to the wiki can't run here: Miraheze's Cloudflare check
+# answers GitHub's servers with HTTP 403.
+
+on:
+  push:
+    branches:
+      - main
+      - 'claude/**'
+    paths:
+      - 'css/**'
+      - '.github/workflows/check-css.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: npx --yes csstree-validator css/Citizen.css

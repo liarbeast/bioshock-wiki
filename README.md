@@ -8,11 +8,11 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 
 ## Making changes
 
-1. Change the file here, in a pull request. Each push copies it to the bot owner's personal styling page, `User:<name>/citizen.css`, so only they see it.
-2. Test it on the wiki while logged in.
-3. Merge the pull request into `main`. The CSS is then copied to the public page, and the personal page is emptied.
+1. Change the file here, in a pull request.
+2. Test it on your personal styling page, `User:<name>/citizen.css`, which only you see.
+3. Merge it into `main`, then copy the whole file to its wiki page and save.
 
-The copying is done by `.github/workflows/publish-css.yml` and `scripts/publish.py`. It needs two repository secrets, made with a [bot password](https://bioshock.miraheze.org/wiki/Special:BotPasswords): `WIKI_BOT_USER` (such as `Name@github`) and `WIKI_BOT_PASSWORD`. Without them, nothing is copied.
+`scripts/publish.py test` or `live` does the copying, using a [bot password](https://bioshock.miraheze.org/wiki/Special:BotPasswords) in `WIKI_BOT_USER` and `WIKI_BOT_PASSWORD`. It can't run on GitHub Actions, because Miraheze's Cloudflare check blocks GitHub's servers. It has not yet been run successfully from anywhere.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
 
