@@ -16,4 +16,4 @@ This repository is the master copy. Don't edit the CSS on the wiki directly, bec
 
 ## Fonts
 
-Headings use Josefin Sans and body text uses Lora, both served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
+Headings use Josefin Sans and body text uses Urbanist, both served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
