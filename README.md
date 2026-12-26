@@ -36,7 +36,7 @@ Files used by the site design start with `Site-`, such as `Site-header.jpg`, `Si
 
 ## Buttons
 
-Main buttons are yellow with dark text, and secondary buttons are outlined. All have small curved-in ("scooped") corners, sized by `--bw-scoop-small`. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because yellow is too faint on a light background.
+Main buttons are yellow with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because yellow is too faint on a light background.
 
 ## Links
 
@@ -44,4 +44,4 @@ Links are the button yellow in dark mode and a dark amber in light mode, set by 
 
 ## Popups
 
-Menus, search, dialogs and notices have the page's background colour and larger scooped corners, sized by `--bw-scoop`. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask, on popups and buttons alike.
+Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
