@@ -17,3 +17,13 @@ This repository is the master copy. Don't edit the CSS on the wiki directly, bec
 ## Fonts
 
 Headings use Josefin Sans and body text uses Figtree, both served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
+
+## Header image and background
+
+Three layers, all set in the `:root` block at the top of `css/Citizen.css`:
+
+- **Header image:** `File:Site-header.jpg` on the wiki. It is cropped to fill a 240px strip and fades out downwards.
+- **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
+- **Pattern:** `File:Site-pattern.svg` on the wiki; the master copy is `images/Site-pattern.svg`. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
+
+The file addresses depend on the exact file names. To change an image, upload a new version under the same name.
