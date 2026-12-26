@@ -16,14 +16,14 @@
 	--bw-pattern-opacity: 0.04;
 
 	/* Buttons */
-	--bw-button: #ffbb02;
-	--bw-button-hover: #ffd04d;
-	--bw-button-active: #e0a400;
+	--bw-button: #daba91;
+	--bw-button-hover: #e6cba8;
+	--bw-button-active: #c4a276;
 	--bw-button-text: #071417;
 	--bw-button-outline: var( --color-emphasized );
 
 	/* Links and small accents: dark amber here, because yellow is too faint
-	   on a light background. Dark mode uses the button yellow. */
+	   on a light background. Dark mode uses a brighter yellow. */
 	--bw-link: #8a5a00;
 	--bw-link-hover: #a86e00;
 	--bw-link-active: #6b4500;
@@ -68,9 +68,9 @@
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
 	--bw-button-outline: var( --bw-button );
-	--bw-link: var( --bw-button );
-	--bw-link-hover: var( --bw-button-hover );
-	--bw-link-active: var( --bw-button-active );
+	--bw-link: #ffbb02;
+	--bw-link-hover: #ffd04d;
+	--bw-link-active: #e0a400;
 }
 
 @media ( prefers-color-scheme: dark ) {
@@ -82,9 +82,9 @@
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
 		--bw-button-outline: var( --bw-button );
-		--bw-link: var( --bw-button );
-		--bw-link-hover: var( --bw-button-hover );
-		--bw-link-active: var( --bw-button-active );
+		--bw-link: #ffbb02;
+		--bw-link-hover: #ffd04d;
+		--bw-link-active: #e0a400;
 	}
 }
 
@@ -97,7 +97,7 @@ h6 {
 	font-family: var( --bw-font-heading );
 }
 
-/* Main buttons: yellow. The wiki uses two button systems, cdx and oo-ui.
+/* Main buttons: soft gold. The wiki uses two button systems, cdx and oo-ui.
    Both read their look from variables, so only those are changed here. */
 .cdx-button--weight-primary.cdx-button--action-progressive,
 .oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive > .oo-ui-buttonElement-button,

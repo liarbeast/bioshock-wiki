@@ -36,11 +36,11 @@ Files used by the site design start with `Site-`, such as `Site-header.jpg`, `Si
 
 ## Buttons
 
-Main buttons are yellow with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because yellow is too faint on a light background.
+Main buttons are soft gold with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because gold is too faint on a light background.
 
 ## Links
 
-Links are the button yellow in dark mode and a dark amber in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
+Links are yellow in dark mode and a dark amber in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
 
 ## Popups
 
