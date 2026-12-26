@@ -5,6 +5,58 @@
 	--font-family-citizen-base: 'Figtree';
 	/* Headings */
 	--bw-font-heading: 'Josefin Sans', sans-serif;
+
+	/* Header image, and a background pattern to be added later */
+	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg' );
+	--bw-header-position: 50% 50%;
+	--bw-header-height: clamp( 200px, 17vw, 320px );
+	--bw-header-opacity: 0.32;
+	--bw-pattern-image: none;
+	--bw-pattern-size: 160px auto;
+	--bw-pattern-opacity: 0.04;
+
+	/* Buttons */
+	--bw-button: #ffbb02;
+	--bw-button-hover: #ffd04d;
+	--bw-button-active: #e0a400;
+	--bw-button-text: #071417;
+	--bw-button-outline: var( --color-emphasized );
+
+	/* Hovered and pressed menu items: see-through, so they suit any background */
+	--bw-hover: rgba( 0, 0, 0, 0.06 );
+	--bw-active: rgba( 0, 0, 0, 0.12 );
+
+	/* Background colour: hue 0-360, kept separate from the link colour */
+	--bw-background-hue: 215;
+	--color-surface-0: oklch( var( --color-surface-0-oklch__l ) var( --color-surface-0-oklch__c ) var( --bw-background-hue ) );
+	--color-surface-1: oklch( var( --color-surface-1-oklch__l ) var( --color-surface-1-oklch__c ) var( --bw-background-hue ) );
+	--color-surface-2: oklch( var( --color-surface-2-oklch__l ) var( --color-surface-2-oklch__c ) var( --bw-background-hue ) );
+	--color-surface-3: oklch( var( --color-surface-3-oklch__l ) var( --color-surface-3-oklch__c ) var( --bw-background-hue ) );
+	--color-surface-4: oklch( var( --color-surface-4-oklch__l ) var( --color-surface-4-oklch__c ) var( --bw-background-hue ) );
+}
+
+/* Dark mode: a little lighter than Citizen's near-black.
+   The two blocks are the same: chosen dark mode, and dark set by the device. */
+:root.skin-theme-clientpref-night {
+	--color-surface-0-oklch__l: 18%;
+	--color-surface-0-oklch__c: 0.025;
+	--bw-header-opacity: 0.5;
+	--bw-hover: rgba( 255, 255, 255, 0.08 );
+	--bw-active: rgba( 255, 255, 255, 0.14 );
+	--bw-pattern-filter: invert( 1 );
+	--bw-button-outline: var( --bw-button );
+}
+
+@media ( prefers-color-scheme: dark ) {
+	:root.skin-theme-clientpref-os {
+		--color-surface-0-oklch__l: 18%;
+		--color-surface-0-oklch__c: 0.025;
+		--bw-header-opacity: 0.5;
+		--bw-hover: rgba( 255, 255, 255, 0.08 );
+		--bw-active: rgba( 255, 255, 255, 0.14 );
+		--bw-pattern-filter: invert( 1 );
+		--bw-button-outline: var( --bw-button );
+	}
 }
 
 h1,
@@ -14,6 +66,102 @@ h4,
 h5,
 h6 {
 	font-family: var( --bw-font-heading );
+}
+
+/* Main buttons: yellow pills. The wiki uses two button systems, cdx and oo-ui.
+   Both read their look from variables, so only those are changed here. */
+.cdx-button--weight-primary.cdx-button--action-progressive,
+.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive > .oo-ui-buttonElement-button {
+	--border-radius-base: 99px;
+	--border-radius-medium: 99px;
+	--color-inverted-fixed: var( --bw-button-text );
+	--background-color-progressive: var( --bw-button );
+	--background-color-progressive--hover: var( --bw-button-hover );
+	--background-color-progressive--active: var( --bw-button-active );
+	--color-progressive--hover: var( --bw-button-hover );
+	--color-progressive--active: var( --bw-button-active );
+}
+
+/* Secondary buttons: outlined pills */
+.cdx-button:not( .cdx-button--weight-primary, .cdx-button--weight-quiet, .cdx-button--action-destructive, .cdx-toggle-button, .citizen-footer .cdx-button ),
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled:not( .oo-ui-flaggedElement-primary, .oo-ui-flaggedElement-destructive ) > .oo-ui-buttonElement-button {
+	--border-radius-base: 99px;
+	--background-color-interactive-subtle: transparent;
+	--background-color-interactive-subtle--hover: var( --bw-hover );
+	--background-color-interactive-subtle--active: var( --bw-active );
+	--background-color-base: var( --bw-hover );
+	--background-color-interactive: var( --bw-active );
+	--background-color-progressive-subtle: transparent;
+	--background-color-progressive-subtle--hover: var( --bw-hover );
+	--background-color-progressive-subtle--active: var( --bw-active );
+	--color-base: var( --bw-button-outline );
+	--color-base--hover: var( --bw-button-outline );
+	--color-neutral: var( --bw-button-outline );
+	--color-emphasized: var( --bw-button-outline );
+	--color-progressive: var( --bw-button-outline );
+	--color-progressive--hover: var( --bw-button-outline );
+	--color-progressive--active: var( --bw-button-outline );
+	--border-color-base: var( --bw-button-outline );
+	--border-color-interactive: var( --bw-button-outline );
+	--border-color-interactive--hover: var( --bw-button-outline );
+	--border-color-interactive--active: var( --bw-button-outline );
+	--border-color-progressive: var( --bw-button-outline );
+	--border-color-progressive--hover: var( --bw-button-outline );
+	--border-color-progressive--active: var( --bw-button-outline );
+}
+
+/* A little more room beside the text, for the rounded ends */
+.oo-ui-buttonElement-framed.oo-ui-labelElement:not( .oo-ui-iconElement, .oo-ui-indicatorElement ) > .oo-ui-buttonElement-button {
+	padding-inline: 18px;
+}
+
+/* Icons and text buttons without their own background */
+.cdx-button--weight-quiet {
+	--background-color-interactive-subtle--hover: var( --bw-hover );
+	--background-color-interactive-subtle--active: var( --bw-active );
+}
+
+/* Links in menus */
+.citizen-menu,
+.citizen-dropdown {
+	--background-color-button-quiet--hover: var( --bw-hover );
+	--background-color-button-quiet--active: var( --bw-active );
+}
+
+/* Header image: fades out into the background colour */
+.citizen-page-container::before {
+	content: '';
+	position: absolute;
+	z-index: -1;
+	inset: 0 0 auto;
+	height: var( --bw-header-height );
+	background: var( --bw-header-image ) var( --bw-header-position ) / cover no-repeat;
+	opacity: var( --bw-header-opacity );
+	-webkit-mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.67 ) 40%, transparent );
+	mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.67 ) 40%, transparent );
+	pointer-events: none;
+}
+
+/* Background pattern: stays in place while the page scrolls.
+   Shows nothing until --bw-pattern-image is set. */
+.mw-body::before {
+	content: '';
+	position: fixed;
+	z-index: -1;
+	inset: 0;
+	background: var( --bw-pattern-image ) 0 0 / var( --bw-pattern-size );
+	filter: var( --bw-pattern-filter, none );
+	opacity: var( --bw-pattern-opacity );
+	-webkit-mask-image: linear-gradient( transparent, #000 50% );
+	mask-image: linear-gradient( transparent, #000 50% );
+	pointer-events: none;
+}
+
+@media print {
+	.citizen-page-container::before,
+	.mw-body::before {
+		display: none;
+	}
 }
 
 /* Font files, served by Google Fonts */
