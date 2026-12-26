@@ -7,7 +7,7 @@
 	--bw-font-heading: 'Josefin Sans', sans-serif;
 
 	/* Header image, and a background pattern to be added later */
-	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/1/11/BioshockWikiHeader.jpg' );
+	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg' );
 	--bw-header-position: 50% 50%;
 	--bw-header-height: clamp( 200px, 17vw, 320px );
 	--bw-header-opacity: 0.32;
