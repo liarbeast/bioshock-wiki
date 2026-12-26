@@ -16,15 +16,38 @@
 	--bw-pattern-opacity: 0.04;
 
 	/* Buttons */
-	--bw-button: #ffbb02;
-	--bw-button-hover: #ffd04d;
-	--bw-button-active: #e0a400;
+	--bw-button: #daba91;
+	--bw-button-hover: #e6cba8;
+	--bw-button-active: #c4a276;
 	--bw-button-text: #071417;
 	--bw-button-outline: var( --color-emphasized );
+
+	/* Links and small accents: dark gold here, because the button gold is too faint
+	   on a light background. Dark mode uses the button gold. */
+	--bw-link: #7d5a2b;
+	--bw-link-hover: #8f6833;
+	--bw-link-active: #624520;
+	--color-progressive: var( --bw-link );
+	--color-progressive--hover: var( --bw-link-hover );
+	--color-progressive--active: var( --bw-link-active );
+	--color-progressive--focus: var( --bw-link );
+	--border-color-progressive--focus: var( --bw-link );
+	/* Ticked boxes and other small fills: dark gold in both modes, so the white
+	   tick stays visible. Buttons set their own colours further down. */
+	--background-color-progressive: #7d5a2b;
+	--background-color-progressive--hover: #8f6833;
+	--background-color-progressive--active: #624520;
 
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
+
+	/* Popups: solid instead of see-through. They have small curved-in
+	   corners: the second size is for lists under a field and help bubbles. */
+	--opacity-glass: 1 !important;
+	--backdrop-filter-frosted-glass: none !important;
+	--bw-scoop: 10px;
+	--bw-scoop-small: 6px;
 
 	/* Background colour: hue 0-360, kept separate from the link colour */
 	--bw-background-hue: 215;
@@ -45,6 +68,9 @@
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
 	--bw-button-outline: var( --bw-button );
+	--bw-link: var( --bw-button );
+	--bw-link-hover: var( --bw-button-hover );
+	--bw-link-active: var( --bw-button-active );
 }
 
 @media ( prefers-color-scheme: dark ) {
@@ -56,6 +82,9 @@
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
 		--bw-button-outline: var( --bw-button );
+		--bw-link: var( --bw-button );
+		--bw-link-hover: var( --bw-button-hover );
+		--bw-link-active: var( --bw-button-active );
 	}
 }
 
@@ -68,13 +97,30 @@ h6 {
 	font-family: var( --bw-font-heading );
 }
 
-/* Main buttons: yellow pills. The wiki uses two button systems, cdx and oo-ui.
+/* Selected text: dark on gold in both modes, also in the editors */
+::selection,
+.ve-ce-attachedRootNode::selection,
+.ve-ce-attachedRootNode *::selection,
+.CodeMirror-line::selection,
+.CodeMirror-line > span::selection,
+.CodeMirror-line > span > span::selection {
+	color: var( --bw-button-text );
+	background-color: var( --bw-button );
+}
+
+/* The code editor draws its own highlight behind the text */
+div.cm-editor .cm-selectionBackground {
+	background-color: var( --bw-button ) !important;
+}
+
+/* Main buttons: soft gold. The wiki uses two button systems, cdx and oo-ui.
    Both read their look from variables, so only those are changed here. */
 .cdx-button--weight-primary.cdx-button--action-progressive,
-.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive > .oo-ui-buttonElement-button {
-	--border-radius-base: 99px;
-	--border-radius-medium: 99px;
+.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive > .oo-ui-buttonElement-button,
+#pt-login a,
+#pt-login-private a {
 	--color-inverted-fixed: var( --bw-button-text );
+	--color-inverted-primary: var( --bw-button-text );
 	--background-color-progressive: var( --bw-button );
 	--background-color-progressive--hover: var( --bw-button-hover );
 	--background-color-progressive--active: var( --bw-button-active );
@@ -82,10 +128,9 @@ h6 {
 	--color-progressive--active: var( --bw-button-active );
 }
 
-/* Secondary buttons: outlined pills */
+/* Secondary buttons: outlined */
 .cdx-button:not( .cdx-button--weight-primary, .cdx-button--weight-quiet, .cdx-button--action-destructive, .cdx-toggle-button, .citizen-footer .cdx-button ),
 .oo-ui-buttonElement-framed.oo-ui-widget-enabled:not( .oo-ui-flaggedElement-primary, .oo-ui-flaggedElement-destructive ) > .oo-ui-buttonElement-button {
-	--border-radius-base: 99px;
 	--background-color-interactive-subtle: transparent;
 	--background-color-interactive-subtle--hover: var( --bw-hover );
 	--background-color-interactive-subtle--active: var( --bw-active );
@@ -110,11 +155,6 @@ h6 {
 	--border-color-progressive--active: var( --bw-button-outline );
 }
 
-/* A little more room beside the text, for the rounded ends */
-.oo-ui-buttonElement-framed.oo-ui-labelElement:not( .oo-ui-iconElement, .oo-ui-indicatorElement ) > .oo-ui-buttonElement-button {
-	padding-inline: 18px;
-}
-
 /* Icons and text buttons without their own background */
 .cdx-button--weight-quiet {
 	--background-color-interactive-subtle--hover: var( --bw-hover );
@@ -126,6 +166,94 @@ h6 {
 .citizen-dropdown {
 	--background-color-button-quiet--hover: var( --bw-hover );
 	--background-color-button-quiet--active: var( --bw-active );
+}
+
+/* Popups: the page's background colour, with scooped corners. Menus, search,
+   dialogs, share and notices. No shadow, because it would fill the scoops. */
+.citizen-menu__card,
+.citizen-command-palette,
+.citizen-share-dialog,
+.mw-notification,
+.mw-cookiewarning-container,
+.cdx-dialog,
+.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame {
+	--bw-corner: var( --bw-scoop );
+	background-color: var( --color-surface-0 );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+	box-shadow: none;
+}
+
+/* Smaller ones: lists under a field, and help bubbles */
+.cdx-menu,
+.oo-ui-menuSelectWidget,
+.oo-ui-popupWidget-popup {
+	--bw-corner: var( --bw-scoop-small );
+	background-color: var( --color-surface-0 );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+}
+
+/* Infoboxes. The colours are repeated here because the PortableInfobox
+   extension uses its own fixed near-black in dark mode, not the skin's. */
+.portable-infobox {
+	--pi-background: var( --color-surface-2 );
+	--pi-secondary-background: var( --color-surface-3 );
+	--pi-border-color: var( --border-color-base );
+	--pi-item-spacing: 12px 16px;
+	--pi-width: 300px;
+	--bw-corner: var( --bw-scoop );
+	overflow: hidden;
+	border: 1px solid var( --border-color-base );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+}
+
+/* Extra room at the top and bottom, to stay clear of the scoops */
+.portable-infobox .pi-title {
+	padding-block: 20px 12px;
+}
+
+.portable-infobox .pi-title + .pi-image {
+	padding-bottom: 6px;
+}
+
+.portable-infobox > .pi-data:last-child {
+	padding-bottom: 20px;
+}
+
+/* Browsers without corner-shape: cut the corners out with a mask instead,
+   and redraw the border along each curve. */
+@supports not ( corner-shape: scoop ) {
+	.citizen-menu__card,
+	.citizen-command-palette,
+	.citizen-share-dialog,
+	.mw-notification,
+	.mw-cookiewarning-container,
+	.cdx-dialog,
+	.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame,
+	.cdx-menu,
+	.oo-ui-menuSelectWidget,
+	.oo-ui-popupWidget-popup,
+	.portable-infobox {
+		border-radius: 0;
+		background-image:
+			radial-gradient( circle at 0 0, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
+			radial-gradient( circle at 100% 0, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
+			radial-gradient( circle at 0 100%, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
+			radial-gradient( circle at 100% 100%, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) );
+		background-origin: border-box;
+		-webkit-mask:
+			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+		mask:
+			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+	}
 }
 
 /* Header image: fades out into the background colour */
