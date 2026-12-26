@@ -22,21 +22,21 @@
 	--bw-button-text: #071417;
 	--bw-button-outline: var( --color-emphasized );
 
-	/* Links and small accents: dark amber here, because yellow is too faint
-	   on a light background. Dark mode uses a brighter yellow. */
-	--bw-link: #8a5a00;
-	--bw-link-hover: #a86e00;
-	--bw-link-active: #6b4500;
+	/* Links and small accents: dark gold here, because the button gold is too faint
+	   on a light background. Dark mode uses the button gold. */
+	--bw-link: #7d5a2b;
+	--bw-link-hover: #8f6833;
+	--bw-link-active: #624520;
 	--color-progressive: var( --bw-link );
 	--color-progressive--hover: var( --bw-link-hover );
 	--color-progressive--active: var( --bw-link-active );
 	--color-progressive--focus: var( --bw-link );
 	--border-color-progressive--focus: var( --bw-link );
-	/* Ticked boxes and other small fills: amber in both modes, so the white
+	/* Ticked boxes and other small fills: dark gold in both modes, so the white
 	   tick stays visible. Buttons set their own colours further down. */
-	--background-color-progressive: #8a5a00;
-	--background-color-progressive--hover: #a86e00;
-	--background-color-progressive--active: #6b4500;
+	--background-color-progressive: #7d5a2b;
+	--background-color-progressive--hover: #8f6833;
+	--background-color-progressive--active: #624520;
 
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
@@ -68,9 +68,9 @@
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
 	--bw-button-outline: var( --bw-button );
-	--bw-link: #ffbb02;
-	--bw-link-hover: #ffd04d;
-	--bw-link-active: #e0a400;
+	--bw-link: var( --bw-button );
+	--bw-link-hover: var( --bw-button-hover );
+	--bw-link-active: var( --bw-button-active );
 }
 
 @media ( prefers-color-scheme: dark ) {
@@ -82,9 +82,9 @@
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
 		--bw-button-outline: var( --bw-button );
-		--bw-link: #ffbb02;
-		--bw-link-hover: #ffd04d;
-		--bw-link-active: #e0a400;
+		--bw-link: var( --bw-button );
+		--bw-link-hover: var( --bw-button-hover );
+		--bw-link-active: var( --bw-button-active );
 	}
 }
 

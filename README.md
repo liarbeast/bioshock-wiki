@@ -40,7 +40,7 @@ Main buttons are soft gold with dark text, and secondary buttons are outlined. T
 
 ## Links
 
-Links are yellow in dark mode and a dark amber in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
+Links are the button gold in dark mode and a darker gold in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
 
 ## Popups
 
