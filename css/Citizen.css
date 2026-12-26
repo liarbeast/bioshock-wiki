@@ -184,8 +184,8 @@ h6 {
 	--pi-background: var( --color-surface-2 );
 	--pi-secondary-background: var( --color-surface-3 );
 	--pi-border-color: var( --border-color-base );
-	--pi-item-spacing: 8px 16px;
-	--pi-width: 300px;
+	--pi-item-spacing: 12px 24px;
+	--pi-width: 320px;
 	--bw-corner: var( --bw-scoop );
 	overflow: hidden;
 	border: 1px solid var( --border-color-base );
@@ -195,7 +195,7 @@ h6 {
 
 /* Extra room at the top and bottom, to stay clear of the scoops */
 .portable-infobox .pi-title {
-	padding-block: 14px 10px;
+	padding-block: 20px 12px;
 }
 
 .portable-infobox .pi-title + .pi-image {
@@ -203,7 +203,7 @@ h6 {
 }
 
 .portable-infobox > .pi-data:last-child {
-	padding-bottom: 14px;
+	padding-bottom: 20px;
 }
 
 /* Browsers without corner-shape: cut the corners out with a mask instead,
