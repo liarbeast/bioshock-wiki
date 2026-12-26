@@ -184,8 +184,8 @@ h6 {
 	--pi-background: var( --color-surface-2 );
 	--pi-secondary-background: var( --color-surface-3 );
 	--pi-border-color: var( --border-color-base );
-	--pi-item-spacing: 12px 24px;
-	--pi-width: 320px;
+	--pi-item-spacing: 12px 16px;
+	--pi-width: 300px;
 	--bw-corner: var( --bw-scoop );
 	overflow: hidden;
 	border: 1px solid var( --border-color-base );
