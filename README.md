@@ -24,6 +24,6 @@ Three layers, all set in the `:root` block at the top of `css/Citizen.css`:
 
 - **Header image:** `File:BioshockWikiHeader.jpg` on the wiki. It fills a strip 200 to 320px high, depending on the window width, and fades out downwards. It is much fainter in light mode so dark text stays readable.
 - **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
-- **Pattern:** `File:Site-pattern.svg` on the wiki; the master copy is `images/Site-pattern.svg`. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
+- **Pattern:** none yet. The layer is ready: upload the image to the wiki and set `--bw-pattern-image` to its address. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
 
 The file addresses depend on the exact file names. To change an image, upload a new version under the same name.

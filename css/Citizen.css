@@ -6,12 +6,12 @@
 	/* Headings */
 	--bw-font-heading: 'Josefin Sans', sans-serif;
 
-	/* Header image and background pattern, uploaded to the wiki */
+	/* Header image, and a background pattern to be added later */
 	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/1/11/BioshockWikiHeader.jpg' );
 	--bw-header-position: 50% 50%;
 	--bw-header-height: clamp( 200px, 17vw, 320px );
 	--bw-header-opacity: 0.32;
-	--bw-pattern-image: url( 'https://static.wikitide.net/bioshockwiki/0/08/Site-pattern.svg' );
+	--bw-pattern-image: none;
 	--bw-pattern-size: 160px auto;
 	--bw-pattern-opacity: 0.04;
 
@@ -65,7 +65,8 @@ h6 {
 	pointer-events: none;
 }
 
-/* Background pattern: stays in place while the page scrolls */
+/* Background pattern: stays in place while the page scrolls.
+   Shows nothing until --bw-pattern-image is set. */
 .mw-body::before {
 	content: '';
 	position: fixed;
