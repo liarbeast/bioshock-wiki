@@ -40,7 +40,7 @@
 :root.skin-theme-clientpref-night {
 	--color-surface-0-oklch__l: 18%;
 	--color-surface-0-oklch__c: 0.025;
-	--bw-header-opacity: 0.9;
+	--bw-header-opacity: 0.67;
 	--bw-hover: rgba( 255, 255, 255, 0.08 );
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
@@ -51,7 +51,7 @@
 	:root.skin-theme-clientpref-os {
 		--color-surface-0-oklch__l: 18%;
 		--color-surface-0-oklch__c: 0.025;
-		--bw-header-opacity: 0.9;
+		--bw-header-opacity: 0.67;
 		--bw-hover: rgba( 255, 255, 255, 0.08 );
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
