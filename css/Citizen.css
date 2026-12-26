@@ -15,6 +15,13 @@
 	--bw-pattern-size: 160px auto;
 	--bw-pattern-opacity: 0.04;
 
+	/* Buttons */
+	--bw-button: #ffbb02;
+	--bw-button-hover: #ffd04d;
+	--bw-button-active: #e0a400;
+	--bw-button-text: #071417;
+	--bw-button-outline: var( --color-emphasized );
+
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
@@ -37,6 +44,7 @@
 	--bw-hover: rgba( 255, 255, 255, 0.08 );
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
+	--bw-button-outline: var( --bw-button );
 }
 
 @media ( prefers-color-scheme: dark ) {
@@ -47,6 +55,7 @@
 		--bw-hover: rgba( 255, 255, 255, 0.08 );
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
+		--bw-button-outline: var( --bw-button );
 	}
 }
 
@@ -57,6 +66,53 @@ h4,
 h5,
 h6 {
 	font-family: var( --bw-font-heading );
+}
+
+/* Main buttons: yellow pills. The wiki uses two button systems, cdx and oo-ui.
+   Both read their look from variables, so only those are changed here. */
+.cdx-button--weight-primary.cdx-button--action-progressive,
+.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive > .oo-ui-buttonElement-button {
+	--border-radius-base: 99px;
+	--border-radius-medium: 99px;
+	--color-inverted-fixed: var( --bw-button-text );
+	--background-color-progressive: var( --bw-button );
+	--background-color-progressive--hover: var( --bw-button-hover );
+	--background-color-progressive--active: var( --bw-button-active );
+	--color-progressive--hover: var( --bw-button-hover );
+	--color-progressive--active: var( --bw-button-active );
+}
+
+/* Secondary buttons: outlined pills */
+.cdx-button:not( .cdx-button--weight-primary, .cdx-button--weight-quiet, .cdx-button--action-destructive, .cdx-toggle-button, .citizen-footer .cdx-button ),
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled:not( .oo-ui-flaggedElement-primary, .oo-ui-flaggedElement-destructive ) > .oo-ui-buttonElement-button {
+	--border-radius-base: 99px;
+	--background-color-interactive-subtle: transparent;
+	--background-color-interactive-subtle--hover: var( --bw-hover );
+	--background-color-interactive-subtle--active: var( --bw-active );
+	--background-color-base: var( --bw-hover );
+	--background-color-interactive: var( --bw-active );
+	--background-color-progressive-subtle: transparent;
+	--background-color-progressive-subtle--hover: var( --bw-hover );
+	--background-color-progressive-subtle--active: var( --bw-active );
+	--color-base: var( --bw-button-outline );
+	--color-base--hover: var( --bw-button-outline );
+	--color-neutral: var( --bw-button-outline );
+	--color-emphasized: var( --bw-button-outline );
+	--color-progressive: var( --bw-button-outline );
+	--color-progressive--hover: var( --bw-button-outline );
+	--color-progressive--active: var( --bw-button-outline );
+	--border-color-base: var( --bw-button-outline );
+	--border-color-interactive: var( --bw-button-outline );
+	--border-color-interactive--hover: var( --bw-button-outline );
+	--border-color-interactive--active: var( --bw-button-outline );
+	--border-color-progressive: var( --bw-button-outline );
+	--border-color-progressive--hover: var( --bw-button-outline );
+	--border-color-progressive--active: var( --bw-button-outline );
+}
+
+/* A little more room beside the text, for the rounded ends */
+.oo-ui-buttonElement-framed.oo-ui-labelElement:not( .oo-ui-iconElement, .oo-ui-indicatorElement ) > .oo-ui-buttonElement-button {
+	padding-inline: 18px;
 }
 
 /* Icons and text buttons without their own background */
