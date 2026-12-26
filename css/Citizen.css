@@ -15,6 +15,10 @@
 	--bw-pattern-size: 160px auto;
 	--bw-pattern-opacity: 0.04;
 
+	/* Hovered and pressed menu items: see-through, so they suit any background */
+	--bw-hover: rgba( 0, 0, 0, 0.06 );
+	--bw-active: rgba( 0, 0, 0, 0.12 );
+
 	/* Background colour: hue 0-360, kept separate from the link colour */
 	--bw-background-hue: 215;
 	--color-surface-0: oklch( var( --color-surface-0-oklch__l ) var( --color-surface-0-oklch__c ) var( --bw-background-hue ) );
@@ -30,6 +34,8 @@
 	--color-surface-0-oklch__l: 18%;
 	--color-surface-0-oklch__c: 0.025;
 	--bw-header-opacity: 0.9;
+	--bw-hover: rgba( 255, 255, 255, 0.08 );
+	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
 }
 
@@ -38,6 +44,8 @@
 		--color-surface-0-oklch__l: 18%;
 		--color-surface-0-oklch__c: 0.025;
 		--bw-header-opacity: 0.9;
+		--bw-hover: rgba( 255, 255, 255, 0.08 );
+		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
 	}
 }
@@ -49,6 +57,19 @@ h4,
 h5,
 h6 {
 	font-family: var( --bw-font-heading );
+}
+
+/* Icons and text buttons without their own background */
+.cdx-button--weight-quiet {
+	--background-color-interactive-subtle--hover: var( --bw-hover );
+	--background-color-interactive-subtle--active: var( --bw-active );
+}
+
+/* Links in menus */
+.citizen-menu,
+.citizen-dropdown {
+	--background-color-button-quiet--hover: var( --bw-hover );
+	--background-color-button-quiet--active: var( --bw-active );
 }
 
 /* Header image: fades out into the background colour */
