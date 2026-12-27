@@ -1,4 +1,5 @@
-// The small button that switches a sample page between dark and light mode. Not part of the wiki.
+// The small button that switches a sample page between dark and light mode,
+// and the loading of new CSS while the page is open. Not part of the wiki.
 ( () => {
 	const root = document.documentElement;
 	const KEY = 'bw-sample-light';
@@ -36,4 +37,35 @@
 	`;
 	holder.attachShadow( { mode: 'open' } ).append( style, button );
 	addEventListener( 'DOMContentLoaded', () => document.body.append( holder ) );
+
+	// An opened file can't check whether Citizen.css changed. So whoever edits it for you
+	// also puts a new number in version.js, and the CSS is then loaded again.
+	// Without that file, reload the page yourself.
+	let version;
+	const look = () => new Promise( ( done, fail ) => {
+		const script = document.createElement( 'script' );
+		script.src = 'version.js?' + Date.now();
+		script.onload = done;
+		script.onerror = fail;
+		document.head.append( script );
+		script.remove();
+	} );
+	const check = async () => {
+		if ( !document.hidden ) {
+			await look().catch( () => {} );
+			if ( window.bwVersion !== version ) {
+				version = window.bwVersion;
+				// The old version stays until the new one is there
+				const old = document.querySelector( 'link[href*="Citizen.css"]' ), link = old.cloneNode();
+				link.href = '../css/Citizen.css?' + version;
+				link.onload = () => old.remove();
+				old.after( link );
+			}
+		}
+		setTimeout( check, 1000 );
+	};
+	look().then( () => {
+		version = window.bwVersion;
+		check();
+	} ).catch( () => {} );
 } )();
