@@ -33,7 +33,7 @@ Headings use Josefin Sans and body text uses Figtree and quotes use Lora Italic,
 
 These layers are all set in the `:root` block at the top of `css/Citizen.css`:
 
-- **Header image:** `File:Site-header.jpg` on the wiki. It is 360 to 760px high, depending on the window width, stays on screen and fades out downwards. In dark mode a black layer covers it: 60% (`--bw-header-shade`) at the top of the page, 80% after 120px of scrolling (`--bw-header-scrolled`). It is much fainter in light mode so dark text stays readable.
+- **Header image:** `File:Site-header.jpg` on the wiki. It is 360 to 760px high, depending on the window width, stays on screen and fades out downwards. In dark mode a black layer covers it: 60% (`--bw-header-shade`) at the top of the page, 75% after 120px of scrolling (`--bw-header-scrolled`). It is much fainter in light mode so dark text stays readable.
 - **Light rays and film grain:** four soft rays at the top (`--bw-ray`) and a fine grain over the header image (`--bw-grain-opacity`). Both are drawn in CSS and are off in the skin's performance mode.
 - **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
 - **Pattern:** none yet. The layer is ready: upload the image to the wiki and set `--bw-pattern-image` to its address. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
