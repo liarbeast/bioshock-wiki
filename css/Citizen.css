@@ -9,7 +9,9 @@
 	--bw-font-quote: 'Lora', serif;
 
 	/* Header image, and a background pattern to be added later */
-	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg' );
+	/* Raise the number after v= when you upload a new version of the image.
+	   Otherwise the wiki can keep showing the old one for hours. */
+	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg?v=2' );
 	--bw-header-position: 50% 0%;
 	--bw-header-height: clamp( 360px, 38vw, 760px );
 	--bw-header-opacity: 0.32;

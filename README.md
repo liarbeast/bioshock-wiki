@@ -38,7 +38,7 @@ These layers are all set in the `:root` block at the top of `css/Citizen.css`:
 - **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
 - **Pattern:** none yet. The layer is ready: upload the image to the wiki and set `--bw-pattern-image` to its address. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
 
-The file addresses depend on the exact file names. To change an image, upload a new version under the same name.
+The file addresses depend on the exact file names. To change an image, upload a new version under the same name. Then raise the number after `?v=` in its address in the CSS, because the wiki's image server can keep sending the old picture for hours.
 
 ## File names on the wiki
 
