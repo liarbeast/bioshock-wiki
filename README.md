@@ -8,27 +8,22 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 
 ## Making changes
 
-Try things out in the design playground first. It shows sample wiki pages styled with the `css/Citizen.css` in your copy of this repository. It works offline from the files, apart from the fonts and the header image.
+1. Edit `css/Citizen.css` in a code editor and save.
+2. Open a page from the `pages` folder in a browser to see the result. Reload it after each change.
+3. Commit the file and push it to `main`, or open a pull request.
+4. Copy the whole file to its wiki page and save it. This needs interface administrator rights.
 
-1. Get the repository on your computer: **Code** → **Open with GitHub Desktop**, or **Download ZIP** if you only want to look.
-2. Open `index.html` in the repository folder. Chrome or Edge works best.
-3. Change the design in either way:
-   - Edit `css/Citizen.css` in any code editor, save, and go back to the browser.
-   - Or click **Choose Citizen.css** in the playground and pick that file. You can then use the controls or edit the CSS on the page. In Chrome and Edge, **Save to Citizen.css** writes your changes to the file. In other browsers, use **Copy CSS** and paste it over the file's contents.
-4. Commit the changed file and open a pull request.
-5. After it's merged into `main`, someone with interface administrator rights copies the whole file to its wiki page and saves it.
+The pages are `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
 
 The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
 
-## About the playground
+## The sample pages
 
-The playground needs no build step. The sample pages are the `.html` files in `playground/`, so add elements there if one is missing. `playground/skin.css` is the wiki software's own styling, compiled for Citizen 3.24.0 and MediaWiki 1.47.1. When the wiki moves to a newer version, update the versions in `playground/build/build.sh` and run it.
+The pages use the wiki software's own styling (`pages/skin.css`, from Citizen 3.24.0 and MediaWiki 1.47.1) with `css/Citizen.css` on top. They need no server, only an internet connection for the fonts and the header image. The text and pictures are stand-ins. `pages/sample.css` arranges the samples and `pages/switch.js` is the dark mode button. Neither is part of the wiki.
 
-It's a close copy of the wiki, not the wiki itself: pages made by extensions or scripts, such as the editor, aren't included. The text and pictures are stand-ins.
-
-`playground/` contains code from Citizen, MediaWiki, Codex and PortableInfobox, under the GNU General Public License in `playground/LICENSE`.
+`pages/` contains code from Citizen, MediaWiki, Codex and PortableInfobox, under the GNU General Public License in `pages/LICENSE`.
 
 ## Fonts
 
