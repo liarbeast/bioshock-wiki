@@ -103,7 +103,7 @@
 	--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
 	--bw-header-opacity: 0.8;
 	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
-	--bw-header-scrolled: 0.5;
+	--bw-header-scrolled: 0.625;
 	--bw-ray: rgba( 158, 230, 247, 0.15 );
 	--bw-line-ink: #fff;
 	--bw-hover: rgba( 255, 255, 255, 0.08 );
@@ -133,7 +133,7 @@
 		--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
 		--bw-header-opacity: 0.8;
 		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
-		--bw-header-scrolled: 0.5;
+		--bw-header-scrolled: 0.625;
 		--bw-ray: rgba( 158, 230, 247, 0.15 );
 		--bw-line-ink: #fff;
 		--bw-hover: rgba( 255, 255, 255, 0.08 );
@@ -472,8 +472,8 @@ li.gallerybox div.thumb {
 }
 
 /* Dark mode: the image gets darker over the first 120px of scrolling, from
-   60% to 80% black. --bw-header-scrolled is the part of its light that is
-   left: 0.2 / 0.4 = 0.5. Light mode has no value, so nothing changes. */
+   60% to 75% black. --bw-header-scrolled is the part of its light that is
+   left: 0.25 / 0.4 = 0.625. Light mode has no value, so nothing changes. */
 @keyframes bw-header-dim {
 	from {
 		filter: brightness( 1 );
