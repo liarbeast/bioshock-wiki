@@ -1,0 +1,17 @@
+/* Only for the sample pages: labels and layout around the real wiki elements */
+.pg-label{margin:var(--space-sm) 0 var(--space-xs);font-size:var(--font-size-small);color:var(--color-subtle)}
+.pg-row{display:flex;flex-wrap:wrap;gap:var(--space-sm);align-items:center}
+.pg-form{display:grid;gap:var(--space-xs);max-width:26rem;margin-bottom:var(--space-md)}
+.pg-clear{display:flow-root}
+.pg-sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:var(--space-sm);font-size:var(--font-size-small)}
+.pg-sw span{display:block;height:64px;margin-bottom:4px;border:1px solid var(--border-color-base);border-radius:var(--border-radius-base)}
+/* Popups are laid out side by side here, instead of on top of the page */
+.pg-menus{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--space-xl);align-items:start}
+.pg-menus .citizen-menu__card,.pg-menus .cdx-menu{position:static!important;clip-path:none!important;transform:none!important;content-visibility:visible!important;width:100%!important;max-width:100%!important;min-width:0!important;max-height:none!important;margin:0!important}
+.pg-menus .citizen-menu__card-content{opacity:1!important}
+.pg-menus details{display:none}
+.pg-menus .citizen-dropdown,.pg-menus .cdx-dialog,.pg-menus .mw-notification{display:block;width:100%;max-width:none;position:static;transform:none;opacity:1;margin:0}
+.pg-menus .cdx-menu__listbox{margin:0;padding:0;list-style:none}
+.pg-menus .cdx-menu-item{margin:0}
+.pg-menus .citizen-main-menu{display:block;padding:var(--space-xs)}
+.pg-menus .cdx-dialog{font-family:var(--font-family-base)}

@@ -8,13 +8,32 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 
 ## Making changes
 
-1. Change the file here, in a pull request.
-2. Test it on your personal styling page, `User:<name>/citizen.css`, which only you see.
-3. Merge it into `main`, then copy the whole file to its wiki page and save.
+Try things out in the [design playground](https://liarbeast.github.io/bioshock-wiki/) first. It shows sample wiki pages styled with the `css/Citizen.css` from this repository.
+
+1. Open the playground. Use the controls, or edit the CSS directly. The sample page changes as you go, and nobody else sees it.
+2. Choose **Copy CSS**, then **Edit on GitHub**. Replace the whole file with what you copied, and propose the change. If you can't edit this repository, GitHub makes a copy (a fork) for you and opens a pull request from there.
+3. To show others your version before it's merged, send them `https://liarbeast.github.io/bioshock-wiki/playground/?from=<your GitHub name>:<branch>`.
+4. After the pull request is merged into `main`, someone with interface administrator rights copies the whole file to its wiki page and saves it.
+
+You can also edit `css/Citizen.css` on GitHub directly. The playground shows an edit on `main` about a minute after it's saved, and a branch opened with `?from=` within about five minutes.
 
 The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
+
+## The playground on your own computer
+
+Run this in the repository folder, then open <http://localhost:8000/>. Edit `css/Citizen.css` in any code editor, save, and return to the browser tab to see the change.
+
+```
+python3 -m http.server
+```
+
+The playground needs no build step. The sample pages are the `.html` files in `playground/`, so add elements there if one is missing. `playground/skin.css` is the wiki software's own styling, compiled for Citizen 3.24.0 and MediaWiki 1.47.1. When the wiki moves to a newer version, update the versions in `playground/build/build.sh` and run it.
+
+It's a close copy of the wiki, not the wiki itself: pages made by extensions or scripts, such as the editor, aren't included. The text and pictures are stand-ins.
+
+`playground/` contains code from Citizen, MediaWiki, Codex and PortableInfobox, under the GNU General Public License in `playground/LICENSE`.
 
 ## Fonts
 

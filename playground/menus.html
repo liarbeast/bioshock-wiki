@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="client-js skin-theme-clientpref-night citizen-feature-autohide-navigation-clientpref-0 citizen-feature-image-dimming-clientpref-0 citizen-feature-pure-black-clientpref-0 citizen-feature-custom-font-size-clientpref-standard citizen-feature-custom-width-clientpref-standard citizen-feature-performance-mode-clientpref-1 citizen-header-position-left citizen-header-position-mobile-bottom">
+<head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><title>Menus and popups (sample)</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="skin.css"><link rel="stylesheet" href="sample.css"><style id="site-css"></style></head>
+<body class="skin-citizen skin--responsive mediawiki ltr sitedir-ltr citizen-page-aside-enabled menus">
+
+<a class="mw-jump-link citizen-jump-link" href="#bodyContent">Jump to content</a>
+<header class="mw-header citizen-header">
+	<div class="citizen-header__logo">
+		<a href="#" class="mw-logo citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet" title="Main page">
+			<img class="mw-logo-icon" src="data:image&#x2F;svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2231%22%20fill%3D%22%2312303d%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%23daba91%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%228%22%20fill%3D%22%23daba91%22%2F%3E%3C%2Fsvg%3E 
+" alt="" aria-hidden="true" height="32" width="32">
+<span class="citizen-ui-icon mw-ui-icon-home mw-ui-icon-wikimedia-home"></span>		</a>
+	</div>
+<div class="citizen-search citizen-header__item citizen-dropdown">
+	<details id="citizen-search-details" class="citizen-dropdown-details">
+		<summary
+			id="citizen-search-summary"
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet"
+			title="Toggle search [&#x2F;]"
+			aria-details="citizen-search__card">
+			<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+				<circle cx="8" cy="8" r="6" fill="none" stroke="currentcolor" stroke-width="2"/>
+				<line class="citizen-icon-search__handle" x1="12.5" y1="12.5" x2="18" y2="18" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+				<line class="citizen-icon-search__close" x1="3.6" y1="3.6" x2="16.4" y2="16.4" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+				<line class="citizen-icon-search__close" x1="16.4" y1="3.6" x2="3.6" y2="16.4" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+			</svg>
+			<span>Toggle search</span>
+		</summary>
+	</details>
+	<div role="search" id="citizen-search__card" class="citizen-search-box citizen-search__card citizen-menu__card">
+		<div class="citizen-menu__card-content">
+			<form action="#" class="citizen-search__form" id="searchform" autocomplete="off">
+				<input type="hidden" name="title" value="Search">
+				<label class="citizen-search__formIcon" for="searchInput">
+					<span class="citizen-search__icon citizen-ui-icon mw-ui-icon-wikimedia-search"></span>
+					<span class="screen-reader-text">Search</span>
+				</label>
+				<input type="search" name="search" placeholder="Search BioShock Wiki" id="searchInput">
+			</form>
+		</div>
+	</div>
+</div>
+	<div class="citizen-drawer citizen-header__item citizen-dropdown">
+		<details class="citizen-dropdown-details">
+			<summary
+				class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet"
+				title="Toggle menu"
+				aria-details="citizen-drawer__card">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+					<rect x="1" y="3" width="18" height="2" fill="currentcolor" rx="1"/>
+					<rect x="1" y="9" width="18" height="2" fill="currentcolor" rx="1"/>
+					<rect x="1" y="15" width="18" height="2" fill="currentcolor" rx="1"/>
+				</svg>
+				<span>Toggle menu</span>
+			</summary>		</details>
+		<div id="citizen-drawer__card" class="citizen-drawer__card citizen-menu__card">
+			<div class="citizen-menu__card-content">
+				<div class="citizen-drawer__header">
+					<a href="#" class="mw-logo citizen-drawer__logo" title="Main page">
+						<img class="mw-logo-icon" src="data:image&#x2F;svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2231%22%20fill%3D%22%2312303d%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%23daba91%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%228%22%20fill%3D%22%23daba91%22%2F%3E%3C%2Fsvg%3E 
+" alt="" aria-hidden="true" height="80" width="80" loading="lazy">
+					</a>
+					<div class="citizen-drawer__siteinfo">
+<ul class="citizen-siteStats" role="list" aria-label="">
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--articles" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article" title="articles"></span>
+		<span>1,204</span>
+		<span class="citizen-siteStats__label">articles</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--images" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-image mw-ui-icon-wikimedia-image" title="files"></span>
+		<span>86</span>
+		<span class="citizen-siteStats__label">files</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--users" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar" title="users"></span>
+		<span>3</span>
+		<span class="citizen-siteStats__label">users</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--edits" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit" title="edits"></span>
+		<span>9,310</span>
+		<span class="citizen-siteStats__label">edits</span>
+	</li>
+</ul>
+						<div class="mw-logo-wordmark">BioShock Wiki</div>
+					</div>
+				</div>
+					<section id="citizen-main-menu" class="citizen-main-menu citizen-drawer__menu">
+<nav
+	id="p-navigation"
+	class="citizen-menu mw-portlet p-navigation"
+	aria-label="Navigation"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Navigation
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-home mw-ui-icon-wikimedia-home"></span><span>Main page</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span><span>Recent changes</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-die mw-ui-icon-wikimedia-die"></span><span>Random page</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-help mw-ui-icon-wikimedia-help"></span><span>Help</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-games"
+	class="citizen-menu mw-portlet p-games"
+	aria-label="Games"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Games
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock 2</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock Infinite</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-tb"
+	class="citizen-menu mw-portlet p-tb"
+	aria-label="Tools"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Tools
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-upload mw-ui-icon-wikimedia-upload"></span><span>Upload file</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-specialPages mw-ui-icon-wikimedia-specialPages"></span><span>Special pages</span></a></li>			
+		</ul>
+		
+	</div></nav>
+					</section>			</div>
+		</div>
+	</div>	<div class="citizen-header__inner">
+		<div class="citizen-header__start"></div>
+		<div class="citizen-header__end">
+			<div class="citizen-preferences-dropdown citizen-header__item citizen-dropdown">
+				<details id="citizen-preferences-details" class="citizen-dropdown-details">
+					<summary
+						class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+						title="Toggle preferences menu"
+						aria-details="citizen-preferences-dropdown__card">
+						<span class="citizen-ui-icon mw-ui-icon-wikimedia-configure"></span>
+						<span>Toggle preferences menu</span>
+					</summary>
+				</details>
+				<div id="citizen-preferences-dropdown__card" class="citizen-menu__card">
+					<div class="citizen-menu__card-content">
+						<div id="citizen-preferences-content" class="citizen-preferences">
+							<div class="citizen-preferences-skeleton" role="status" aria-busy="true" aria-live="polite">
+								<div class="citizen-preferences-skeleton__heading"></div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__heading"></div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+							</div>
+							<div class="citizen-preferences-error" role="alert" hidden>
+								<p class="citizen-preferences-error__message">Couldn&#39;t load preferences. Check your connection and try again.</p>
+								<button class="cdx-button citizen-preferences-error__retry" type="button">
+									Retry
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+<div class="citizen-notifications-dropdown citizen-header__item citizen-dropdown">
+	<details id="citizen-notifications-details" class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-notifications-button citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+			title="Notifications"
+			data-counter-text="2"
+			aria-details="citizen-notifications-dropdown__card">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-bell"></span>
+			<span>Notifications</span>
+		</summary>
+	</details>
+	<div id="citizen-notifications-dropdown__card" class="citizen-menu__card">
+		<div class="citizen-menu__card-content">
+			<div id="citizen-notifications-content" class="citizen-notifications">
+				<div class="citizen-notifications__placeholder">
+					<div class="citizen-notifications__placeholder-header">
+						<h2 class="citizen-notifications__placeholder-title">Notifications</h2>
+					</div>
+						<div class="citizen-notifications__placeholder-body" role="status" aria-busy="true" aria-live="polite">
+								<div class="citizen-notifications__placeholder-item">
+									<span class="citizen-notifications__placeholder-icon"></span>
+									<span class="citizen-notifications__placeholder-line citizen-notifications__placeholder-line--title"></span>
+									<span class="citizen-notifications__placeholder-line citizen-notifications__placeholder-line--meta"></span>
+								</div>
+								<div class="citizen-notifications__placeholder-item">
+									<span class="citizen-notifications__placeholder-icon"></span>
+									<span class="citizen-notifications__placeholder-line citizen-notifications__placeholder-line--title"></span>
+									<span class="citizen-notifications__placeholder-line citizen-notifications__placeholder-line--meta"></span>
+								</div>
+						</div>
+					<div class="citizen-notifications__error" role="alert" hidden>
+						<p>Couldn&#39;t load notifications. Check your connection and try again.</p>
+						<button class="cdx-button citizen-notifications__retry" type="button">
+							Retry
+						</button>
+					</div>
+					<footer class="citizen-notifications__placeholder-footer">
+						<a class="citizen-notifications__placeholder-history cdx-button cdx-button--fake-button cdx-button--fake-button--enabled" href="#">
+							<span class="citizen-ui-icon mw-ui-icon-wikimedia-history"></span>
+							All notifications
+						</a>
+						<a class="citizen-notifications__placeholder-prefs cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only" href="#" title="Notification preferences" aria-label="Notification preferences">
+							<span class="citizen-ui-icon mw-ui-icon-wikimedia-settings"></span>
+						</a>
+					</footer>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+			<div class="citizen-userMenu citizen-header__item citizen-dropdown">
+				<details class="citizen-dropdown-details">
+					<summary
+						class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+						title="Toggle personal menu"
+						aria-details="citizen-userMenu__card">
+						<span class="citizen-ui-icon mw-ui-icon-wikimedia-userAvatar"></span>
+						<span>Toggle personal menu</span>
+					</summary>
+				</details>
+				<div id="citizen-userMenu__card" class="citizen-menu__card">
+					<div class="citizen-menu__card-content">
+<div class="citizen-userInfo">
+	<div class="citizen-userInfo-title">
+		<div>Not logged in</div>
+	</div>
+	<div class="citizen-userInfo-text">
+		<div>Your edits will show your IP address.</div>
+	</div>
+</div><nav
+	id="p-personal"
+	class="citizen-menu mw-portlet p-personal"
+	aria-label="Account"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Account
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="pt-createaccount" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar"></span><span>Create account</span></a></li><li id="pt-login" class="mw-list-item"><a data-mw="interface" href="#"><span>Log in</span></a></li>			
+		</ul>
+		
+	</div></nav>
+					</div>
+				</div>
+			</div>		</div>
+	</div>
+</header>
+<div class="citizen-page-container">
+	<div class="citizen-sitenotice-container"></div>
+	<main class="mw-body" id="content">
+<header class="mw-body-header citizen-page-header" id="citizen-page-header">
+	<div class="citizen-page-header-inner">
+<div class="citizen-page-heading">
+	<div class="firstHeading-container">
+		<h1 id="firstHeading" class="firstHeading mw-first-heading">Menus and popups</h1>
+
+		<div class="mw-indicators">
+		</div>	</div>
+	<div id="siteSub">Everything that opens on top of a page, shown open side by side</div>
+</div><div class="citizen-page-actions">
+<div class="citizen-share-trigger citizen-header__item">
+	<button
+		type="button"
+		id="citizen-share"
+		class="citizen-share citizen-cdx-button--size-large cdx-button cdx-button--weight-quiet cdx-button--icon-only"
+		title="Share this page"
+		aria-label="Share this page"
+		
+	>
+		<span class="citizen-ui-icon mw-ui-icon-wikimedia-share"></span>
+		<span>Share this page</span>
+	</button>
+</div>
+	<div class="citizen-page-actions__tabs">
+<nav
+	id="p-views"
+	class="citizen-menu mw-portlet p-views"
+	
+	
+	
+>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="ca-history" class="mw-list-item"><a data-mw="interface" href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet"><span class="citizen-ui-icon mw-ui-icon-history mw-ui-icon-wikimedia-history"></span><span>View history</span></a></li><li id="ca-edit" class="mw-list-item"><a data-mw="interface" href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--action-progressive cdx-button--weight-primary"><span class="citizen-ui-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit"></span><span>Edit source</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-associated-pages"
+	class="citizen-menu mw-portlet p-associated-pages"
+	
+	
+	
+>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="ca-nstab-main" class="selected mw-list-item"><a data-mw="interface" href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>Page</span></a></li><li id="ca-talk" class="mw-list-item"><a data-mw="interface" href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet"><span class="citizen-ui-icon mw-ui-icon-speechBubble mw-ui-icon-wikimedia-speechBubble"></span><span>Discussion</span></a></li>			
+		</ul>
+		
+	</div></nav>
+	</div>
+<div
+	id="citizen-page-more-dropdown"
+	class="citizen-page-actions-more citizen-page-actions__item citizen-dropdown"
+>
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+			title="More actions"
+			aria-details="citizen-page-actions-more__card">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-ellipsis"></span>
+			<span>More actions</span>
+		</summary>
+	</details>
+	<div id="citizen-page-actions-more__card" class="citizen-menu__card">
+		<div class="citizen-menu__card-content">
+<nav
+	id="p-cactions"
+	class="citizen-menu mw-portlet p-cactions"
+	aria-label="More actions"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		More actions
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-move mw-ui-icon-wikimedia-move"></span><span>Move</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-star mw-ui-icon-wikimedia-star"></span><span>Watch</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-article-tools"
+	class="citizen-menu mw-portlet p-article-tools"
+	aria-label="Page tools"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Page tools
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-link mw-ui-icon-wikimedia-link"></span><span>What links here</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span><span>Related changes</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-printer mw-ui-icon-wikimedia-printer"></span><span>Printable version</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-info mw-ui-icon-wikimedia-info"></span><span>Page information</span></a></li>			
+		</ul>
+		
+	</div></nav>
+		</div>
+	</div>
+</div></div>	</div>
+</header>
+<div id="citizen-page-header-sticky-sentinel"></div>
+		<div class="citizen-body-container">
+			<div id="bodyContent" class="citizen-body">
+				<div id="contentSub"></div>
+				
+				
+				<div id="mw-content-text" class="mw-body-content"><div class="mw-parser-output"><div class="pg-menus"><div class="pg-card"><p class="pg-label">Main menu</p><div class="citizen-drawer citizen-header__item citizen-dropdown">
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet"
+			title="Toggle menu"
+			aria-details="citizen-drawer__card">
+			<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+				<rect x="1" y="3" width="18" height="2" fill="currentcolor" rx="1"/>
+				<rect x="1" y="9" width="18" height="2" fill="currentcolor" rx="1"/>
+				<rect x="1" y="15" width="18" height="2" fill="currentcolor" rx="1"/>
+			</svg>
+			<span>Toggle menu</span>
+		</summary>	</details>
+	<div id="citizen-drawer__card" class="citizen-drawer__card citizen-menu__card">
+		<div class="citizen-menu__card-content">
+			<div class="citizen-drawer__header">
+				<a href="#" class="mw-logo citizen-drawer__logo" title="Main page">
+					<img class="mw-logo-icon" src="data:image&#x2F;svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2231%22%20fill%3D%22%2312303d%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%23daba91%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%228%22%20fill%3D%22%23daba91%22%2F%3E%3C%2Fsvg%3E 
+" alt="" aria-hidden="true" height="80" width="80" loading="lazy">
+				</a>
+				<div class="citizen-drawer__siteinfo">
+<ul class="citizen-siteStats" role="list" aria-label="">
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--articles" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article" title="articles"></span>
+		<span>1,204</span>
+		<span class="citizen-siteStats__label">articles</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--images" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-image mw-ui-icon-wikimedia-image" title="files"></span>
+		<span>86</span>
+		<span class="citizen-siteStats__label">files</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--users" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar" title="users"></span>
+		<span>3</span>
+		<span class="citizen-siteStats__label">users</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--edits" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit" title="edits"></span>
+		<span>9,310</span>
+		<span class="citizen-siteStats__label">edits</span>
+	</li>
+</ul>
+					<div class="mw-logo-wordmark">BioShock Wiki</div>
+				</div>
+			</div>
+				<section id="citizen-main-menu" class="citizen-main-menu citizen-drawer__menu">
+<nav
+	id="p-navigation"
+	class="citizen-menu mw-portlet p-navigation"
+	aria-label="Navigation"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Navigation
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-home mw-ui-icon-wikimedia-home"></span><span>Main page</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span><span>Recent changes</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-die mw-ui-icon-wikimedia-die"></span><span>Random page</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-help mw-ui-icon-wikimedia-help"></span><span>Help</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-games"
+	class="citizen-menu mw-portlet p-games"
+	aria-label="Games"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Games
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock 2</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span>BioShock Infinite</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-tb"
+	class="citizen-menu mw-portlet p-tb"
+	aria-label="Tools"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Tools
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-upload mw-ui-icon-wikimedia-upload"></span><span>Upload file</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-specialPages mw-ui-icon-wikimedia-specialPages"></span><span>Special pages</span></a></li>			
+		</ul>
+		
+	</div></nav>
+				</section>		</div>
+	</div>
+</div></div><div class="pg-card"><p class="pg-label">Account menu</p><div class="citizen-userMenu citizen-header__item citizen-dropdown">
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+			title="Toggle personal menu"
+			aria-details="citizen-userMenu__card">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-userAvatar"></span>
+			<span>Toggle personal menu</span>
+		</summary>
+	</details>
+	<div id="citizen-userMenu__card" class="citizen-menu__card">
+		<div class="citizen-menu__card-content">
+<div class="citizen-userInfo">
+	<div class="citizen-userInfo-title">
+		<div>Not logged in</div>
+	</div>
+	<div class="citizen-userInfo-text">
+		<div>Your edits will show your IP address.</div>
+	</div>
+</div><nav
+	id="p-personal"
+	class="citizen-menu mw-portlet p-personal"
+	aria-label="Account"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Account
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="pt-createaccount" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar"></span><span>Create account</span></a></li><li id="pt-login" class="mw-list-item"><a data-mw="interface" href="#"><span>Log in</span></a></li>			
+		</ul>
+		
+	</div></nav>
+		</div>
+	</div>
+</div></div><div class="pg-card"><p class="pg-label">More actions</p><div
+	id="citizen-page-more-dropdown"
+	class="citizen-page-actions-more citizen-page-actions__item citizen-dropdown"
+>
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+			title="More actions"
+			aria-details="citizen-page-actions-more__card">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-ellipsis"></span>
+			<span>More actions</span>
+		</summary>
+	</details>
+	<div id="citizen-page-actions-more__card" class="citizen-menu__card">
+		<div class="citizen-menu__card-content">
+<nav
+	id="p-cactions"
+	class="citizen-menu mw-portlet p-cactions"
+	aria-label="More actions"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		More actions
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-move mw-ui-icon-wikimedia-move"></span><span>Move</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-star mw-ui-icon-wikimedia-star"></span><span>Watch</span></a></li>			
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-article-tools"
+	class="citizen-menu mw-portlet p-article-tools"
+	aria-label="Page tools"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Page tools
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+<li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-link mw-ui-icon-wikimedia-link"></span><span>What links here</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span><span>Related changes</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-printer mw-ui-icon-wikimedia-printer"></span><span>Printable version</span></a></li><li id="" class="mw-list-item"><a data-mw="interface" href="#"><span class="citizen-ui-icon mw-ui-icon-info mw-ui-icon-wikimedia-info"></span><span>Page information</span></a></li>			
+		</ul>
+		
+	</div></nav>
+		</div>
+	</div>
+</div></div><div class="pg-card"><p class="pg-label">Search</p><div class="citizen-dropdown"><details open></details><div class="citizen-menu__card"><div class="citizen-menu__card-content"><form class="citizen-search__form"><label class="citizen-search__formIcon"><span class="citizen-ui-icon mw-ui-icon-wikimedia-search"></span></label><input id="searchInput" type="search" value="Rapture"></form><ul class="cdx-menu__listbox pg-res"><li class="cdx-menu-item cdx-menu-item--enabled cdx-menu-item--highlighted">Rapture</li><li class="cdx-menu-item cdx-menu-item--enabled">Rapture Central Control</li><li class="cdx-menu-item cdx-menu-item--enabled">Rapture Metro</li></ul></div></div></div></div><div class="pg-card"><p class="pg-label">Dialog</p><div class="cdx-dialog"><header class="cdx-dialog__header cdx-dialog__header--default"><div class="cdx-dialog__header__title-group"><h2 class="cdx-dialog__header__title">Delete this draft?</h2></div></header><div class="cdx-dialog__body"><p>Your changes will be lost.</p></div><footer class="cdx-dialog__footer cdx-dialog__footer--default"><div class="cdx-dialog__footer__actions"><button type="button" class="cdx-button cdx-button--action-destructive cdx-button--weight-primary" >Delete</button><button type="button" class="cdx-button " >Keep editing</button></div></footer></div></div><div class="pg-card"><p class="pg-label">Notice</p><div class="mw-notification mw-notification-visible"><div class="mw-notification-content">Your edit was saved.</div></div></div><div class="pg-card"><p class="pg-label">List under a field</p><div class="cdx-select-vue"><div class="cdx-select-vue__handle" tabindex="0">BioShock 2</div></div><div class="cdx-menu"><ul class="cdx-menu__listbox"><li class="cdx-menu-item cdx-menu-item--enabled">BioShock</li><li class="cdx-menu-item cdx-menu-item--enabled cdx-menu-item--selected">BioShock 2</li><li class="cdx-menu-item cdx-menu-item--enabled">BioShock Infinite</li></ul></div></div></div></div></div>
+			</div>
+			<footer class="citizen-page-footer">
+				
+					<div class="page-info">
+					    <section id="lastmod" class="page-info__item">
+					        <div class="page-info__label">Last edited</div>
+					        <div class="page-info__text">27 December 2026</div>
+					    </section>
+					    <section id="copyright" class="page-info__item">
+					        <div class="page-info__label">Licence</div>
+					        <div class="page-info__text">Text is available under <a href="#">CC BY-SA</a></div>
+					    </section>
+					</div>
+			</footer>		</div>
+	</main>
+	
+
+<footer class="mw-footer citizen-footer" >
+	<div class="citizen-footer__container">
+		<section class="citizen-footer__content">
+			<div class="citizen-footer__siteinfo">
+				<div id="footer-sitetitle" class="citizen-footer__sitetitle mw-wiki-title">
+					<img class="mw-logo-icon" src="data:image&#x2F;svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2231%22%20fill%3D%22%2312303d%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%23daba91%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%228%22%20fill%3D%22%23daba91%22%2F%3E%3C%2Fsvg%3E 
+" alt="" aria-hidden="true" loading="lazy" height="48" width="48">
+					<div class="mw-logo-wordmark">BioShock Wiki</div>
+				</div>
+				<p id="footer-desc" class="citizen-footer__desc">A community-run encyclopedia about the BioShock series.</p>
+			</div>
+<nav id="footer-places" >
+	<ul>
+		<li id="a"><a href="#">Privacy policy</a></li>
+		<li id="b"><a href="#">About BioShock Wiki</a></li>
+		<li id="c"><a href="#">Disclaimers</a></li>
+	</ul>
+</nav>		</section>
+		<section class="citizen-footer__bottom">
+			<div id="footer-tagline">Would you kindly help us improve it?</div>
+		</section>
+	</div>
+</footer>
+</div>
+
+<script src="frame.js"></script></body></html>
