@@ -3,13 +3,6 @@
 // The text sent to the sample page is the same text that "Copy CSS" gives.
 // Only the test images are added for the preview.
 const $ = ( id ) => document.getElementById( id );
-// The repository this copy belongs to. A fork published with GitHub Pages finds itself.
-const site = /^([\w-]+)\.github\.io$/.exec( location.hostname );
-const REPO = { owner: site ? site[ 1 ] : 'liarbeast', name: site && location.pathname.split( '/' )[ 1 ] || 'bioshock-wiki', branch: 'main' };
-// playground/?from=name:branch shows the CSS of someone's fork or branch, before it is merged
-const from = /^([\w-]+):([\w./-]+)$/.exec( new URLSearchParams( location.search ).get( 'from' ) || '' );
-const SOURCE = from ? `https://raw.githubusercontent.com/${ from[ 1 ] }/${ REPO.name }/${ from[ 2 ] }/css/Citizen.css` : '../css/Citizen.css';
-
 // The light-mode values come first in Citizen.css, the dark-mode ones after this selector
 const DARK = ':root.skin-theme-clientpref-night';
 const FONT_FILES = '/* Font files';
@@ -72,17 +65,17 @@ const CONTROLS = [
 ];
 // Addresses the wiki gives to files with these names
 const PATTERN_URL = { png: '6/60/Site-pattern.png', jpg: 'b/b8/Site-pattern.jpg', svg: '0/08/Site-pattern.svg' };
-const KEY = 'bw-playground:' + SOURCE;
-// repo: the CSS on GitHub. doc.base: the CSS being worked on. doc.was: the values in it.
+const KEY = 'bw-playground';
+// saved: the CSS in the file. doc.base: the CSS being worked on. doc.was: the values in it.
 // doc.now: the values the controls have been set to.
-let repo = '', fonts = null, doc = null, comparing = false, ready = false;
+let saved = '', doc = null, comparing = false, ready = false, handle = null;
 let view = { page: 'article', mode: 'dark', size: 'full', panel: 'controls' };
 const past = [];
 const start = ( css ) => {
 	const was = read( css );
 	return { base: css, was, now: was };
 };
-const edited = () => build( doc ) !== repo;
+const edited = () => build( doc ) !== saved;
 
 // A lighter (positive) or darker (negative) version of a colour, for hover and pressed
 function shade( hex, by ) {
@@ -247,8 +240,9 @@ const say = ( t ) => {
 	$( 'status' ).textContent = t;
 };
 function send() {
-	if ( ready && doc ) {
-		$( 'frame' ).contentWindow.postMessage( { css: comparing ? repo : build( doc, true ), dark: view.mode === 'dark' }, '*' );
+	if ( ready ) {
+		// Until the file is chosen, the sample page loads css/Citizen.css itself
+		$( 'frame' ).contentWindow.postMessage( { css: !doc ? null : comparing ? saved : build( doc, true ), dark: view.mode === 'dark' }, '*' );
 	}
 }
 // Remembers unfinished work in this browser, shortly after each change and when the page closes
@@ -259,12 +253,14 @@ function store() {
 	// Test images are left out: they are often too large to store
 	const images = { headerImg: '', patternImg: '' };
 	try {
-		localStorage.setItem( KEY, JSON.stringify( { repo, base: doc.base, now: { ...doc.now, ...images }, view } ) );
+		localStorage.setItem( KEY, JSON.stringify( { saved, base: doc.base, now: { ...doc.now, ...images } } ) );
 	} catch ( e ) {}
 }
 function keep() {
-	clearTimeout( timer );
-	timer = setTimeout( store, 300 );
+	if ( doc ) {
+		clearTimeout( timer );
+		timer = setTimeout( store, 300 );
+	}
 }
 addEventListener( 'pagehide', () => {
 	if ( timer ) {
@@ -295,11 +291,19 @@ function refresh( key ) {
 	}
 }
 function marks() {
+	const css = doc && view.panel === 'css';
 	$( 'undo' ).disabled = !past.length;
-	$( 'reset' ).disabled = $( 'compare' ).disabled = !edited();
-	document.body.classList.toggle( 'wide', view.panel === 'css' );
-	$( 'controls' ).hidden = view.panel === 'css';
-	$( 'editor' ).hidden = view.panel !== 'css';
+	$( 'save' ).disabled = $( 'reset' ).disabled = $( 'compare' ).disabled = !doc || !edited();
+	$( 'copy' ).hidden = $( 'reset' ).hidden = $( 'panels' ).hidden = !doc;
+	$( 'save' ).hidden = !doc || !handle;
+	// Without direct access to the file, choosing it again is how a newer version gets in
+	$( 'open' ).hidden = doc && handle;
+	$( 'open' ).className = doc ? '' : 'main';
+	$( 'copy' ).className = doc && !handle ? 'main' : '';
+	$( 'why' ).hidden = !!doc;
+	document.body.classList.toggle( 'wide', !!css );
+	$( 'controls' ).hidden = !doc || css;
+	$( 'editor' ).hidden = !css;
 	$( 'compare' ).setAttribute( 'aria-pressed', comparing );
 	for ( const [ id, k ] of [ [ 'pages', 'page' ], [ 'modes', 'mode' ], [ 'sizes', 'size' ], [ 'panels', 'panel' ] ] ) {
 		for ( const b of $( id ).children ) {
@@ -453,15 +457,15 @@ $( 'compare' ).onclick = () => {
 	send();
 };
 $( 'reset' ).onclick = () => {
-	change( 'reset', start( repo ) );
+	change( 'reset', start( saved ) );
 	fill();
-	say( 'This is the CSS on GitHub again. Undo brings your changes back.' );
+	say( 'This is the saved file again. Undo brings your changes back.' );
 };
 $( 'copy' ).onclick = async () => {
 	const images = doc.now.headerImg || doc.now.patternImg ? ' Your test images also have to be uploaded to the wiki.' : '';
 	try {
 		await navigator.clipboard.writeText( build( doc ) );
-		say( 'Copied. On GitHub, replace the whole file with it.' + images );
+		say( 'Copied. Replace everything in css/Citizen.css, or in MediaWiki:Citizen.css on the wiki, with it.' + images );
 	} catch ( e ) {
 		view.panel = 'css';
 		marks();
@@ -469,65 +473,121 @@ $( 'copy' ).onclick = async () => {
 		say( 'The browser refused to copy. Copy the selected text instead.' + images );
 	}
 };
-$( 'github' ).href = `https://github.com/${ from ? from[ 1 ] : REPO.owner }/${ REPO.name }/edit/${ from ? from[ 2 ] : REPO.branch }/css/Citizen.css`;
 
-async function get( url ) {
-	const r = await fetch( url, { cache: 'no-store' } );
-	if ( !r.ok ) {
-		throw new Error( `${ url }: ${ r.status }` );
+// handle: Chrome and Edge give a page lasting access to a chosen file, so it can be saved and watched.
+// Other browsers only hand over its text once.
+function showFile( css, note ) {
+	const mine = doc && edited() && build( doc ) !== css;
+	saved = css;
+	if ( doc ) {
+		change( 'file', start( css ) );
+	} else {
+		doc = start( css );
+		note = restore() || note;
+		refresh();
 	}
-	return r;
+	fill();
+	say( note + ( mine ? ' Undo brings your own changes back.' : '' ) );
 }
-// Looks for new CSS when you come back to this tab, for example after an edit on GitHub or in a code editor
-async function check() {
-	if ( !doc || document.hidden ) {
+// Brings back unfinished work from an earlier visit
+function restore() {
+	try {
+		const old = JSON.parse( localStorage.getItem( KEY ) );
+		const mine = start( old.base );
+		mine.now = { ...mine.now, ...old.now };
+		if ( build( mine ) === saved || build( mine ) === old.saved ) {
+			return '';
+		}
+		if ( old.saved === saved ) {
+			doc = mine;
+			return 'Your unfinished changes are back. They are not in the file yet.';
+		}
+		past.push( mine );
+		return 'Showing the newest file. Undo brings your own unfinished changes back.';
+	} catch ( e ) {
+		return '';
+	}
+}
+async function openFile( file, h ) {
+	if ( file.name !== 'Citizen.css' ) {
+		say( `That was ${ file.name }. Choose Citizen.css in the css folder.` );
 		return;
+	}
+	const css = await file.text();
+	handle = h;
+	showFile( css, h ? 'Changes stay on this page until you save them.' : 'Changes stay on this page. Copy the CSS when you are done.' );
+}
+$( 'open' ).onclick = async () => {
+	if ( !window.showOpenFilePicker ) {
+		$( 'pick' ).value = '';
+		$( 'pick' ).click();
+		return;
+	}
+	try {
+		const [ h ] = await showOpenFilePicker( { types: [ { description: 'CSS', accept: { 'text/css': [ '.css' ] } } ] } );
+		await openFile( await h.getFile(), h );
+	} catch ( e ) {
+		if ( e.name !== 'AbortError' ) {
+			say( 'The file could not be opened. Try again.' );
+		}
+	}
+};
+$( 'pick' ).onchange = ( e ) => {
+	if ( e.target.files[ 0 ] ) {
+		openFile( e.target.files[ 0 ], null );
+	}
+};
+// Loads the file again if it was changed somewhere else, such as in a code editor
+let busy = false;
+async function check() {
+	if ( !handle || busy ) {
+		return false;
 	}
 	let css;
 	try {
-		css = await ( await get( SOURCE ) ).text();
+		css = await ( await handle.getFile() ).text();
 	} catch ( e ) {
-		return;
+		return false;
 	}
-	if ( css !== repo ) {
-		const mine = edited() && build( doc ) !== css;
-		repo = css;
-		change( 'repo', start( css ) );
-		fill();
-		say( 'Showing the newest CSS.' + ( mine ? ' Undo brings your own changes back.' : '' ) );
+	// Some editors empty a file for a moment while saving it
+	if ( busy || !css || css === saved ) {
+		return false;
 	}
+	showFile( css, 'Citizen.css was changed outside this page. Showing the new version.' );
+	return true;
 }
-document.addEventListener( 'visibilitychange', check );
-addEventListener( 'focus', check );
-
-( async () => {
-	try {
-		[ repo, fonts ] = await Promise.all( [ get( SOURCE ).then( ( r ) => r.text() ), get( 'fonts.json' ).then( ( r ) => r.json() ) ] );
-	} catch ( e ) {
-		say( location.protocol === 'file:' ? 'Open this page through a web server: see the README.' : from ? `No css/Citizen.css found for ${ from[ 1 ] }:${ from[ 2 ] }.` : 'The CSS could not be loaded. Reload the page.' );
+$( 'save' ).onclick = async () => {
+	// Never write over a change that has not been shown yet
+	if ( busy || await check() ) {
 		return;
 	}
-	doc = start( repo );
-	let note = from ? `Showing ${ from[ 1 ] }’s version, “${ from[ 2 ] }”.` : 'This is the CSS on GitHub. Changes here stay in your browser.';
+	busy = true;
+	const css = build( doc );
 	try {
-		const saved = JSON.parse( localStorage.getItem( KEY ) );
-		view = { ...view, ...saved.view };
-		const mine = start( saved.base );
-		mine.now = { ...mine.now, ...saved.now };
-		if ( build( mine ) !== repo && build( mine ) !== saved.repo ) {
-			if ( saved.repo === repo ) {
-				doc = mine;
-				note = 'Your unfinished changes are back. They are only in this browser.';
-			} else {
-				past.push( mine );
-				note = 'Showing the newest CSS. Undo brings your own unfinished changes back.';
-			}
-		}
-	} catch ( e ) {}
-	controls();
-	fill();
-	refresh();
-	load();
-	say( note );
-} )();
+		const out = await handle.createWritable();
+		await out.write( css );
+		await out.close();
+		saved = css;
+		marks();
+		keep();
+		say( 'Saved in css/Citizen.css.' + ( doc.now.headerImg || doc.now.patternImg ? ' Your test images also have to be uploaded to the wiki.' : '' ) );
+	} catch ( e ) {
+		say( 'Not saved. Allow the browser to change the file, or use Copy CSS.' );
+	}
+	busy = false;
+};
+setInterval( () => {
+	if ( !document.hidden ) {
+		check();
+	}
+}, 1000 );
+addEventListener( 'focus', () => {
+	if ( !doc ) {
+		send();
+	}
+} );
+
+controls();
+marks();
+load();
 }

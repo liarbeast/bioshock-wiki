@@ -51,18 +51,21 @@ aside{display:flex;flex-direction:column}.save,#controls{flex:none}
 <div class="seg" id="pages" role="group" aria-label="Sample page"><button data-v="article">Article</button><button data-v="elements">All elements</button><button data-v="menus">Menus and popups</button></div>
 <div class="seg" id="modes" role="group" aria-label="Colour mode"><button data-v="dark">Dark</button><button data-v="light">Light</button></div>
 <div class="seg" id="sizes" role="group" aria-label="Screen size"><button data-v="full">Desktop</button><button data-v="tablet">Tablet</button><button data-v="phone">Phone</button></div>
-<div class="r"><button id="undo">Undo</button><button id="compare" aria-pressed="false">Show version on GitHub</button></div>
+<div class="r"><button id="undo">Undo</button><button id="compare" aria-pressed="false">Show saved file</button></div>
 </header>
 <div id="stage"><iframe id="frame" title="Sample wiki page"></iframe></div>
 <aside>
 <div class="save">
-<div class="r"><button class="main" id="copy">Copy CSS</button><a class="b" id="github" href="https://github.com/liarbeast/bioshock-wiki" target="_blank" rel="noopener">Edit on GitHub</a><button id="reset">Discard changes</button></div>
-<p class="note" id="status" role="status">Loading the CSS…</p>
-<div class="seg" id="panels" role="group" aria-label="Way of editing"><button data-v="controls">Controls</button><button data-v="css">CSS</button></div>
+<p class="note" id="status" role="status">Showing css/Citizen.css from this folder. After you save it in a code editor, come back here to see the change.</p>
+<div class="r"><button class="main" id="open">Choose Citizen.css</button><button class="main" id="save" hidden>Save to Citizen.css</button><button id="copy" hidden>Copy CSS</button><button id="reset" hidden>Discard changes</button></div>
+<p class="note" id="why">To change the design here, choose the file Citizen.css in the css folder. Browsers only let a page read a file that you pick yourself.</p>
+<input type="file" id="pick" accept=".css" aria-label="Citizen.css" hidden>
+<div class="seg" id="panels" role="group" aria-label="Way of editing" hidden><button data-v="controls">Controls</button><button data-v="css">CSS</button></div>
 </div>
-<div id="controls"></div>
+<div id="controls" hidden></div>
 <div id="editor" hidden><textarea id="code" aria-label="CSS" spellcheck="false" wrap="off"></textarea></div>
 </aside>
+<script src="fonts.js"></script>
 <script src="playground.js"></script>
 </body>
 </html>
