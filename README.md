@@ -27,13 +27,14 @@ The pages use the wiki software's own styling (`pages/skin.css`, from Citizen 3.
 
 ## Fonts
 
-Headings use Josefin Sans and body text uses Figtree, both served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
+Headings use Josefin Sans and body text uses Figtree and quotes use Lora Italic, all served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
 
 ## Header image and background
 
-Three layers, all set in the `:root` block at the top of `css/Citizen.css`:
+These layers are all set in the `:root` block at the top of `css/Citizen.css`:
 
-- **Header image:** `File:Site-header.jpg` on the wiki. It fills a strip 200 to 320px high, depending on the window width, and fades out downwards. It is much fainter in light mode so dark text stays readable.
+- **Header image:** `File:Site-header.jpg` on the wiki. It is 360 to 760px high, depending on the window width, stays on screen and fades out downwards. In dark mode a black layer covers it: 60% (`--bw-header-shade`) at the top of the page, 80% after 120px of scrolling (`--bw-header-scrolled`). It is much fainter in light mode so dark text stays readable.
+- **Light rays and film grain:** four soft rays at the top (`--bw-ray`) and a fine grain over the header image (`--bw-grain-opacity`). Both are drawn in CSS and are off in the skin's performance mode.
 - **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
 - **Pattern:** none yet. The layer is ready: upload the image to the wiki and set `--bw-pattern-image` to its address. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
 
@@ -42,6 +43,10 @@ The file addresses depend on the exact file names. To change an image, upload a 
 ## File names on the wiki
 
 Files used by the site design start with `Site-`, such as `Site-header.jpg`, `Site-pattern.svg` and `Site-logo.svg`. Add `[[Category:Site design]]` to their file pages. Renaming one breaks its address in the CSS, so update the CSS at the same time.
+
+## Text
+
+Text colours share one tint, `--bw-text-hue`. The lines below it set the lightness of strong, normal and quiet text for each mode.
 
 ## Buttons
 
@@ -61,4 +66,4 @@ Menus, search, dialogs and notices have the page's background colour and small c
 
 ## Infoboxes
 
-Infoboxes use the skin's "surface 2" colour in both modes, with a thin border and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
+Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.

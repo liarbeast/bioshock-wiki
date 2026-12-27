@@ -5,12 +5,21 @@
 	--font-family-citizen-base: 'Figtree';
 	/* Headings */
 	--bw-font-heading: 'Josefin Sans', sans-serif;
+	/* Quotes: only the italic is loaded, further down */
+	--bw-font-quote: 'Lora', serif;
 
 	/* Header image, and a background pattern to be added later */
 	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg' );
-	--bw-header-position: 50% 50%;
-	--bw-header-height: clamp( 200px, 17vw, 320px );
+	--bw-header-position: 50% 0%;
+	--bw-header-height: clamp( 360px, 38vw, 760px );
 	--bw-header-opacity: 0.32;
+	/* A see-through layer over the image, only used in dark mode */
+	--bw-header-shade: transparent;
+	/* Colour and strength of the light rays at the top of the page */
+	--bw-ray: rgba( 235, 252, 255, 0.275 );
+	/* Film grain: black specks, turned white in dark mode */
+	--bw-grain-image: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.8 0 0 0 -.6'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E" );
+	--bw-grain-opacity: 0.04;
 	--bw-pattern-image: none;
 	--bw-pattern-size: 160px auto;
 	--bw-pattern-opacity: 0.04;
@@ -48,22 +57,55 @@
 	--backdrop-filter-frosted-glass: none !important;
 	--bw-scoop: 10px;
 	--bw-scoop-small: 6px;
+	--bw-line-ink: #000;
 
-	/* Background colour: hue 0-360, kept separate from the link colour */
+	/* Background colours: page background (0) to strongest highlight (4).
+	   The hue, 0-360, is shared by all of them and separate from the link colour. */
 	--bw-background-hue: 215;
-	--color-surface-0: oklch( var( --color-surface-0-oklch__l ) var( --color-surface-0-oklch__c ) var( --bw-background-hue ) );
-	--color-surface-1: oklch( var( --color-surface-1-oklch__l ) var( --color-surface-1-oklch__c ) var( --bw-background-hue ) );
-	--color-surface-2: oklch( var( --color-surface-2-oklch__l ) var( --color-surface-2-oklch__c ) var( --bw-background-hue ) );
-	--color-surface-3: oklch( var( --color-surface-3-oklch__l ) var( --color-surface-3-oklch__c ) var( --bw-background-hue ) );
-	--color-surface-4: oklch( var( --color-surface-4-oklch__l ) var( --color-surface-4-oklch__c ) var( --bw-background-hue ) );
+	--color-surface-0: oklch( 96% 0.01 var( --bw-background-hue ) );
+	--color-surface-1: oklch( 94% 0.015 var( --bw-background-hue ) );
+	--color-surface-2: oklch( 92% 0.02 var( --bw-background-hue ) );
+	--color-surface-3: oklch( 90% 0.03 var( --bw-background-hue ) );
+	--color-surface-4: oklch( 88% 0.04 var( --bw-background-hue ) );
+	/* Text: headings, body text (and pointed at), quiet text such as captions, and
+	   hints in empty fields. A grey with a little of the page's blue-green. */
+	--bw-text-hue: 212;
+	--color-emphasized: oklch( 16% 0.03 var( --bw-text-hue ) );
+	--color-base: oklch( 26% 0.035 var( --bw-text-hue ) );
+	--color-base--hover: oklch( 16% 0.03 var( --bw-text-hue ) );
+	--color-subtle: oklch( 42% 0.045 var( --bw-text-hue ) );
+	--color-placeholder: oklch( 48% 0.04 var( --bw-text-hue ) );
+	/* Behind open menus on small screens */
+	--background-color-backdrop-light: color-mix( in oklch, var( --color-surface-0 ) calc( var( --backdrop-opacity ) * 100% ), transparent );
 }
 
-/* Dark mode: a little lighter than Citizen's near-black.
+/* Dark mode: a deep blue-green instead of Citizen's near-black.
+   The second number, colour strength, grows with the first, lightness. That way
+   every layer looks equally blue-green, and none looks grey.
+   To go back to the earlier, lighter version: page 18% 0.025,
+   then 20% 0.028, 22% 0.031, 24% 0.034 and 26% 0.036.
    The two blocks are the same: chosen dark mode, and dark set by the device. */
-:root.skin-theme-clientpref-night {
-	--color-surface-0-oklch__l: 18%;
-	--color-surface-0-oklch__c: 0.025;
-	--bw-header-opacity: 0.5;
+:root.skin-theme-clientpref-night,
+:root.skin-theme-clientpref-black {
+	--color-surface-0: oklch( 15% 0.021 var( --bw-background-hue ) );
+	--color-surface-1: oklch( 18% 0.025 var( --bw-background-hue ) );
+	--color-surface-2: oklch( 20% 0.028 var( --bw-background-hue ) );
+	--color-surface-3: oklch( 22% 0.031 var( --bw-background-hue ) );
+	--color-surface-4: oklch( 24% 0.034 var( --bw-background-hue ) );
+	--color-surface-1--hover: oklch( 22% 0.031 var( --bw-background-hue ) );
+	--color-surface-1--active: oklch( 14% 0.02 var( --bw-background-hue ) );
+	--color-surface-2--hover: oklch( 24% 0.034 var( --bw-background-hue ) );
+	--color-surface-2--active: oklch( 16% 0.022 var( --bw-background-hue ) );
+	--color-emphasized: oklch( 95% 0.01 var( --bw-text-hue ) );
+	--color-base: oklch( 84% 0.02 var( --bw-text-hue ) );
+	--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
+	--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
+	--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+	--bw-header-opacity: 0.8;
+	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
+	--bw-header-scrolled: 0.5;
+	--bw-ray: rgba( 158, 230, 247, 0.15 );
+	--bw-line-ink: #fff;
 	--bw-hover: rgba( 255, 255, 255, 0.08 );
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 	--bw-pattern-filter: invert( 1 );
@@ -75,9 +117,25 @@
 
 @media ( prefers-color-scheme: dark ) {
 	:root.skin-theme-clientpref-os {
-		--color-surface-0-oklch__l: 18%;
-		--color-surface-0-oklch__c: 0.025;
-		--bw-header-opacity: 0.5;
+		--color-surface-0: oklch( 15% 0.021 var( --bw-background-hue ) );
+		--color-surface-1: oklch( 18% 0.025 var( --bw-background-hue ) );
+		--color-surface-2: oklch( 20% 0.028 var( --bw-background-hue ) );
+		--color-surface-3: oklch( 22% 0.031 var( --bw-background-hue ) );
+		--color-surface-4: oklch( 24% 0.034 var( --bw-background-hue ) );
+		--color-surface-1--hover: oklch( 22% 0.031 var( --bw-background-hue ) );
+		--color-surface-1--active: oklch( 14% 0.02 var( --bw-background-hue ) );
+		--color-surface-2--hover: oklch( 24% 0.034 var( --bw-background-hue ) );
+		--color-surface-2--active: oklch( 16% 0.022 var( --bw-background-hue ) );
+		--color-emphasized: oklch( 95% 0.01 var( --bw-text-hue ) );
+		--color-base: oklch( 84% 0.02 var( --bw-text-hue ) );
+		--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
+		--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
+		--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+		--bw-header-opacity: 0.8;
+		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
+		--bw-header-scrolled: 0.5;
+		--bw-ray: rgba( 158, 230, 247, 0.15 );
+		--bw-line-ink: #fff;
 		--bw-hover: rgba( 255, 255, 255, 0.08 );
 		--bw-active: rgba( 255, 255, 255, 0.14 );
 		--bw-pattern-filter: invert( 1 );
@@ -88,6 +146,44 @@
 	}
 }
 
+/* Dark mode for visitors who switched on "pure black": no colour in the background.
+   In Citizen 4 this is a theme of its own, called black. */
+:root.skin-theme-clientpref-night.citizen-feature-pure-black-clientpref-1,
+:root.skin-theme-clientpref-black {
+	--color-surface-0: oklch( 0% 0 0 );
+	--color-surface-1: oklch( 2% 0 0 );
+	--color-surface-2: oklch( 4% 0 0 );
+	--color-surface-3: oklch( 6% 0 0 );
+	--color-surface-4: oklch( 8% 0 0 );
+	--color-surface-1--hover: oklch( 6% 0 0 );
+	--color-surface-1--active: oklch( 0% 0 0 );
+	--color-surface-2--hover: oklch( 8% 0 0 );
+	--color-surface-2--active: oklch( 0% 0 0 );
+}
+
+@media ( prefers-color-scheme: dark ) {
+	:root.skin-theme-clientpref-os.citizen-feature-pure-black-clientpref-1 {
+		--color-surface-0: oklch( 0% 0 0 );
+		--color-surface-1: oklch( 2% 0 0 );
+		--color-surface-2: oklch( 4% 0 0 );
+		--color-surface-3: oklch( 6% 0 0 );
+		--color-surface-4: oklch( 8% 0 0 );
+		--color-surface-1--hover: oklch( 6% 0 0 );
+		--color-surface-1--active: oklch( 0% 0 0 );
+		--color-surface-2--hover: oklch( 8% 0 0 );
+		--color-surface-2--active: oklch( 0% 0 0 );
+	}
+}
+
+/* Performance mode, for slower devices: no decorative images */
+:root.citizen-feature-performance-mode-clientpref-1 {
+	--bw-header-image: none;
+	--bw-header-shade: transparent;
+	--bw-ray: transparent;
+	--bw-grain-image: none;
+	--bw-pattern-image: none;
+}
+
 h1,
 h2,
 h3,
@@ -95,6 +191,29 @@ h4,
 h5,
 h6 {
 	font-family: var( --bw-font-heading );
+}
+
+/* Bullets: diamonds, open ones for lists inside a list. With :where(), any
+   template that styles its own list still wins. */
+:where( .mw-parser-output ul ) {
+	list-style-type: '\25C6\00A0\00A0\00A0';
+}
+
+:where( .mw-parser-output ul ul ) {
+	list-style-type: '\25C7\00A0\00A0\00A0';
+}
+
+:where( .mw-parser-output ul ) > li::marker {
+	font-size: 0.6em;
+}
+
+/* Quotes. The speaker's name keeps the normal font. */
+blockquote {
+	font-family: var( --bw-font-quote );
+}
+
+blockquote cite {
+	font-family: var( --font-family-base );
 }
 
 /* Selected text: dark on gold in both modes, also in the editors */
@@ -197,8 +316,9 @@ div.cm-editor .cm-selectionBackground {
 /* Infoboxes. The colours are repeated here because the PortableInfobox
    extension uses its own fixed near-black in dark mode, not the skin's. */
 .portable-infobox {
-	--pi-background: var( --color-surface-2 );
-	--pi-secondary-background: var( --color-surface-3 );
+	--pi-background: var( --color-surface-1 );
+	--bw-line-background: var( --color-surface-1 );
+	--pi-secondary-background: var( --color-surface-2 );
 	--pi-border-color: var( --border-color-base );
 	--pi-item-spacing: 12px 16px;
 	--pi-width: 300px;
@@ -222,6 +342,53 @@ div.cm-editor .cm-selectionBackground {
 	padding-bottom: 20px;
 }
 
+/* No lines between the rows */
+.portable-infobox .pi-border-color {
+	border-width: 0;
+}
+
+/* Section titles: centred, between art deco lines. Each side is three thin lines,
+   the middle one longest, which start at the title. Groups that fold open
+   and side-by-side tables keep only the centred title: Citizen's arrow or the
+   table layout is in the way there. */
+.portable-infobox .pi-header {
+	padding-block: 18px 10px;
+	font-family: var( --bw-font-heading );
+	font-size: var( --font-size-small );
+	font-weight: var( --font-weight-normal );
+	color: var( --color-subtle );
+	text-align: center;
+	background: none;
+}
+
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ) {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::before,
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+	content: '';
+	flex: 1;
+	min-width: 16px;
+	height: 7px;
+	background:
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 0 / 45% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 50% / 100% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
+}
+
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+	transform: scaleX( -1 );
+}
+
+/* Galleries: the frame around each picture has the infobox's colour and border */
+li.gallerybox div.thumb {
+	background-color: var( --color-surface-1 );
+	border-color: var( --border-color-base );
+}
+
 /* Browsers without corner-shape: cut the corners out with a mask instead,
    and redraw the border along each curve. */
 @supports not ( corner-shape: scoop ) {
@@ -236,12 +403,16 @@ div.cm-editor .cm-selectionBackground {
 	.oo-ui-menuSelectWidget,
 	.oo-ui-popupWidget-popup,
 	.portable-infobox {
+		/* The border colour, mixed with the background so that it isn't see-through.
+		   Otherwise it gets darker where the straight and curved lines meet. */
+		--bw-line: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) );
+		border-color: var( --bw-line );
 		border-radius: 0;
 		background-image:
-			radial-gradient( circle at 0 0, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
-			radial-gradient( circle at 100% 0, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
-			radial-gradient( circle at 0 100%, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) ),
-			radial-gradient( circle at 100% 100%, var( --border-color-base ) calc( var( --bw-corner ) + 1px ), transparent calc( var( --bw-corner ) + 1.5px ) );
+			radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+			radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+			radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+			radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
 		background-origin: border-box;
 		-webkit-mask:
 			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
@@ -256,17 +427,202 @@ div.cm-editor .cm-selectionBackground {
 	}
 }
 
-/* Header image: fades out into the background colour */
+/* Footer: no background of its own, with a line above it */
+.citizen-footer {
+	background-color: transparent;
+	border-top: 1px solid var( --border-color-base );
+}
+
+/* Header image: a gradient darkens it from top to bottom, into the
+   background colour. In light mode it lightens instead. */
 .citizen-page-container::before {
 	content: '';
 	position: absolute;
 	z-index: -1;
 	inset: 0 0 auto;
 	height: var( --bw-header-height );
-	background: var( --bw-header-image ) var( --bw-header-position ) / cover no-repeat;
+	background:
+		linear-gradient( var( --bw-header-shade ), var( --bw-header-shade ) ),
+		var( --bw-header-image ) var( --bw-header-position ) / cover no-repeat;
 	opacity: var( --bw-header-opacity );
-	-webkit-mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.67 ) 40%, transparent );
-	mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.67 ) 40%, transparent );
+	-webkit-mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.92 ) 15%, rgba( 0, 0, 0, 0.74 ) 32%, rgba( 0, 0, 0, 0.5 ) 50%, rgba( 0, 0, 0, 0.26 ) 68%, rgba( 0, 0, 0, 0.08 ) 85%, transparent );
+	mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.92 ) 15%, rgba( 0, 0, 0, 0.74 ) 32%, rgba( 0, 0, 0, 0.5 ) 50%, rgba( 0, 0, 0, 0.26 ) 68%, rgba( 0, 0, 0, 0.08 ) 85%, transparent );
+	pointer-events: none;
+}
+
+/* Subtle parallax: the header image stays on screen and drifts up by 15% of
+   its height in total, reached at the bottom of the page. Browsers without
+   scroll animations, and visitors who prefer reduced motion, get an image
+   that scrolls away with the page. */
+@supports ( animation-timeline: scroll() ) {
+	@media ( prefers-reduced-motion: no-preference ) {
+		.citizen-page-container::before {
+			position: fixed;
+			animation: bw-header-drift linear both, bw-header-dim linear both;
+			animation-timeline: scroll( root ), scroll( root );
+			animation-range: normal, 0 120px;
+		}
+	}
+}
+
+@keyframes bw-header-drift {
+	to {
+		transform: translateY( -15% );
+	}
+}
+
+/* Dark mode: the image gets darker over the first 120px of scrolling, from
+   60% to 80% black. --bw-header-scrolled is the part of its light that is
+   left: 0.2 / 0.4 = 0.5. Light mode has no value, so nothing changes. */
+@keyframes bw-header-dim {
+	from {
+		filter: brightness( 1 );
+	}
+
+	to {
+		filter: brightness( var( --bw-header-scrolled, 1 ) );
+	}
+}
+
+/* Light seen from under water: four soft rays, two on each side, that fall
+   from the top of the page and scroll away with it. Each ray fades in and out and turns and drifts a
+   little by itself, in small steps to save the visitor's battery. Two or three show at
+   any time.
+   Visitors who prefer reduced motion see all four, fainter and standing still. */
+.citizen-page-container::after,
+.mw-body::after,
+.citizen-body-container::before,
+.citizen-body-container::after {
+	content: '';
+	position: absolute;
+	z-index: -1;
+	top: -20px;
+	height: 800px;
+	background: conic-gradient( at 50% -325px, transparent 171deg, color-mix( in srgb, var( --bw-ray ) 35%, transparent ) 175.5deg, var( --bw-ray ) 180deg, color-mix( in srgb, var( --bw-ray ) 35%, transparent ) 184.5deg, transparent 189deg );
+	opacity: 0.5;
+	-webkit-mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.6 ) 15%, rgba( 0, 0, 0, 0.3 ) 35%, rgba( 0, 0, 0, 0.1 ) 65%, transparent );
+	mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.6 ) 15%, rgba( 0, 0, 0, 0.3 ) 35%, rgba( 0, 0, 0, 0.1 ) 65%, transparent );
+	transform: rotate( var( --bw-tilt ) );
+	transform-origin: 50% 0;
+	pointer-events: none;
+}
+
+.citizen-page-container::after {
+	--bw-delay: 0s;
+	--bw-tilt: 8deg;
+	--bw-turn: 1.5deg;
+	--bw-drift: -18px;
+	left: calc( 9% - 188px );
+	width: 375px;
+}
+
+.mw-body::after {
+	--bw-delay: -6s;
+	--bw-tilt: -4deg;
+	--bw-turn: -1.5deg;
+	--bw-drift: 18px;
+	left: calc( 80% - 175px );
+	width: 350px;
+}
+
+.citizen-body-container::before {
+	--bw-delay: -12s;
+	--bw-tilt: 4deg;
+	--bw-turn: -1.5deg;
+	--bw-drift: 20px;
+	left: calc( 23% - 213px );
+	width: 425px;
+}
+
+.citizen-body-container::after {
+	--bw-delay: -18s;
+	--bw-tilt: -8deg;
+	--bw-turn: 1.5deg;
+	--bw-drift: -20px;
+	left: calc( 94% - 163px );
+	width: 325px;
+}
+
+/* A ray near the edge can stick out: no sideways scrolling */
+.citizen-page-container {
+	position: relative;
+	overflow-x: clip;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.citizen-page-container::after,
+	.mw-body::after,
+	.citizen-body-container::before,
+	.citizen-body-container::after {
+		animation: bw-ray 24s var( --bw-delay ) steps( 60 ) infinite;
+	}
+}
+
+/* Pins the rays to the screen and moves them up along with the page. It looks
+   the same as scrolling, but the tops of the rays stay out of sight when the
+   page bounces past its top edge on a Mac. */
+@supports ( animation-timeline: scroll() ) {
+	@media ( prefers-reduced-motion: no-preference ) {
+		.citizen-page-container::after,
+		.mw-body::after,
+		.citizen-body-container::before,
+		.citizen-body-container::after {
+			position: fixed;
+			animation: bw-ray 24s var( --bw-delay ) steps( 60 ) infinite, bw-ray-scroll linear both;
+			animation-timeline: auto, scroll( root );
+			animation-range: normal, 0px 1000px;
+		}
+	}
+}
+
+@keyframes bw-ray-scroll {
+	to {
+		transform: translateY( -1000px ) rotate( var( --bw-tilt ) );
+	}
+}
+
+/* How far a ray turns (--bw-turn) and moves (--bw-drift) to each side */
+@keyframes bw-ray {
+	0% {
+		opacity: 0;
+		rotate: calc( -1 * var( --bw-turn ) );
+		translate: calc( -1 * var( --bw-drift ) );
+	}
+
+	25% {
+		opacity: 1;
+		rotate: calc( -0.375 * var( --bw-turn ) );
+		translate: calc( -0.375 * var( --bw-drift ) );
+	}
+
+	55% {
+		opacity: 1;
+		rotate: calc( 0.375 * var( --bw-turn ) );
+		translate: calc( 0.375 * var( --bw-drift ) );
+	}
+
+	80%,
+	100% {
+		opacity: 0;
+		rotate: var( --bw-turn );
+		translate: var( --bw-drift );
+	}
+}
+
+/* Film grain: a fine, still noise over the header image, under the text. It
+   fades out with the image: over the plain page it would change the colour, and
+   the page would no longer match the side bar. */
+body::after {
+	content: '';
+	position: fixed;
+	z-index: -1;
+	inset: 0 0 auto;
+	height: var( --bw-header-height );
+	background: var( --bw-grain-image ) 0 0 / 200px;
+	filter: var( --bw-pattern-filter, none );
+	opacity: var( --bw-grain-opacity );
+	-webkit-mask-image: linear-gradient( #000 40%, transparent );
+	mask-image: linear-gradient( #000 40%, transparent );
 	pointer-events: none;
 }
 
@@ -287,7 +643,12 @@ div.cm-editor .cm-selectionBackground {
 
 @media print {
 	.citizen-page-container::before,
-	.mw-body::before {
+	.citizen-page-container::after,
+	.citizen-body-container::before,
+	.citizen-body-container::after,
+	body::after,
+	.mw-body::before,
+	.mw-body::after {
 		display: none;
 	}
 }
@@ -350,5 +711,25 @@ div.cm-editor .cm-selectionBackground {
 	font-weight: 100 700;
 	font-display: swap;
 	src: url(https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4Vn8sig.woff2) format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* latin-ext */
+@font-face {
+	font-family: 'Lora';
+	font-style: italic;
+	font-weight: 400 700;
+	font-display: swap;
+	src: url(https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LL_tLtfOm84TX.woff2) format('woff2');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+	font-family: 'Lora';
+	font-style: italic;
+	font-weight: 400 700;
+	font-display: swap;
+	src: url(https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LIftLtfOm8w.woff2) format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
