@@ -1,0 +1,108 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card with the Power to the People upgrades of one BioShock or BioShock 2 weapon. The third upgrade is only for BioShock 2.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The name of the file, starting with File:. Not a link.",
+			"type": "line",
+			"required": true,
+			"example": "File:22.png"
+		},
+		"imgwidth": {
+			"label": "Picture width",
+			"description": "The width of the picture.",
+			"type": "line",
+			"default": "128px"
+		},
+		"name1": {
+			"label": "Name 1",
+			"description": "The name of the first upgrade.",
+			"type": "content",
+			"suggested": true
+		},
+		"caption1": {
+			"label": "In-game text 1",
+			"description": "The text that the game shows for it.",
+			"type": "content"
+		},
+		"effect1": {
+			"label": "Effect 1",
+			"description": "What it does.",
+			"type": "content"
+		},
+		"name2": {
+			"label": "Name 2",
+			"description": "The name of the second upgrade.",
+			"type": "content",
+			"suggested": false
+		},
+		"caption2": {
+			"label": "In-game text 2",
+			"description": "The text that the game shows for it.",
+			"type": "content"
+		},
+		"effect2": {
+			"label": "Effect 2",
+			"description": "What it does.",
+			"type": "content"
+		},
+		"name3": {
+			"label": "Name 3",
+			"description": "The name of the final upgrade.",
+			"type": "content",
+			"suggested": false
+		},
+		"caption3": {
+			"label": "In-game text 3",
+			"description": "The text that the game shows for it.",
+			"type": "content"
+		},
+		"effect3": {
+			"label": "Effect 3",
+			"description": "What it does.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"imgwidth",
+		"name1",
+		"caption1",
+		"effect1",
+		"name2",
+		"caption2",
+		"effect2",
+		"name3",
+		"caption3",
+		"effect3"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Upgrades
+|icon     = File:22.png
+|name1    = Increased damage
+|caption1 = An ammunition accelerator increases the damage done by the pistol.
+|effect1  = Increases the Pistol's damage output by 25%.
+|name2    = Increased clip size
+|caption2 = An auto-loading magazine effectively quadruples the magazine size of the pistol.
+|effect2  = Allows the player to fire 24 shots without reloading instead of the standard 6.
+}}
+</pre>
+{{Upgrades
+|icon     = File:22.png
+|name1    = Increased damage
+|caption1 = An ammunition accelerator increases the damage done by the pistol.
+|effect1  = Increases the Pistol's damage output by 25%.
+|name2    = Increased clip size
+|caption2 = An auto-loading magazine effectively quadruples the magazine size of the pistol.
+|effect2  = Allows the player to fire 24 shots without reloading instead of the standard 6.
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

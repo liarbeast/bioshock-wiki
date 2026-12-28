@@ -1,0 +1,66 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The base of every notice: a slim bar with an icon. Use it to make a notice template, not directly in articles.",
+	"params": {
+		"type": {
+			"label": "Type",
+			"description": "Leave empty for a normal notice. A warning is orange with a triangle.",
+			"type": "line",
+			"suggestedvalues": [
+				"warning"
+			]
+		},
+		"header": {
+			"label": "Main message",
+			"description": "The first sentence.",
+			"type": "content",
+			"suggested": true
+		},
+		"content": {
+			"label": "Explanation",
+			"description": "What comes after it, on the same line.",
+			"type": "content",
+			"suggested": true
+		},
+		"note": {
+			"label": "Extra line",
+			"description": "A second line below it.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"type",
+		"header",
+		"content",
+		"note"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Mbox
+|header  = This article needs more pictures.
+|content = You can help by [[Special:Upload|adding some]].
+}}
+{{Mbox
+|type    = warning
+|content = Spoiler warning: significant plot details follow.
+}}
+</pre>
+{{Mbox
+|header  = This article needs more pictures.
+|content = You can help by [[Special:Upload|adding some]].
+}}
+{{Mbox
+|type    = warning
+|content = Spoiler warning: significant plot details follow.
+}}
+
+==Old settings==
+Notices that came from Fandom still pass <code>image</code>, <code>px</code>, <code>quote</code>, <code>character</code> and colours. They are ignored and can be removed.
+
+==Changing the look==
+This page is the only one with the layout of notices. The colours, spacing and corners come from <code>.bw-notice</code> in [[MediaWiki:Citizen.css]].

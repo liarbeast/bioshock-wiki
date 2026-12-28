@@ -1,0 +1,40 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A box with a title and a sound player.",
+	"params": {
+		"audioname": {
+			"label": "Title",
+			"description": "The name of the sound.",
+			"type": "content",
+			"required": true
+		},
+		"audiofile": {
+			"label": "Sound",
+			"description": "A link to the sound file. It becomes a player.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Name.ogg]]"
+		}
+	},
+	"paramOrder": [
+		"audioname",
+		"audiofile"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Listen
+|audioname = The Wild Bunny
+|audiofile = [[File:Sander Cohen - The Wild Bunny.ogg]]
+}}
+</pre>
+{{Listen
+|audioname = The Wild Bunny
+|audiofile = [[File:Sander Cohen - The Wild Bunny.ogg]]
+}}
+
+The old setting <code>type</code> is ignored. The box is an infobox, so its look comes from <code>.portable-infobox</code> in [[MediaWiki:Citizen.css]].

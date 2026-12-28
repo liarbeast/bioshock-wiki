@@ -1,0 +1,86 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card for one piece of Gear.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the Gear.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"effect": {
+			"label": "Effect",
+			"description": "What the Gear does.",
+			"type": "content",
+			"required": true
+		},
+		"location": {
+			"label": "Location",
+			"description": "Where it is found.",
+			"type": "content"
+		},
+		"exclusive in": {
+			"label": "Exclusive in",
+			"description": "The download pack that is needed for it.",
+			"type": "content"
+		},
+		"advanced variant of": {
+			"label": "Advanced variant of",
+			"description": "The Gear that this one improves on.",
+			"type": "content"
+		},
+		"advanced variant": {
+			"label": "Advanced variant",
+			"description": "The improved version of this Gear.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"effect",
+		"location",
+		"exclusive in",
+		"advanced variant of",
+		"advanced variant"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Gearinfo
+|icon         = [[File:Extra-extra.png|150px]]
+|name         = Extra! Extra!
+|caption      = When found, Voxophones provide Silver Eagles.
+|effect       = When found, [[Voxophone]]s provide [[Silver Eagle]]s.
+|location     = On a table in [[The Blue Ribbon]] Restaurant.
+|exclusive in = [[Columbia's Finest]] and the upgrade pack DLC.
+}}
+</pre>
+{{Gearinfo
+|icon         = [[File:Extra-extra.png|150px]]
+|name         = Extra! Extra!
+|caption      = When found, Voxophones provide Silver Eagles.
+|effect       = When found, [[Voxophone]]s provide [[Silver Eagle]]s.
+|location     = On a table in [[The Blue Ribbon]] Restaurant.
+|exclusive in = [[Columbia's Finest]] and the upgrade pack DLC.
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

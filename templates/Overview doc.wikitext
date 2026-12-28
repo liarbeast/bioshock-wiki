@@ -1,0 +1,92 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A small box with links to related articles, for example all lists of Audio Diaries. It has room for 8 links.",
+	"params": {
+		"image": {
+			"label": "Picture",
+			"description": "A picture above the title, as a link to its file.",
+			"type": "content"
+		},
+		"title": {
+			"label": "Title",
+			"description": "The title of the box.",
+			"type": "content",
+			"required": true
+		},
+		"1": {
+			"label": "Link 1",
+			"description": "A link to an article.",
+			"type": "content",
+			"suggested": true
+		},
+		"2": {
+			"label": "Link 2",
+			"description": "A link to an article.",
+			"type": "content",
+			"suggested": true
+		},
+		"3": {
+			"label": "Link 3",
+			"description": "A link to an article.",
+			"type": "content"
+		},
+		"4": {
+			"label": "Link 4",
+			"description": "A link to an article.",
+			"type": "content"
+		},
+		"5": {
+			"label": "Link 5",
+			"description": "A link to an article.",
+			"type": "content"
+		},
+		"6": {
+			"label": "Link 6",
+			"description": "A link to an article.",
+			"type": "content"
+		},
+		"7": {
+			"label": "Link 7",
+			"description": "A link to an article.",
+			"type": "content"
+		},
+		"8": {
+			"label": "Link 8",
+			"description": "A link to an article.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"image",
+		"title",
+		"1",
+		"2",
+		"3",
+		"4",
+		"5",
+		"6",
+		"7",
+		"8"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Overview
+|image = [[File:AudioDiary.png|151px]]
+|title = Audio Diaries
+|[[BioShock Audio Diaries|''BioShock'' Audio Diaries]]
+|[[BioShock 2 Audio Diaries|''BioShock 2'' Audio Diaries]]
+}}
+</pre>
+{{Overview
+|image = [[File:AudioDiary.png|151px]]
+|title = Audio Diaries
+|[[BioShock Audio Diaries|''BioShock'' Audio Diaries]]
+|[[BioShock 2 Audio Diaries|''BioShock 2'' Audio Diaries]]
+}}
+
+It is an infobox with <code>theme="list"</code>, so its look comes from <code>.pi-theme-list</code> in [[MediaWiki:Citizen.css]].

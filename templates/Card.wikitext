@@ -1,0 +1,6 @@
+<div class="bw-panel bw-card"><div class="bw-card__icon">{{{icon|}}}</div><div class="bw-card__text">{{#if:{{{name|}}}|<div class="bw-card__title">{{{name}}}</div>}}{{#if:{{{caption|}}}|
+{{Caption|{{{caption}}}}}
+}}{{{rows|}}}</div></div><noinclude>
+{{Documentation}}
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

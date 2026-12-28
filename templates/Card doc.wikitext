@@ -1,0 +1,64 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The base of every item card: a picture, a title, a text from the game and rows with a label. Use it to make a template, not in articles.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file. Without a picture, the text takes the full width.",
+			"type": "content",
+			"suggested": true
+		},
+		"name": {
+			"label": "Title",
+			"description": "The title of the card.",
+			"type": "content",
+			"suggested": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"rows": {
+			"label": "Rows",
+			"description": "The rows, each made with Template:Card row. Put them against each other with comments, as in the example, so no empty lines appear.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"rows"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Card
+|icon    = [[File:Blood.png]]
+|name    = Bloodlust
+|caption = Be red in tooth and claw!
+|rows    = <!--
+-->{{Card row|Effect|Heals a little with every blow.}}<!--
+-->{{Card row|Cost|20 ADAM}}<!--
+-->}}
+</pre>
+{{Card
+|icon    = [[File:Blood.png]]
+|name    = Bloodlust
+|caption = Be red in tooth and claw!
+|rows    = <!--
+-->{{Card row|Effect|Heals a little with every blow.}}<!--
+-->{{Card row|Cost|20 ADAM}}<!--
+-->}}
+
+==Making a new kind of card==
+#Copy {{t|Tonicinfo}} to a new template and change the rows. A row without a value isn't shown.
+#Give it a documentation page, like [[Template:Tonicinfo/doc]].
+#Add both files to the GitHub repository. The styling guide there, <code>docs/styling.md</code>, explains how.
+
+The look comes from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

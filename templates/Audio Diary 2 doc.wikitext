@@ -1,0 +1,139 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The transcript of an Audio Diary from Burial at Sea, with its portrait, sound and location. Only for articles about one diary.",
+	"params": {
+		"name": {
+			"label": "Title",
+			"description": "The title of the diary.",
+			"type": "line",
+			"required": true
+		},
+		"speaker": {
+			"label": "Speaker",
+			"description": "Who speaks. The names in the list have a portrait.",
+			"type": "line",
+			"required": true,
+			"suggestedvalues": [
+				"Andrew Ryan",
+				"Antonio Rodriguez",
+				"Atlas",
+				"Bert Unger",
+				"Carol Lynn",
+				"Edith Crenshaw",
+				"Edmund Munford",
+				"Emmett Wyman",
+				"Felix Molloy",
+				"Florence Baxter",
+				"Frank Fontaine",
+				"Herschel Weiss",
+				"Johnny Demarco",
+				"Kay Flannigan",
+				"Morris Lauderman",
+				"Moses Lydecker",
+				"Ray Lardner",
+				"Roscoe Mullins",
+				"Sal Cantone",
+				"Samantha Kemp",
+				"Sander Cohen",
+				"Shirley Womack",
+				"Yi Suchong"
+			]
+		},
+		"level": {
+			"label": "Level",
+			"description": "The level where it is found. The article gets the category of that level.",
+			"type": "line",
+			"required": true
+		},
+		"portrait": {
+			"label": "Portrait",
+			"description": "Another picture than the one that belongs to the speaker.",
+			"type": "line"
+		},
+		"date": {
+			"label": "Date",
+			"description": "The date in the game, such as September the 9th, 1893.",
+			"type": "line"
+		},
+		"audio": {
+			"label": "Sound",
+			"description": "A link to the sound file. It becomes a player.",
+			"type": "content",
+			"suggested": true,
+			"example": "[[File:Name.ogg]]"
+		},
+		"transcript": {
+			"label": "Transcript",
+			"description": "What is said, for one speaker.",
+			"type": "content",
+			"suggested": true
+		},
+		"dialog": {
+			"label": "Dialogue",
+			"description": "What is said, for several speakers. Use it instead of the transcript.",
+			"type": "content"
+		},
+		"location": {
+			"label": "Location",
+			"description": "A short description of the exact place.",
+			"type": "content",
+			"suggested": true
+		},
+		"locationimg": {
+			"label": "Picture of the location 1",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc": {
+			"label": "Description of picture 1",
+			"description": "The description of that picture.",
+			"type": "line"
+		},
+		"locationimg2": {
+			"label": "Picture of the location 2",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc2": {
+			"label": "Description of picture 2",
+			"description": "The description of that picture.",
+			"type": "line"
+		},
+		"locationimg3": {
+			"label": "Picture of the location 3",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc3": {
+			"label": "Description of picture 3",
+			"description": "The description of that picture.",
+			"type": "line"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"speaker",
+		"level",
+		"portrait",
+		"date",
+		"audio",
+		"transcript",
+		"dialog",
+		"location",
+		"locationimg",
+		"locationimgdesc",
+		"locationimg2",
+		"locationimgdesc2",
+		"locationimg3",
+		"locationimgdesc3"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Changing the look==
+The box is an infobox. {{t|Audio Diary}}, {{t|Voxophone}} and {{t|Kinetoscope}} work in the same way. The colours, spacing and corners come from <code>.portable-infobox</code> in [[MediaWiki:Citizen.css]].
+
+==Adding a portrait==
+Add the speaker and the picture to the list at the top of this template, in the GitHub repository.

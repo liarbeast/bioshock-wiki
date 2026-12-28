@@ -1,0 +1,11 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Tells readers that someone is rewriting the article. Put it at the top and remove it within about a week. The article is added to the category Under Construction.",
+	"params": {},
+	"paramOrder": [],
+	"format": "inline"
+}
+</templatedata>
+
+To use it, type {{t|Under Construction}}. The look comes from {{t|Mbox}}.

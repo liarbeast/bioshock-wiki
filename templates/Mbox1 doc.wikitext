@@ -1,0 +1,37 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A notice with its first sentence in bold. For new notices, use Mbox.",
+	"params": {
+		"header": {
+			"label": "Main message",
+			"description": "The first sentence.",
+			"type": "content",
+			"suggested": true
+		},
+		"content": {
+			"label": "Explanation",
+			"description": "What comes after it.",
+			"type": "content",
+			"suggested": true
+		}
+	},
+	"paramOrder": [
+		"header",
+		"content"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Mbox1
+|header  = This is the main message.
+|content = This explains it.
+}}
+</pre>
+{{Mbox1
+|header  = This is the main message.
+|content = This explains it.
+}}
