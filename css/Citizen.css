@@ -47,6 +47,9 @@
 	--background-color-progressive--hover: #8f6833;
 	--background-color-progressive--active: #624520;
 
+	/* The line beside quotes: the link gold, softened */
+	--bw-quote-line: color-mix( in srgb, var( --bw-link ) 60%, transparent );
+
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
@@ -232,7 +235,37 @@ h6 {
 
 /* Quotes. The speaker's name keeps the normal font. */
 blockquote {
+	position: relative;
+	display: flow-root;
+	margin-inline: 0;
+	padding-inline-start: calc( var( --space-md ) + 11px );
 	font-family: var( --bw-font-quote );
+}
+
+/* The art deco line beside a quote: one thin line, with a short one on each side of
+   it at the top and bottom. The flow-root above keeps it clear of pictures on the left. */
+blockquote::before {
+	content: '';
+	position: absolute;
+	inset-block: 0;
+	inset-inline-start: 0;
+	width: 7px;
+	--bw-quote-ink: linear-gradient( var( --bw-quote-line ), var( --bw-quote-line ) );
+	background:
+		var( --bw-quote-ink ) 50% 0 / 1px 100% no-repeat,
+		var( --bw-quote-ink ) 0 0 / 1px 14px no-repeat,
+		var( --bw-quote-ink ) 100% 0 / 1px 14px no-repeat,
+		var( --bw-quote-ink ) 0 100% / 1px 14px no-repeat,
+		var( --bw-quote-ink ) 100% 100% / 1px 14px no-repeat;
+}
+
+/* The line is exactly as tall as the text */
+blockquote > p:first-child {
+	margin-top: 0;
+}
+
+blockquote > p:last-child {
+	margin-bottom: 0;
 }
 
 blockquote cite {
@@ -555,7 +588,7 @@ div.cm-editor .cm-selectionBackground {
 }
 
 .bw-card blockquote {
-	margin-block: var( --space-xs );
+	margin-block: var( --space-sm );
 }
 
 .bw-card__row {

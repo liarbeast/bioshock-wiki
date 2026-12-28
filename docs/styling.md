@@ -27,6 +27,7 @@ So change something in the highest layer that fits. For a new gold, change a set
 | `--border-color-base` | Lines and borders |
 | `--bw-link`, `--bw-link-hover`, `--bw-link-active` | Links and small accents |
 | `--bw-button` and the lines below it | Main buttons and selected text |
+| `--bw-quote-line` | The line beside quotes |
 | `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
 | `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
 | `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
@@ -134,6 +135,10 @@ Menus, search, dialogs and notices have the page's background colour and small c
 Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
 
 A picture at the very top of an infobox gets the same 14px of room above it as it has on each side. If you change the infobox width (`--pi-width`), change that number too.
+
+### Quotes
+
+Every `<blockquote>` gets a thin gold line on the left with short lines beside it at the top and bottom, like the stepped lines in infoboxes. That covers `Template:Quote`, and `Template:Caption` in item cards. The rule is `blockquote::before` in `Citizen.css` and its colour is `--bw-quote-line`. The line follows the height of the quote and stays clear of a picture on the left.
 
 ### Notices and spoiler warnings
 
