@@ -9,6 +9,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
+| `templates/Quote.wikitext` | [Template:Quote](https://bioshock.miraheze.org/wiki/Template:Quote) |
 | `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
 | `home/styles.css` | [Template:Homepage/styles.css](https://bioshock.miraheze.org/wiki/Template:Homepage/styles.css) |
 | `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
