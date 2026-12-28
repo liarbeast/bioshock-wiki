@@ -40,7 +40,7 @@ jobs:
                   print(name, error)
                   return False
 
-          old = ["wiki-files.json", "intros/intros.json", *json.load(open("wiki-files.json"))]
+          old = ["wiki-files.json", "intros/intros.json", "intros/descriptions.json", *json.load(open("wiki-files.json"))]
           for attempt in range(6):
               old = [name for name in old if not is_new(name)]
               if not old:
