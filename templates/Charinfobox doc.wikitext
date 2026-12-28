@@ -1,0 +1,168 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The box with facts about a character. Put it at the top of the article. Fields that you leave empty are not shown.",
+	"params": {
+		"name": {
+			"label": "Name",
+			"description": "The full name.",
+			"type": "line",
+			"required": true
+		},
+		"image": {
+			"label": "Picture",
+			"description": "A picture that shows at least the head and shoulders.",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"aliases": {
+			"label": "Aliases",
+			"description": "Other names the character uses.",
+			"type": "content"
+		},
+		"birth": {
+			"label": "Born",
+			"description": "The date of birth.",
+			"type": "content"
+		},
+		"birthplace": {
+			"label": "Birthplace",
+			"description": "Where the character was born.",
+			"type": "content"
+		},
+		"nationality": {
+			"label": "Nationality",
+			"description": "The country the character came from before Rapture or Columbia.",
+			"type": "content"
+		},
+		"arrivedR": {
+			"label": "Arrived in Rapture",
+			"description": "The date, for characters in Rapture.",
+			"type": "content"
+		},
+		"arrivedC": {
+			"label": "Arrived in Columbia",
+			"description": "The date, for characters in Columbia.",
+			"type": "content"
+		},
+		"death": {
+			"label": "Died",
+			"description": "The date of death.",
+			"type": "content"
+		},
+		"deathplace": {
+			"label": "Place of death",
+			"description": "Where the character died.",
+			"type": "content"
+		},
+		"family": {
+			"label": "Family",
+			"description": "Family members, with their relation.",
+			"type": "content"
+		},
+		"affiliation": {
+			"label": "Affiliation",
+			"description": "The company or group the character belongs to.",
+			"type": "content"
+		},
+		"gender": {
+			"label": "Gender",
+			"description": "The gender of the character.",
+			"type": "line",
+			"suggested": true
+		},
+		"height": {
+			"label": "Height",
+			"description": "How tall the character is.",
+			"type": "line"
+		},
+		"hair": {
+			"label": "Hair color",
+			"description": "The color of the hair.",
+			"type": "line"
+		},
+		"eyes": {
+			"label": "Eye color",
+			"description": "The color of the eyes.",
+			"type": "line"
+		},
+		"combattype": {
+			"label": "Combat type",
+			"description": "For enemies: how they fight, such as the type of Splicer or Big Daddy.",
+			"type": "content"
+		},
+		"cosmeticweap": {
+			"label": "Melee weapon",
+			"description": "For characters in BioShock 2 Multiplayer: their own melee weapon.",
+			"type": "content"
+		},
+		"cosmeticmask": {
+			"label": "Mask",
+			"description": "For characters in BioShock 2 Multiplayer: their own mask.",
+			"type": "content"
+		},
+		"game": {
+			"label": "Appears in",
+			"description": "The games, books and other places the character appears in.",
+			"type": "content",
+			"suggested": true
+		},
+		"actor": {
+			"label": "Voice actor",
+			"description": "Who plays the voice.",
+			"type": "content",
+			"suggested": true
+		}
+	},
+	"paramOrder": [
+		"name",
+		"image",
+		"aliases",
+		"birth",
+		"birthplace",
+		"nationality",
+		"arrivedR",
+		"arrivedC",
+		"death",
+		"deathplace",
+		"family",
+		"affiliation",
+		"gender",
+		"height",
+		"hair",
+		"eyes",
+		"combattype",
+		"cosmeticweap",
+		"cosmeticmask",
+		"game",
+		"actor"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Charinfobox
+|name = Sander Cohen
+|image = Sander Cohen.png
+|birthplace = United States
+|gender = Male
+|hair = Black
+|eyes = Hazel
+|combattype = [[Houdini Splicer]]
+|game = ''[[BioShock]]''
+|actor = T. Ryder Smith
+}}
+</pre>
+{{Charinfobox
+|name = Sander Cohen
+|image = Sander Cohen.png
+|birthplace = United States
+|gender = Male
+|hair = Black
+|eyes = Hazel
+|combattype = [[Houdini Splicer]]
+|game = ''[[BioShock]]''
+|actor = T. Ryder Smith
+}}

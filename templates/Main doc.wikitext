@@ -1,0 +1,30 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Points to the article with the full story. Put it right below the title of a section that is only a summary.",
+	"params": {
+		"1": {
+			"label": "Article",
+			"description": "The article to link to. A section works too, such as BioShock#Storyline.",
+			"type": "wiki-page-name",
+			"required": true
+		},
+		"2": {
+			"label": "Link text",
+			"description": "Shown instead of the name of the article.",
+			"type": "line"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Main|BioShock#Storyline|the story of BioShock}}
+</pre>
+{{Main|BioShock#Storyline|the story of BioShock}}

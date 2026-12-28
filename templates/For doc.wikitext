@@ -1,0 +1,50 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Points to another article that readers may be looking for. Put it at the top of the article. It reads \"For ..., see ...\".",
+	"params": {
+		"1": {
+			"label": "Subject",
+			"description": "What the other article is about.",
+			"type": "content",
+			"example": "more information about Security Cameras",
+			"required": true
+		},
+		"2": {
+			"label": "Article",
+			"description": "The article to link to.",
+			"type": "wiki-page-name",
+			"required": true
+		},
+		"3": {
+			"label": "Second article",
+			"description": "One more article to link to.",
+			"type": "wiki-page-name"
+		},
+		"alt2": {
+			"label": "Link text",
+			"description": "Shown instead of the name of the first article.",
+			"type": "line"
+		},
+		"alt3": {
+			"label": "Second link text",
+			"description": "Shown instead of the name of the second article.",
+			"type": "line"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2",
+		"3",
+		"alt2",
+		"alt3"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{For|more information about Security Cameras|Security Camera}}
+</pre>
+{{For|more information about Security Cameras|Security Camera}}
