@@ -1,0 +1,41 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Marks information that only comes from the novel BioShock: Rapture. Put it above the section, and put it below the section again with \"end\" if information from other sources follows.",
+	"params": {
+		"1": {
+			"label": "Kind",
+			"description": "Leave empty if the information isn't confirmed by canon sources. \"semi\": some details might contradict canon. \"contradict\": it contradicts canon. \"end\": the information stops here. \"icon\": a small mark behind a single line, for lists and info boxes.",
+			"type": "line",
+			"suggestedvalues": [
+				"semi",
+				"contradict",
+				"end",
+				"icon"
+			]
+		}
+	},
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Novelsource}}
+{{Novelsource|semi}}
+{{Novelsource|contradict}}
+{{Novelsource|end}}
+</pre>
+{{Novelsource}}
+{{Novelsource|semi}}
+{{Novelsource|contradict}}
+{{Novelsource|end}}
+
+Behind a single line:
+<pre>
+Born in 1914{{Novelsource|icon}}
+</pre>
+Born in 1914{{Novelsource|icon}}
+
+==See also==
+*{{t|Protectorsource}}, for ''The Protector Trials''.
