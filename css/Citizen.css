@@ -342,9 +342,11 @@ div.cm-editor .cm-selectionBackground {
 	border: 1px solid var( --border-color-base );
 }
 
-/* Extra room at the top and bottom, to stay clear of the scoops */
+/* The title: centred, like the picture and the section titles. Extra room at the
+   top and bottom, to stay clear of the scoops. */
 .portable-infobox .pi-title {
 	padding-block: 20px 12px;
+	text-align: center;
 }
 
 .portable-infobox .pi-title + .pi-image {
@@ -360,6 +362,11 @@ div.cm-editor .cm-selectionBackground {
 .portable-infobox [data-item-name='type'] {
 	padding-block: 20px 0;
 	font-size: var( --font-size-small );
+	text-align: center;
+}
+
+.portable-infobox [data-item-name='type'] .pi-data-value {
+	flex: 1;
 }
 
 .portable-infobox [data-item-name='type'] + .pi-title {
