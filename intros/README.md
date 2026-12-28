@@ -169,7 +169,7 @@ Nothing described below made it into the finished game, either because it was cu
 
 _Psychiatrist who took over Rapture_
 
-Andrew Ryan is gone in *BioShock 2*, and **Dr. Sofia Lamb** M.D, Ph.D, has taken over as ruler of Rapture. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded.
+In *BioShock 2*, **Dr. Sofia Lamb** M.D, Ph.D, has taken the place of Andrew Ryan as leader of Rapture. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded.
 
 ## [Alpha Series (Big Daddy)](https://bioshock.miraheze.org/wiki/Alpha_Series_(Big_Daddy))
 
@@ -251,7 +251,7 @@ About a year before Jack sets foot in the city in *BioShock*, the Rapture Civil 
 
 ## [Motorized Patriot](https://bioshock.miraheze.org/wiki/Motorized_Patriot)
 
-_Clockwork hero of Columbia_
+_Clockwork patriot of Columbia_
 
 Great names from the history of the United States served as models for the **Motorized Patriot**, a walking machine made in Columbia that looks like one of them. In *BioShock Infinite* it is one of the enemies known as "Heavy Hitters".
 
@@ -429,7 +429,7 @@ Years before Jack, Subject Delta and Subject Sigma fight the war-torn mutants th
 
 ## [Baby Jane](https://bioshock.miraheze.org/wiki/Baby_Jane)
 
-_Splicer still dreaming of stardom_
+_Splicer who still believes she is a star_
 
 Dreams of a career in show business brought **Baby Jane** to Rapture. Success on the stage never came, but this Splicer model still sees herself as a star and barely notices that society is falling apart around her. What does upset her is the loss of her beauty, about which she can be heard complaining.
 
@@ -597,7 +597,7 @@ De la Plante Tools of Rapture made the **Wrench**, which does its work at close 
 
 _Columbia's ultra-nationalist ruling party_
 
-Politics in Columbia is dominated by the **Founders**, a party with a large following among the citizens. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals. In practice they stand for ultra-nationalism, militarism, jingoism, elitism, white supremacy and an extreme form of xenophobia, and they worship Father Zachary Hale Comstock with fanatical devotion as a divine figure. At the core of their faith is a prophecy. Elizabeth will one day guide them as they purge the "Sodom below" in an apocalypse and rebuild it in the likeness of Columbia, unless a "False Shepherd" manages to turn her from the path. The police and the army of the city are on their side. Their opponents in the ongoing war are the Vox Populi, a resistance movement of anarcho-communists.
+One of the major factions among the citizens of Columbia is the political party of the **Founders**. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals. In practice they stand for ultra-nationalism, militarism, jingoism, elitism, white supremacy and an extreme form of xenophobia, and they worship Father Zachary Hale Comstock with fanatical devotion as a divine figure. At the core of their faith is a prophecy. Elizabeth will one day guide them as they purge the "Sodom below" in an apocalypse and rebuild it in the likeness of Columbia. The Founders also believe that a "False Shepherd" will try to turn her from the path. The police and the army of the city are on their side. Their opponents in the ongoing war are the Vox Populi, a resistance movement of anarcho-communists.
 
 ## [Incinerate!](https://bioshock.miraheze.org/wiki/Incinerate!)
 

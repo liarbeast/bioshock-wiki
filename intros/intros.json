@@ -207,7 +207,7 @@
 		"starts": "'''Dr. Sofia Lamb''' M.D",
 		"length": 291,
 		"sha256": "c210aac1e435bc84",
-		"text": "[[Andrew Ryan]] is gone in ''[[BioShock 2]]'', and '''Dr. Sofia Lamb''' M.D, Ph.D, has taken over as ruler of [[Rapture]]. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded."
+		"text": "In ''[[BioShock 2]]'', '''Dr. Sofia Lamb''' M.D, Ph.D, has taken the place of [[Andrew Ryan]] as leader of [[Rapture]]. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded."
 	},
 	{
 		"page": "Alpha Series (Big Daddy)",
@@ -767,7 +767,7 @@
 		"starts": "The '''Founders''' are",
 		"length": 1291,
 		"sha256": "35c6a0adf7421d26",
-		"text": "Politics in [[Columbia]] is dominated by the '''Founders''', a party with a large following among the [[Columbia Citizen|citizens]]. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals.<ref>[http://gamescatalyst.com/2011/04/interview-ken-levine-aims-high-with-bioshock-infinite/ \"Interview: Ken Levine aims high with BioShock Infinite\"] article on GamesCatalyst.com</ref> In practice they stand for [[Wikipedia:Nationalism|ultra-nationalism]], [[Wikipedia:Militarism|militarism]], [[Wikipedia:Jingoism|jingoism]], [[Wikipedia:Elitism|elitism]], [[Wikipedia:White supremacy|white supremacy]] and an extreme form of [[Wikipedia:Xenophobia|xenophobia]], and they worship Father [[Zachary Hale Comstock]] with fanatical devotion as a divine figure. At the core of their faith is a prophecy. [[Elizabeth]] will one day guide them as they purge the \"Sodom below\" in an apocalypse and rebuild it in the likeness of Columbia, unless a \"[[Booker DeWitt|False Shepherd]]\" manages to turn her from the path. The [[Police (Columbia)|police]] and the [[Soldiers|army]] of the city are on their side. Their opponents in the ongoing war are the [[Vox Populi]], a resistance movement of [[Wikipedia:Anarchist communism|anarcho-communists]]."
+		"text": "One of the major factions among the [[Columbia Citizen|citizens]] of [[Columbia]] is the political party of the '''Founders'''. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals.<ref>[http://gamescatalyst.com/2011/04/interview-ken-levine-aims-high-with-bioshock-infinite/ \"Interview: Ken Levine aims high with BioShock Infinite\"] article on GamesCatalyst.com</ref> In practice they stand for [[Wikipedia:Nationalism|ultra-nationalism]], [[Wikipedia:Militarism|militarism]], [[Wikipedia:Jingoism|jingoism]], [[Wikipedia:Elitism|elitism]], [[Wikipedia:White supremacy|white supremacy]] and an extreme form of [[Wikipedia:Xenophobia|xenophobia]], and they worship Father [[Zachary Hale Comstock]] with fanatical devotion as a divine figure. At the core of their faith is a prophecy. [[Elizabeth]] will one day guide them as they purge the \"Sodom below\" in an apocalypse and rebuild it in the likeness of Columbia. The Founders also believe that a \"[[Booker DeWitt|False Shepherd]]\" will try to turn her from the path. The [[Police (Columbia)|police]] and the [[Soldiers|army]] of the city are on their side. Their opponents in the ongoing war are the [[Vox Populi]], a resistance movement of [[Wikipedia:Anarchist communism|anarcho-communists]]."
 	},
 	{
 		"page": "Incinerate!",
@@ -889,6 +889,20 @@
 		"text": "Not many people in [[Columbia]] have as much money or influence as '''Jeremiah Fink'''. He established the [[Fink Manufacturing]] conglomerate, runs it as president and is its leading 'inventor'. Each year he also presents the raffle held on Columbia's Independence Day."
 	},
 	{
+		"page": "Sofia Lamb",
+		"starts": "[[Andrew Ryan]] is gone in ''[[BioShock ",
+		"length": 311,
+		"sha256": "015e617319955bf6",
+		"text": "In ''[[BioShock 2]]'', '''Dr. Sofia Lamb''' M.D, Ph.D, has taken the place of [[Andrew Ryan]] as leader of [[Rapture]]. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded."
+	},
+	{
+		"page": "The Founders",
+		"starts": "Politics in [[Columbia]] is dominated by",
+		"length": 1345,
+		"sha256": "71007193fc05d565",
+		"text": "One of the major factions among the [[Columbia Citizen|citizens]] of [[Columbia]] is the political party of the '''Founders'''. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals.<ref>[http://gamescatalyst.com/2011/04/interview-ken-levine-aims-high-with-bioshock-infinite/ \"Interview: Ken Levine aims high with BioShock Infinite\"] article on GamesCatalyst.com</ref> In practice they stand for [[Wikipedia:Nationalism|ultra-nationalism]], [[Wikipedia:Militarism|militarism]], [[Wikipedia:Jingoism|jingoism]], [[Wikipedia:Elitism|elitism]], [[Wikipedia:White supremacy|white supremacy]] and an extreme form of [[Wikipedia:Xenophobia|xenophobia]], and they worship Father [[Zachary Hale Comstock]] with fanatical devotion as a divine figure. At the core of their faith is a prophecy. [[Elizabeth]] will one day guide them as they purge the \"Sodom below\" in an apocalypse and rebuild it in the likeness of Columbia. The Founders also believe that a \"[[Booker DeWitt|False Shepherd]]\" will try to turn her from the path. The [[Police (Columbia)|police]] and the [[Soldiers|army]] of the city are on their side. Their opponents in the ongoing war are the [[Vox Populi]], a resistance movement of [[Wikipedia:Anarchist communism|anarcho-communists]]."
+	},
+	{
 		"page": "Siren Alley",
 		"starts": "Seawater has flooded [[Dionysus Park]], ",
 		"length": 413,
@@ -915,6 +929,20 @@
 		"length": 53,
 		"sha256": "645852b44e6af2dd",
 		"text": "{{SHORTDESC:Scientist behind the Big Daddies}}"
+	},
+	{
+		"page": "Baby Jane",
+		"starts": "{{SHORTDESC:Splicer still dreaming of stardom}}",
+		"length": 47,
+		"sha256": "547cc8335d04c063",
+		"text": "{{SHORTDESC:Splicer who still believes she is a star}}"
+	},
+	{
+		"page": "Motorized Patriot",
+		"starts": "{{SHORTDESC:Clockwork hero of Columbia}}",
+		"length": 40,
+		"sha256": "d9c6d7c327403bdb",
+		"text": "{{SHORTDESC:Clockwork patriot of Columbia}}"
 	},
 	{
 		"page": "Jeremiah Fink",
