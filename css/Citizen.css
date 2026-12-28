@@ -830,11 +830,12 @@ li.gallerybox div.thumb {
 			--bw-line: var( --bw-line-color, color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) ) );
 			border-color: var( --bw-line );
 			border-radius: 0;
-			background-image:
+			--bw-corner-lines:
 				radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
+			background-image: var( --bw-corner-lines );
 			background-origin: border-box;
 			-webkit-mask:
 				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
@@ -847,6 +848,25 @@ li.gallerybox div.thumb {
 				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
 				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
 		}
+	}
+}
+
+/* A picture that fills the box covers those curves, so draw them again on top of
+   it. The layer is as large as the box including its border. Add other boxes
+   with a picture up to the edge here too, if their ::after is still free. */
+@supports not ( corner-shape: scoop ) {
+	.bw-tile,
+	.portable-infobox {
+		position: relative;
+	}
+
+	.bw-tile::after,
+	.portable-infobox::after {
+		content: '';
+		position: absolute;
+		inset: -1px;
+		background-image: var( --bw-corner-lines );
+		pointer-events: none;
 	}
 }
 
