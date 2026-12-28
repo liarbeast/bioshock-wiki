@@ -1,0 +1,82 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Describes a sound from There's Something in the Sea and adds the copyright notice. Put it on the file page.",
+	"params": {
+		"title": {
+			"label": "Title",
+			"description": "The title of the recording.",
+			"type": "line",
+			"suggested": true
+		},
+		"speaker": {
+			"label": "Speaker",
+			"description": "The name of the speaker's article.",
+			"type": "wiki-page-name",
+			"suggested": true
+		},
+		"disspeaker": {
+			"label": "Speaker, as shown",
+			"description": "Another name to show, if the article is called something else.",
+			"type": "line"
+		},
+		"level": {
+			"label": "Level",
+			"description": "Map, Office or Boat: the phase of the game it comes from.",
+			"type": "line",
+			"suggested": true,
+			"suggestedvalues": [
+				"Map",
+				"Office",
+				"Boat"
+			]
+		},
+		"location": {
+			"label": "Location",
+			"description": "Where the recording is found.",
+			"type": "content"
+		},
+		"article": {
+			"label": "Article",
+			"description": "The article with the transcript. Leave empty if it has the same name as the title.",
+			"type": "wiki-page-name"
+		},
+		"disarticle": {
+			"label": "Article, as shown",
+			"description": "Another name to show for that article.",
+			"type": "line"
+		},
+		"source": {
+			"label": "Source",
+			"description": "Where the file was taken from.",
+			"type": "content",
+			"suggested": true
+		},
+		"sourcepath": {
+			"label": "Source path",
+			"description": "The full address of the original file.",
+			"type": "line"
+		},
+		"sourcefilename": {
+			"label": "Source file name",
+			"description": "The name of the original file. It isn't shown, because it is already in the path.",
+			"type": "line"
+		}
+	},
+	"paramOrder": [
+		"title",
+		"speaker",
+		"disspeaker",
+		"level",
+		"location",
+		"article",
+		"disarticle",
+		"source",
+		"sourcepath",
+		"sourcefilename"
+	],
+	"format": "block"
+}
+</templatedata>
+
+The copyright notice is {{t|2K Audio}}, so don't add it separately. For audio diaries and voxophones, use {{t|Audio Diary File}}.
