@@ -441,11 +441,16 @@ div.cm-editor .cm-selectionBackground {
 	gap: var( --space-sm );
 }
 
-/* Side by side, in equal columns that wrap on small screens */
-.bw-grid {
+/* Side by side, in equal columns that wrap on small screens. .page-info is the
+   edit date and copyright at the bottom of every page. */
+.bw-grid,
+.page-info {
 	display: grid;
 	grid-template-columns: repeat( auto-fit, minmax( min( 100%, 18rem ), 1fr ) );
 	gap: var( --space-md );
+}
+
+.bw-grid {
 	margin-block: var( --space-md );
 }
 
