@@ -1,4 +1,5 @@
 <infobox>
+<data name="type"><default>[[Audio Diary|Audio diary]]</default></data>
 <title source="name"/>
 <image source="portrait"><default>{{#switch:{{{speaker}}}
 |"Big Kate" O'Malley=BigKate.png
