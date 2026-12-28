@@ -27,7 +27,6 @@ So change something in the highest layer that fits. For a new gold, change a set
 | `--border-color-base` | Lines and borders |
 | `--bw-link`, `--bw-link-hover`, `--bw-link-active` | Links and small accents |
 | `--bw-button` and the lines below it | Main buttons and selected text |
-| `--bw-quote-line` | The line beside quotes |
 | `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
 | `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
 | `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
@@ -138,7 +137,7 @@ A picture at the very top of an infobox gets the same 14px of room above it as i
 
 ### Quotes
 
-Every `<blockquote>` gets a thin gold line on the left with short lines beside it at the top and bottom, like the stepped lines in infoboxes. That covers `Template:Quote`, and `Template:Caption` in item cards. The rule is `blockquote::before` in `Citizen.css` and its colour is `--bw-quote-line`. The line follows the height of the quote and stays clear of a picture on the left.
+Every `<blockquote>` gets a thin line on the left with an open diamond halfway, like the bullets in lists. That covers `Template:Quote`, and `Template:Caption` in item cards. The rules are `blockquote::before` (the line) and `blockquote::after` (the diamond) in `Citizen.css`, both in the normal border colour, `--border-color-base`. The line follows the height of the quote and stays clear of a picture on the left.
 
 ### Notices and spoiler warnings
 

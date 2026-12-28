@@ -47,9 +47,6 @@
 	--background-color-progressive--hover: #8f6833;
 	--background-color-progressive--active: #624520;
 
-	/* The line beside quotes: the link gold, softened */
-	--bw-quote-line: color-mix( in srgb, var( --bw-link ) 60%, transparent );
-
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
@@ -242,21 +239,30 @@ blockquote {
 	font-family: var( --bw-font-quote );
 }
 
-/* The art deco line beside a quote: one thin line, with a short one on each side of
-   it at the top and bottom. The flow-root above keeps it clear of pictures on the left. */
-blockquote::before {
+/* The art deco line beside a quote: a thin line with an open diamond halfway, in the
+   border colour. The flow-root above keeps it clear of pictures on the left. */
+blockquote::before,
+blockquote::after {
 	content: '';
 	position: absolute;
-	inset-block: 0;
 	inset-inline-start: 0;
+	box-sizing: border-box;
 	width: 7px;
-	--bw-quote-ink: linear-gradient( var( --bw-quote-line ), var( --bw-quote-line ) );
+}
+
+/* The two halves of the line, which stop just before the diamond */
+blockquote::before {
+	inset-block: 0;
 	background:
-		var( --bw-quote-ink ) 50% 0 / 1px 100% no-repeat,
-		var( --bw-quote-ink ) 0 0 / 1px 14px no-repeat,
-		var( --bw-quote-ink ) 100% 0 / 1px 14px no-repeat,
-		var( --bw-quote-ink ) 0 100% / 1px 14px no-repeat,
-		var( --bw-quote-ink ) 100% 100% / 1px 14px no-repeat;
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
+}
+
+blockquote::after {
+	top: calc( 50% - 3.5px );
+	height: 7px;
+	border: 1px solid var( --border-color-base );
+	transform: rotate( 45deg );
 }
 
 /* As much room above the line as below it: the skin moves quotes up a little */
