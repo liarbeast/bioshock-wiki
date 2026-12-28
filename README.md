@@ -12,6 +12,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
 | `home/styles.css` | [Template:Homepage/styles.css](https://bioshock.miraheze.org/wiki/Template:Homepage/styles.css) |
 | `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
+| `modules/Homepage featured.lua` | [Module:Homepage featured](https://bioshock.miraheze.org/wiki/Module:Homepage_featured) |
 
 ## Where CSS goes
 
@@ -95,4 +96,4 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 - `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
-The two featured articles come from `templates/Homepage featured.wikitext`, which holds a list of pairs and shows the next pair every week.
+The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every hour. The picture and the text come from the article itself. An article is only picked if it has a wide picture and an introduction, and longer articles go first. `templates/Homepage featured.wikitext` holds the settings: how many articles, and the range of page IDs to pick from. **After importing or writing many new articles, add their page IDs there**, or they won't be picked.
