@@ -38,3 +38,18 @@
 .mw-collapsible-toggle-default .mw-collapsible-text {
 	color: var( --color-progressive );
 }
+
+.mw-collapsible-toggle {
+	cursor: pointer;
+}
+
+.mw-collapsible [ hidden='until-found' ] {
+	display: block;
+	position: absolute;
+	width: 0 !important;
+	height: 0 !important;
+	overflow: hidden !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	border: 0 !important;
+}

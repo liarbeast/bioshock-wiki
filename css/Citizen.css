@@ -564,29 +564,81 @@ div.cm-editor .cm-selectionBackground {
 /* Navigation boxes at the end of articles, after Tolkien Gateway: slim bars that
    fold open. Used by Template:Navheading, with its rows from Template:Navboxrow.
    The see-through tints get weaker from the title to the smallest label, and let
-   the lines of the scooped corners show through. */
+   the lines of the scooped corners show through.
+   The box is a grid with two rows, the title and the links. The second row goes
+   from 0fr to 1fr when the box opens, which animates to the height of the links. */
 .mw-parser-output .navbox {
 	--bw-line-background: var( --color-surface-1 );
+	position: relative;
+	display: grid;
+	grid-template-rows: auto 1fr;
+	grid-template-columns: minmax( 0, 1fr );
+	align-content: start;
 	clear: both;
-	width: 100%;
 	margin-block: var( --space-xs );
 	overflow: hidden;
 	font-size: var( --font-size-small );
 	line-height: var( --line-height-small );
 	background-color: var( --color-surface-1 );
 	border: 1px solid var( --border-color-base );
-	border-spacing: 0;
+}
+
+.mw-parser-output .navbox.mw-made-collapsible.mw-collapsed {
+	grid-template-rows: auto 0fr;
 }
 
 .mw-parser-output :not( .navbox ) + .navbox {
 	margin-top: var( --space-lg );
 }
 
-.navbox :is( th, td ) {
-	padding: var( --space-xs ) var( --space-sm );
+/* Title, with room for the Expand button on both sides, so that it stays centred */
+.navbox__title {
+	padding: var( --space-xs ) 6rem;
+	font-weight: var( --font-weight-medium );
+	text-align: center;
+	background-color: color-mix( in srgb, var( --color-subtle ) 12%, transparent );
 }
 
-.navbox tr + tr > * {
+/* The second one is the same button before the wiki's script has loaded */
+.navbox .mw-collapsible-toggle,
+.navbox.mw-collapsible:not( .mw-made-collapsible )::before {
+	position: absolute;
+	inset-block-start: var( --space-xs );
+	inset-inline-end: var( --space-sm );
+}
+
+.navbox > .mw-collapsible-content {
+	min-height: 0;
+	overflow: hidden;
+}
+
+/* The wiki's script hides the links of a closed box with this attribute, and the
+   wiki then makes them 0 pixels wide. Here they keep their width and stay visible
+   until the box has closed. */
+.navbox.mw-collapsible > .mw-collapsible-content[ hidden='until-found' ] {
+	position: static;
+	width: auto !important;
+	height: auto !important;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.mw-parser-output .navbox {
+		transition: grid-template-rows 250ms ease;
+	}
+
+	.navbox > .mw-collapsible-content {
+		transition: content-visibility 250ms allow-discrete;
+	}
+}
+
+.mw-parser-output .navbox table {
+	width: 100%;
+	margin: 0;
+	border-spacing: 0;
+}
+
+.navbox :is( th, td ) {
+	padding: var( --space-xs ) var( --space-sm );
 	border-top: 1px solid var( --border-color-base );
 }
 
@@ -602,29 +654,13 @@ div.cm-editor .cm-selectionBackground {
 	background-color: color-mix( in srgb, var( --color-subtle ) 8%, transparent );
 }
 
-/* Title, with room for the Expand button on both sides, so that it stays centred */
-.navbox tr:first-child > th {
-	position: relative;
-	padding-inline: 6rem;
-	text-align: center;
-	background-color: color-mix( in srgb, var( --color-subtle ) 12%, transparent );
-}
-
-/* The second one is the same button before the wiki's script has loaded */
-.navbox .mw-collapsible-toggle,
-.navbox:not( .mw-made-collapsible ) tr:first-child > th::before {
-	position: absolute;
-	inset-inline-end: var( --space-sm );
-	font-weight: var( --font-weight-normal );
-}
-
 /* One centred line of links, without labels */
 .navbox td[ colspan='3' ] {
 	text-align: center;
 }
 
 /* Titles and labels are links too: only the lists are gold */
-.navbox th a:not( .new ) {
+.navbox :is( .navbox__title, th ) a:not( .new ) {
 	color: inherit;
 }
 

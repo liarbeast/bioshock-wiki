@@ -109,7 +109,7 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 
 ## Navigation boxes
 
-The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored.
+The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored. The boxes slide open and closed in 250 milliseconds with CSS only, except for visitors who prefer reduced motion. That needs the title and the links in separate `<div>`s, because table rows can't change height gradually.
 
 ## Replacing extension code
 
