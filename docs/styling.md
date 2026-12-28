@@ -29,7 +29,6 @@ So change something in the highest layer that fits. For a new gold, change a set
 | `--bw-button` and the lines below it | Main buttons and selected text |
 | `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
 | `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
-| `--bw-diamond` | The diamond in thin lines |
 | `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
 | `--space-xs` to `--space-lg` | Space. These come from the Citizen skin |
 
@@ -132,17 +131,13 @@ Menus, search, dialogs and notices have the page's background colour and small c
 
 ### Infoboxes
 
-Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have [diamond lines](#lines-with-a-diamond) beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
+Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
 
 A picture at the very top of an infobox gets the same 14px of room above it as it has on each side. If you change the infobox width (`--pi-width`), change that number too.
 
-### Lines with a diamond
-
-Lines that don't run across the full width have an open diamond halfway, in the normal border colour (`--border-color-base`). They are beside quotes, beside the section titles in infoboxes, and in `.bw-divider` on the homepage. One rule in `Citizen.css`, "The art deco line", draws all of them, and the shape itself is `--bw-diamond`. To give something else this line, add it to that rule. Full-width lines, such as `----` in an article, stay plain.
-
 ### Quotes
 
-Every `<blockquote>` gets the diamond line on its left. That covers `Template:Quote`, and `Template:Caption` in item cards. The line follows the height of the quote and stays clear of a picture on the left.
+Every `<blockquote>` gets a thin line on the left with an open diamond halfway, like the bullets in lists. That covers `Template:Quote`, and `Template:Caption` in item cards. The rules are `blockquote::before` (the line) and `blockquote::after` (the diamond) in `Citizen.css`, both in the normal border colour, `--border-color-base`. The line follows the height of the quote and stays clear of a picture on the left.
 
 ### Notices and spoiler warnings
 
@@ -175,6 +170,6 @@ The boxes with links to related articles, at the end of an article, are modelled
 - `.bw-panel`: a block with the infobox's colour, border and corners. `.bw-panel--row` puts text on the left and buttons (`.bw-buttons`) on the right.
 - `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text.
 - `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
-- `.bw-divider`: a centred title between the same diamond lines as in infoboxes.
+- `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
 The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.

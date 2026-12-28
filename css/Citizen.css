@@ -47,9 +47,6 @@
 	--background-color-progressive--hover: #8f6833;
 	--background-color-progressive--active: #624520;
 
-	/* The open diamond halfway along thin lines: beside quotes and section titles */
-	--bw-diamond: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 1.25 9.75 5.5 5.5 9.75 1.25 5.5z' fill='none' stroke='%23000'/%3E%3C/svg%3E" );
-
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
@@ -242,50 +239,30 @@ blockquote {
 	font-family: var( --bw-font-quote );
 }
 
-/* The art deco line: a thin line with an open diamond halfway, in the border colour.
-   Upright beside quotes, and flat on both sides of a title in infoboxes and in
-   .bw-divider. The mask cuts the shape out of the colour: the first half of the line,
-   the diamond, and the second half. To give something else this line, add it here. */
+/* The art deco line beside a quote: a thin line with an open diamond halfway, in the
+   border colour. The flow-root above keeps it clear of pictures on the left. */
 blockquote::before,
-.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::before,
-.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
-.bw-divider::before,
-.bw-divider::after {
+blockquote::after {
 	content: '';
-	background-color: var( --border-color-base );
-}
-
-.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::before,
-.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
-.bw-divider::before,
-.bw-divider::after {
-	flex: 1;
-	min-width: 14px;
-	height: 11px;
-	-webkit-mask:
-		linear-gradient( #000, #000 ) 0 50% / calc( 50% - 9px ) 1px no-repeat,
-		var( --bw-diamond ) center / 11px 11px no-repeat,
-		linear-gradient( #000, #000 ) 100% 50% / calc( 50% - 9px ) 1px no-repeat;
-	mask:
-		linear-gradient( #000, #000 ) 0 50% / calc( 50% - 9px ) 1px no-repeat,
-		var( --bw-diamond ) center / 11px 11px no-repeat,
-		linear-gradient( #000, #000 ) 100% 50% / calc( 50% - 9px ) 1px no-repeat;
-}
-
-/* The flow-root above keeps this line clear of pictures on the left */
-blockquote::before {
 	position: absolute;
+	inset-inline-start: 0;
+	box-sizing: border-box;
+	width: 7px;
+}
+
+/* The two halves of the line, which stop just before the diamond */
+blockquote::before {
 	inset-block: 0;
-	inset-inline-start: -2px;
-	width: 11px;
-	-webkit-mask:
-		linear-gradient( #000, #000 ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
-		var( --bw-diamond ) center / 11px 11px no-repeat,
-		linear-gradient( #000, #000 ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
-	mask:
-		linear-gradient( #000, #000 ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
-		var( --bw-diamond ) center / 11px 11px no-repeat,
-		linear-gradient( #000, #000 ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
+	background:
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
+}
+
+blockquote::after {
+	top: calc( 50% - 3.5px );
+	height: 7px;
+	border: 1px solid var( --border-color-base );
+	transform: rotate( 45deg );
 }
 
 /* As much room above the line as below it: the skin moves quotes up a little */
@@ -463,8 +440,8 @@ div.cm-editor .cm-selectionBackground {
 	border-width: 0;
 }
 
-/* Section titles: centred, between art deco lines (see "The art deco
-   line" near the quotes). Groups that fold open
+/* Section titles: centred, between art deco lines. Each side is three thin lines,
+   the middle one longest, which start at the title. Groups that fold open
    and side-by-side tables keep only the centred title: Citizen's arrow or the
    table layout is in the way there. A title with italics or a link in it needs
    a <span> around all of its text in the template, or its words drift apart. */
@@ -488,6 +465,25 @@ div.cm-editor .cm-selectionBackground {
 /* A little closer to the title, so that longer titles fit on one line */
 .portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header ) {
 	gap: 8px;
+}
+
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::before,
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
+.bw-divider::before,
+.bw-divider::after {
+	content: '';
+	flex: 1;
+	min-width: 14px;
+	height: 7px;
+	background:
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 0 / 45% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 50% / 100% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
+}
+
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
+.bw-divider::after {
+	transform: scaleX( -1 );
 }
 
 /* Boxes that are only a list of links, such as Template:Overview: centred */
