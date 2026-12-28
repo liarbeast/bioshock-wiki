@@ -113,6 +113,10 @@ Text colours share one tint, `--bw-text-hue`. The lines below it set the lightne
 
 Main buttons are soft gold with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because gold is too faint on a light background.
 
+### Image viewer
+
+Clicking a picture opens it on a black background, with a bar at the bottom. "More details" is an outlined button while that bar is closed and a gold one when it is open. The icons before the licence and location links have the link colour.
+
 ### Edit icons
 
 Section headings only show the pencil (visual editor), not the source editor's [[ ]] icon. To edit the source, switch inside the visual editor or use the button at the top of the page. Pages without the visual editor, such as templates and talk pages, keep their source link.

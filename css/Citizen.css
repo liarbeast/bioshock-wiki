@@ -296,6 +296,38 @@ div.cm-editor .cm-selectionBackground {
 	--background-color-interactive-subtle--active: var( --bw-active );
 }
 
+/* Image viewer, opened by clicking a picture. While the bar at the bottom is closed,
+   the skin makes its main button see-through and gives the texts a fixed blue. So the
+   button becomes an outlined one there, and the texts get our own colours. The
+   !important is needed because the skin's rule for this border is very specific. */
+.mw-mmv-post-image:not( .mw-mmv-untruncated ) .mw-mmv-description-page-button {
+	--color-inverted-fixed: var( --bw-button-outline );
+	--color-inverted-primary: var( --bw-button-outline );
+	--background-color-button-quiet--hover: var( --bw-hover );
+	--background-color-button-quiet--active: var( --bw-active );
+	border-color: var( --bw-button-outline ) !important;
+}
+
+.mw-mmv-post-image:not( .mw-mmv-untruncated ) .mw-mmv-title {
+	color: var( --color-emphasized );
+}
+
+.mw-mmv-post-image:not( .mw-mmv-untruncated ) .mw-mmv-credit,
+.mw-mmv-post-image:not( .mw-mmv-untruncated ) .mw-mmv-image-links {
+	color: var( --color-subtle );
+}
+
+/* The icons before the licence and the location: the same colour as their link */
+.mw-mmv-license-li,
+.mw-mmv-location-li {
+	color: var( --bw-link );
+}
+
+.mw-mmv-license-li:has( > a:hover ),
+.mw-mmv-location-li:has( > a:hover ) {
+	color: var( --bw-link-hover );
+}
+
 /* Section headings: only the pencil. The source editor's icon stays on pages that
    have no visual editor, such as templates and talk pages. */
 .mw-editsection-visualeditor ~ a {
