@@ -1,0 +1,8 @@
+{{Mbox
+|header  = This page is for discussing improvements to [[:{{SUBJECTPAGENAME}}]].
+|content = It isn't meant for general discussion or stories about the subject.
+|note    = <span class="plainlinks">[{{fullurl:{{TALKPAGENAME}}|action=edit&section=new}} Start a new topic]</span>, or reply to one below. Please don't change other people's messages.
+}}<noinclude>
+{{Documentation}}
+[[Category:Talkpage templates|{{PAGENAME}}]]
+</noinclude>
