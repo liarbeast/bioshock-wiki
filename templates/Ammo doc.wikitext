@@ -1,0 +1,88 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card for one type of ammunition.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the ammunition.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"damage": {
+			"label": "Damage",
+			"description": "How much damage it does, and of what type.",
+			"type": "content",
+			"required": true
+		},
+		"effective": {
+			"label": "Effectiveness",
+			"description": "How well it works against different enemies.",
+			"type": "content"
+		},
+		"bonuses": {
+			"label": "Damage bonus",
+			"description": "What makes it stronger, such as Gene Tonics.",
+			"type": "content"
+		},
+		"price": {
+			"label": "Price",
+			"description": "The price in vending machines, or the components to invent it.",
+			"type": "content"
+		},
+		"availability": {
+			"label": "Availability",
+			"description": "How it is found, and how rare it is.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"damage",
+		"effective",
+		"bonuses",
+		"price",
+		"availability"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Ammo
+|icon         = [[File:76.png|80px]]
+|name         = 00 Buck
+|damage       = High amount of piercing damage.
+|effective    = Effective against all targets.
+|bonuses      = Damage bonuses come from the [[Damage Research]] [[Gene Tonic]]s.
+|price        = [[Dollar|$]]54 ''(base price)'', $41 ''([[Hacking|hacked]])''
+|availability = Can be bought and found in abundance.
+}}
+</pre>
+{{Ammo
+|icon         = [[File:76.png|80px]]
+|name         = 00 Buck
+|damage       = High amount of piercing damage.
+|effective    = Effective against all targets.
+|bonuses      = Damage bonuses come from the [[Damage Research]] [[Gene Tonic]]s.
+|price        = [[Dollar|$]]54 ''(base price)'', $41 ''([[Hacking|hacked]])''
+|availability = Can be bought and found in abundance.
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

@@ -1,0 +1,163 @@
+# Styling guide
+
+How the wiki's look is built, and how to change it. Follow [Making changes](../README.md#making-changes) to put a change live.
+
+## Three layers
+
+1. **Shared settings:** the colours, fonts and sizes in the `:root` block at the top of `css/Citizen.css`. Changing one changes it everywhere.
+2. **Building blocks:** classes in `css/Citizen.css`, such as `.bw-card`. They only use the shared settings.
+3. **Templates:** one base template makes the HTML for each block. The other templates only fill it in.
+
+So change something in the highest layer that fits. For a new gold, change a setting. For more space inside all cards, change `.bw-card`. For an extra row on Tonics, change `Template:Tonicinfo`.
+
+## Rules
+
+- **No loose colours.** Templates, articles and building blocks use the shared settings, never a colour code. A check on GitHub refuses colour codes in `templates/` and `home/`.
+- **No styling in articles.** Use a template, or `class="wikitable"` for a table.
+- **Reuse before adding.** Add a block only if none of the ones below fits.
+- **Native first.** Use what MediaWiki can do by itself before adding an extension.
+- **The repository is the master copy.** The next update overwrites changes made on the wiki to the pages in `wiki-files.json`.
+
+## Shared settings
+
+| Setting | What it is for |
+| --- | --- |
+| `--color-surface-0` to `--color-surface-4` | Backgrounds: 0 is the page, 1 is boxes, the rest are stronger highlights |
+| `--color-emphasized`, `--color-base`, `--color-subtle` | Strong, normal and quiet text |
+| `--border-color-base` | Lines and borders |
+| `--bw-link`, `--bw-link-hover`, `--bw-link-active` | Links and small accents |
+| `--bw-button` and the lines below it | Main buttons and selected text |
+| `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
+| `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
+| `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
+| `--space-xs` to `--space-lg` | Space. These come from the Citizen skin |
+
+The wiki is dark only. The dark colours are in the block below `:root`, and there are two copies of them: change both.
+
+## Building blocks
+
+| Block | Class | Base template | Used by |
+| --- | --- | --- | --- |
+| Infobox | `.portable-infobox` | `<infobox>` in the template itself | Audio Diary, Audio Diary 2, Voxophone, Kinetoscope, Listen, and the templates in Category:Infobox templates |
+| Link box | `.pi-theme-list` | `Overview` | Audio, Characters, Item, Policy |
+| Item card | `.bw-card` | `Card`, with `Card row` | Tonicinfo, Plasmidinfo, Gearinfo, Vigorinfo, Ammo, Upgrades, Weapon Upgrades |
+| Notice | `.bw-notice` | `Mbox` | Fact Cleanup, Disambig, Under Construction, Copyrightbox, UsedFile and all other notices |
+| Warning | `.bw-notice--warning` | `Mbox` with `type=warning` | Spoilers, No license |
+| Navigation box | `.navbox` | `Navheading`, with `Navboxrow` | All navigation boxes, including the radio messages |
+| Map key | `.bw-key` | None | MapKeyBio1, MapKeyBio2 |
+| Panel | `.bw-panel` | None | The homepage, template help, and the basis of cards and map keys |
+| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage |
+| Text with its own line breaks | `.bw-lines` | None | Letters, lyrics and credits |
+| Sound player | `.bw-audio` | None, `js/Citizen.js` makes it | Every sound file in an article |
+
+`pages/elements.html` shows most of them.
+
+## How to
+
+**Change a colour, font or corner size.** Edit the setting at the top of `css/Citizen.css`.
+
+**Change how a block looks.** Edit its class in `css/Citizen.css`. The comment above each rule says what it is for.
+
+**Change what a block contains.** Edit its base template, for example `templates/Card.wikitext`.
+
+**Add a template that uses a block**
+
+1. Copy the file of a template that is close, such as `templates/Tonicinfo.wikitext`, and its `doc` file.
+2. Change the rows or settings in both.
+3. Add a line for each file to `wiki-files.json`.
+
+**Add a building block**
+
+1. Write its class in `css/Citizen.css`, starting with `bw-`. Use the shared settings, and say what it is for in a comment above it.
+2. For scooped corners, add the class to the list at "Scooped corners" in the same file.
+3. If more than one template will use it, make a base template that contains the HTML.
+4. Add an example to `pages/elements.html` and a row to the table above.
+
+**Remove a template.** Take its lines out of `wiki-files.json` and delete its files here, then delete the page on the wiki. The button doesn't delete pages.
+
+## Where CSS goes
+
+- **Used on more than one page:** `css/Citizen.css`. It loads everywhere.
+- **Used by one page or template only:** its own stylesheet, a `styles.css` subpage in the Template namespace, loaded with `<templatestyles src="Name/styles.css" />` (the TemplateStyles extension). It only loads where it is used. TemplateStyles refuses very new CSS and accepts variables only for colours, so scooped corners and anything else that needs our other variables come from `Citizen.css`.
+
+## Template documentation
+
+Every template has a `/doc` page that explains it. `Template:Documentation` shows that page below the template. The settings are written as TemplateData, a list between `<templatedata>` tags. The wiki turns that list into a table, and the visual editor turns it into a form with a label for each setting. The most used templates that people fill in have this; copy one of them to start another.
+
+## Details per part
+
+### Fonts
+
+Headings use Josefin Sans and body text uses Figtree and quotes use Lora Italic, all served by Google Fonts. The font files are listed as `@font-face` rules at the end of `Citizen.css`. Don't replace them with an `@import` line: the wiki joins its CSS pages into one stylesheet, and `@import` only works at the very top of it.
+
+### Header image and background
+
+These layers are all set in the `:root` block at the top of `css/Citizen.css`:
+
+- **Header image:** `File:Site-header.jpg` on the wiki. It is 360 to 760px high, depending on the window width, stays on screen and fades out downwards. In dark mode a black layer covers it: 60% (`--bw-header-shade`) at the top of the page, 75% after 120px of scrolling (`--bw-header-scrolled`). It is much fainter in light mode so dark text stays readable.
+- **Light rays and film grain:** four soft rays at the top (`--bw-ray`) and a fine grain over the header image (`--bw-grain-opacity`). Both are drawn in CSS and are off in the skin's performance mode.
+- **Background colour:** `--bw-background-hue`. Lightness and strength for dark mode are set just below it.
+- **Pattern:** none yet. The layer is ready: upload the image to the wiki and set `--bw-pattern-image` to its address. Use a seamless tile with black lines on a transparent background. Dark mode inverts it to white.
+
+The file addresses depend on the exact file names. To change an image, upload a new version under the same name.
+
+### File names on the wiki
+
+Files used by the site design start with `Site-`, such as `Site-header.jpg`, `Site-pattern.svg` and `Site-logo.svg`. Add `[[Category:Site design]]` to their file pages. Renaming one breaks its address in the CSS, so update the CSS at the same time.
+
+### Text
+
+Text colours share one tint, `--bw-text-hue`. The lines below it set the lightness of strong, normal and quiet text for each mode.
+
+### Buttons
+
+Main buttons are soft gold with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because gold is too faint on a light background.
+
+### Edit icons
+
+Section headings only show the pencil (visual editor), not the source editor's [[ ]] icon. To edit the source, switch inside the visual editor or use the button at the top of the page. Pages without the visual editor, such as templates and talk pages, keep their source link.
+
+### Links
+
+Links are the button gold in dark mode and a darker gold in light mode, set by the `--bw-link` lines. Links to pages that don't exist yet stay red.
+
+### Selected text
+
+Selected text is dark on the button gold in both modes.
+
+### Popups
+
+Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. They are all drawn by one rule, "Scooped corners" in `Citizen.css`. To give something else the same corners, add it to the list there. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
+
+### Infoboxes
+
+Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
+
+### Notices and spoiler warnings
+
+Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
+
+`Template:Spoilers` is the orange version (`type=warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+### Item cards
+
+`Template:Card` has the picture, title and text from the game, and `Template:Card row` makes each row. A row without a value isn't shown, and a missing picture leaves no empty space. The rows stand against each other with HTML comments (`<!--` and `-->`), because an empty line between them would become an empty paragraph.
+
+### Navigation boxes
+
+The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored. The boxes slide open and closed in 250 milliseconds with CSS only, except for visitors who prefer reduced motion. That needs the title and the links in separate `<div>`s, because table rows can't change height gradually.
+
+### Audio players
+
+`[[File:Name.ogg]]` shows a player in the article. MediaWiki makes a link to the file page from it, and `js/Citizen.js` puts the browser's own player in its place, so no extension is needed. The file's own page gets a player too. A link with its own text, `[[:File:Name.ogg|text]]`, stays a link. So does every link in a browser without JavaScript or Ogg Vorbis support (Safari before 18.4). If the TimedMediaHandler extension is ever turned on, empty `MediaWiki:Citizen.js` first.
+
+### Homepage
+
+`home/Homepage.wikitext` is modelled on Tolkien Gateway's homepage. It is made of building blocks from `Citizen.css` that work on any page:
+
+- `.bw-panel`: a block with the infobox's colour, border and corners. `.bw-panel--row` puts text on the left and buttons (`.bw-buttons`) on the right.
+- `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text.
+- `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
+- `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
+
+The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.

@@ -1,4 +1,4 @@
-name: Check the CSS
+name: Check the files
 
 # Copying to the wiki can't run here: Miraheze's Cloudflare check
 # answers GitHub's servers with HTTP 403. js/update-button.js does it instead.
@@ -11,6 +11,10 @@ on:
     paths:
       - 'css/**'
       - 'home/**'
+      - 'modules/**'
+      - 'templates/**'
+      - 'wiki-files.json'
+      - '.github/check-files.py'
       - '.github/workflows/check-css.yml'
 
 permissions:
@@ -24,3 +28,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: npx --yes csstree-validator css/Citizen.css
       - run: npx --yes csstree-validator home/styles.css
+      - run: python3 .github/check-files.py

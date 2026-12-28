@@ -1,0 +1,86 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card for one Gene Tonic.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the Tonic.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"effect": {
+			"label": "Effect",
+			"description": "What the Tonic does.",
+			"type": "content",
+			"required": true
+		},
+		"location": {
+			"label": "Location",
+			"description": "Where it is found, bought or invented.",
+			"type": "content"
+		},
+		"cost": {
+			"label": "Cost",
+			"description": "The price in ADAM.",
+			"type": "content"
+		},
+		"components": {
+			"label": "Requires",
+			"description": "The components needed to invent it.",
+			"type": "content"
+		},
+		"rank": {
+			"label": "Rank",
+			"description": "The rank that unlocks it, for multiplayer.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"effect",
+		"location",
+		"cost",
+		"components",
+		"rank"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Tonicinfo
+|icon       = [[File:Blood.png]]
+|name       = Bloodlust
+|caption    = Bloodlust heals your body and your mind as you swing! Be red in tooth and claw -- with Bloodlust!
+|effect     = Grants small amounts of Health and EVE after each successful blow with the Wrench.
+|location   = Invented at a [[U-Invent]].
+|components = [[Glue]], 4 [[Enzyme Sample]]s, 3 [[Empty Hypo]]s.
+}}
+</pre>
+{{Tonicinfo
+|icon       = [[File:Blood.png]]
+|name       = Bloodlust
+|caption    = Bloodlust heals your body and your mind as you swing! Be red in tooth and claw -- with Bloodlust!
+|effect     = Grants small amounts of Health and EVE after each successful blow with the Wrench.
+|location   = Invented at a [[U-Invent]].
+|components = [[Glue]], 4 [[Enzyme Sample]]s, 3 [[Empty Hypo]]s.
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

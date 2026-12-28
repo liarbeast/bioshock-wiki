@@ -1,0 +1,96 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card for one Vigor.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the Vigor.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"cast": {
+			"label": "On cast",
+			"description": "What it does when cast at once.",
+			"type": "content",
+			"required": true
+		},
+		"charged": {
+			"label": "Charged effect",
+			"description": "What it does when charged.",
+			"type": "content"
+		},
+		"cost": {
+			"label": "Cost",
+			"description": "The Salts used for each cast.",
+			"type": "content"
+		},
+		"manifestation": {
+			"label": "Manifestation",
+			"description": "How the player's hands look while it is active.",
+			"type": "content"
+		},
+		"upgrade1": {
+			"label": "First upgrade",
+			"description": "The name and effect of the first upgrade.",
+			"type": "content"
+		},
+		"upgrade2": {
+			"label": "Second upgrade",
+			"description": "The name and effect of the second upgrade.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"cast",
+		"charged",
+		"cost",
+		"manifestation",
+		"upgrade1",
+		"upgrade2"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Vigorinfo
+|icon          = [[File:BuckingBroncoIcon.png|250px]]
+|name          = Bucking Bronco
+|cast          = Launches the targeted enemies into the air.
+|charged       = Creates a trap that launches enemies in a wider radius.
+|cost          = 15% of base Salts
+|manifestation = Booker's hands crack as if made of clay.
+|upgrade1      = '''Bronco Aid''' - The floating effect moves from one enemy to others.
+|upgrade2      = '''Bronco Boost''' - Enemies float twice as long.
+}}
+</pre>
+{{Vigorinfo
+|icon          = [[File:BuckingBroncoIcon.png|250px]]
+|name          = Bucking Bronco
+|cast          = Launches the targeted enemies into the air.
+|charged       = Creates a trap that launches enemies in a wider radius.
+|cost          = 15% of base Salts
+|manifestation = Booker's hands crack as if made of clay.
+|upgrade1      = '''Bronco Aid''' - The floating effect moves from one enemy to others.
+|upgrade2      = '''Bronco Boost''' - Enemies float twice as long.
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

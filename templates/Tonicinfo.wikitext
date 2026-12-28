@@ -1,12 +1,14 @@
-<div class="bw-panel bw-card"><div class="bw-card__icon">{{{icon|[[File:TonicButton.png]]}}}</div><div class="bw-card__text"><div class="bw-card__title">{{{name}}}</div>{{#if:{{{caption|}}}|
-{{Caption|{{{caption}}}}}
-}}<!--
--->{{DatarowOptional1|Effect|{{{effect|}}}}}<!--
--->{{DatarowOptional1|Location|{{{location|}}}}}<!--
--->{{DatarowOptional1|Cost|{{{cost|}}}}}<!--
--->{{DatarowOptional1|Requires|{{{components|}}}}}<!--
--->{{DatarowOptional1|Rank|{{{rank|}}}}}<!--
---></div></div><noinclude>
+{{Card
+|icon    = {{{icon|[[File:TonicButton.png]]}}}
+|name    = {{{name|}}}
+|caption = {{{caption|}}}
+|rows    = <!--
+-->{{Card row|Effect|{{{effect|}}}}}<!--
+-->{{Card row|Location|{{{location|}}}}}<!--
+-->{{Card row|Cost|{{{cost|}}}}}<!--
+-->{{Card row|Requires|{{{components|}}}}}<!--
+-->{{Card row|Rank|{{{rank|}}}}}<!--
+-->}}<noinclude>
 {{Documentation}}
 [[Category:Formatting templates|{{PAGENAME}}]]
 </noinclude>
