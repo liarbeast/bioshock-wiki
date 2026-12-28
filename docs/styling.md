@@ -143,6 +143,10 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 
 The copyright notices on file pages use the same bar, through `Template:Copyrightbox`. The text for material from the games is only in `Template:BioShock Image`; `2K Audio` and `2K Video` reuse it.
 
+### Discussion pages
+
+The DiscussionTools extension makes the Reply buttons, the form for new topics and the "Start a discussion" text on empty pages. `Citizen.css` only gives topic titles the heading font and hides the extension's drawing. `Template:TalkPage` is a notice for discussion pages that need a reminder of what they are for.
+
 ### Item cards
 
 `Template:Card` has the picture, title and text from the game, and `Template:Card row` makes each row. A row without a value isn't shown, and a missing picture leaves no empty space. The rows stand against each other with HTML comments (`<!--` and `-->`), because an empty line between them would become an empty paragraph. A card is as wide as the article, and gets narrower by itself next to an info box or picture on the right.
