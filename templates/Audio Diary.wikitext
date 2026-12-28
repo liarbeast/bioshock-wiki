@@ -1,11 +1,11 @@
 <infobox>
 <title source="name"/>
-<data name="subtitle"><default>[[Audio Diary|Audio diary]]{{#switch:{{{level|}}}
-|BioShock Removed Content=&#32;cut from ''[[BioShock]]''
-|BioShock 2 Removed Content=&#32;cut from ''[[BioShock 2]]''
-|There's Something in the Sea=&#32;in ''[[There's Something in the Sea]]''
-|Minerva's Den|Operations|The Thinker=&#32;in ''[[Minerva's Den (DLC)|Minerva's Den]]''
-|{{#if:{{{game|}}}|&#32;in ''[[{{{game}}}]]''}}
+<data name="subtitle"><default>[[Audio Diary|Audio diary]] {{#switch:{{{level|}}}
+|BioShock Removed Content=cut from ''[[BioShock]]''
+|BioShock 2 Removed Content=cut from ''[[BioShock 2]]''
+|There's Something in the Sea=in ''[[There's Something in the Sea]]''
+|Minerva's Den|Operations|The Thinker=in ''[[Minerva's Den (DLC)|Minerva's Den]]''
+|{{#if:{{{game|}}}|in ''[[{{{game}}}]]''}}
 }}</default></data>
 <image source="portrait"><default>{{#switch:{{{speaker}}}
 |"Big Kate" O'Malley=BigKate.png
