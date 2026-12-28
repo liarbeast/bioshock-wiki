@@ -474,6 +474,12 @@ div.cm-editor .cm-selectionBackground {
 	margin-block: 0;
 }
 
+/* No Discussion button on the homepage. Citizen gives the wiki's main page the class
+   page-Main_Page, whatever its name is. The discussion page itself still works. */
+.page-Main_Page.action-view #ca-talk {
+	display: none;
+}
+
 /* Text right below a title */
 .bw-panel :is( h2, h3, .mw-heading ) + p {
 	margin-top: 0;

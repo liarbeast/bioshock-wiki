@@ -162,4 +162,6 @@ The boxes with links to related articles, at the end of an article, are modelled
 - `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
+The homepage has no Discussion button, because most visitors have no use for it there. `Citizen.css` hides it. The page itself, `Talk:BioShock Wiki`, still works.
+
 The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.
