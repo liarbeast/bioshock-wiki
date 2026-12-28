@@ -5,6 +5,10 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | File | Wiki page |
 | --- | --- |
 | `css/Citizen.css` | [MediaWiki:Citizen.css](https://bioshock.miraheze.org/wiki/MediaWiki:Citizen.css) |
+| `templates/Spoilers.wikitext` | [Template:Spoilers](https://bioshock.miraheze.org/wiki/Template:Spoilers) |
+| `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
+| `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
+| `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
 
 ## Making changes
 
@@ -67,3 +71,9 @@ Menus, search, dialogs and notices have the page's background colour and small c
 ## Infoboxes
 
 Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
+
+## Notices and spoiler warnings
+
+`Template:Mbox` is the box behind all article notices, such as "needs sources" and "stub". It uses the infobox's colour, border and corners. The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
+
+`Template:Spoilers` is a line of text between the infobox's stepped lines. `Template:SpoilersInfinite` redirects to it.

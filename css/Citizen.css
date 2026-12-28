@@ -383,6 +383,65 @@ div.cm-editor .cm-selectionBackground {
 	transform: scaleX( -1 );
 }
 
+/* Notices in articles, such as "needs sources". Used by Template:Mbox. */
+.bw-notice {
+	--bw-corner: var( --bw-scoop );
+	--bw-line-background: var( --color-surface-1 );
+	display: flex;
+	gap: 12px;
+	margin-block: 16px;
+	padding: 14px 20px;
+	font-size: var( --font-size-small );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+}
+
+/* A small gold diamond, like the bullets in lists */
+.bw-notice::before {
+	content: '\25C6' / '';
+	flex: none;
+	color: var( --bw-link );
+}
+
+.bw-notice__text {
+	flex: 1;
+	min-width: 0;
+}
+
+/* Spoiler warning: a line of text between the infobox's art deco lines,
+   at the point where the plot details start. Used by Template:Spoilers. */
+.bw-spoiler {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-block: 32px;
+	color: var( --color-subtle );
+	text-align: center;
+}
+
+.bw-spoiler::before,
+.bw-spoiler::after {
+	content: '';
+	flex: 1;
+	min-width: 16px;
+	height: 7px;
+	background:
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 0 / 45% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 50% / 100% 1px no-repeat,
+		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
+}
+
+.bw-spoiler::after {
+	transform: scaleX( -1 );
+}
+
+.bw-spoiler b {
+	font-weight: var( --font-weight-semi-bold );
+	color: var( --bw-link );
+}
+
 /* Galleries: the frame around each picture has the infobox's colour and border */
 li.gallerybox div.thumb {
 	background-color: var( --color-surface-1 );
@@ -402,7 +461,8 @@ li.gallerybox div.thumb {
 	.cdx-menu,
 	.oo-ui-menuSelectWidget,
 	.oo-ui-popupWidget-popup,
-	.portable-infobox {
+	.portable-infobox,
+	.bw-notice {
 		/* The border colour, mixed with the background so that it isn't see-through.
 		   Otherwise it gets darker where the straight and curved lines meet. */
 		--bw-line: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) );

@@ -1,0 +1,4 @@
+<div class="bw-spoiler" role="note"><div>'''[[Project:Spoiler Policy|Spoilers ahead]]'''<br>Significant plot details follow</div></div><includeonly>[[Category:Spoilers]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Notice templates|{{PAGENAME}}]]
+</noinclude>
