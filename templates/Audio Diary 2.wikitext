@@ -1,5 +1,6 @@
 <infobox>
 <title source="name"/>
+<data name="subtitle"><default>[[Audio Diary|Audio diary]]{{#if:{{{game|}}}|&#32;in ''[[{{{game}}}]]''}}</default></data>
 <image source="portrait"><default>{{#switch:{{{speaker}}}
 |Andrew Ryan=AudioLog AndrewRyan.png
 |Antonio Rodriguez=AudioLog AntonioRodriguez.png

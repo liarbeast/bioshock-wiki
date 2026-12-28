@@ -355,6 +355,18 @@ div.cm-editor .cm-selectionBackground {
 	padding-bottom: 20px;
 }
 
+/* A quiet line under the title that says what the article is about, such as "Audio
+   diary in BioShock". In a template: <data name="subtitle"> right after the title. */
+.portable-infobox .pi-title:has( + [data-item-name='subtitle'] ) {
+	padding-bottom: 0;
+}
+
+.portable-infobox [data-item-name='subtitle'] {
+	padding-block: 2px 12px;
+	font-size: var( --font-size-small );
+	color: var( --color-subtle );
+}
+
 /* No lines between the rows */
 .portable-infobox .pi-border-color {
 	border-width: 0;

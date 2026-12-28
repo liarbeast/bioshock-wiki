@@ -5,7 +5,7 @@
 	"params": {
 		"game": {
 			"label": "Game",
-			"description": "Where the diary comes from. It decides which portrait Andrew Ryan and Brigid Tenenbaum get.",
+			"description": "Where the diary comes from. It is shown under the title, and decides which portrait Andrew Ryan and Brigid Tenenbaum get.",
 			"type": "line",
 			"suggestedvalues": [
 				"BioShock",
