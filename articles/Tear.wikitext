@@ -1,10 +1,11 @@
+{{SHORTDESC:Rip into another universe}}
 {{Games|BioI|CitC|BaSE1|BaSE2}}[[File:Randomtear.jpg|thumb|250px|''A Common Tear.'']]
 
 {{Quote|…there's a world of difference between what we see, and what is.|Elizabeth, explaining her knowledge of Tears to Booker|BioShock Infinite}}
 
-A '''Tear''' is a rip in dimensional time and space, revealing an alternate universe, which does not exist in the current world of [[Columbia]].<ref>[http://www.joystiq.com/2011/05/23/bioshock-infinite-preview-tears-in-the-sky-line/ BioShock Infinite preview: Tears in the Sky-line] on Joystiq.com</ref> Every inhabitant of Columbia is able to see Tears, but [[Elizabeth]] and the Lutece twins are the only ones able to create and interact with them. When tapping into these Tears, she is able to transport objects from the other side to the current world.
+Look through a '''Tear''' and another universe becomes visible, one that is not part of the present world of [[Columbia]]. It is a crack in space and time.<ref>[http://www.joystiq.com/2011/05/23/bioshock-infinite-preview-tears-in-the-sky-line/ BioShock Infinite preview: Tears in the Sky-line] on Joystiq.com</ref> The whole population of the city can see them, but opening Tears and doing something with them is reserved for the Lutece twins and [[Elizabeth]], who is able to pull objects through from the other side.
 
-Throughout his adventure in Columbia, [[Booker DeWitt]] may encounter multiple Tears to help him fight back against the city's inhabitants. Elizabeth is able to transport these to Columbia's world at Booker's request.
+Tears can be a help in a fight. [[Booker DeWitt]] comes across a number of them in his struggle with the people of Columbia, and he only has to ask for Elizabeth to bring what is inside into their own world.
 
 ==History==
 In 1890, quantum-physicist [[Rosalind Lutece]] discovered a method of suspending an atom indefinitely, naming it the Lutece Field.<ref>Rosalind Lutece's [[Voxophone]]: [[A City, Suspended]]</ref> Father [[Zachary Hale Comstock|Zachary Comstock]] was inspired by his "vision" of the Archangel Columbia commanding him to build a city of perfection in the name of God. Utilizing Lutece's mechanism, he set out to build the City of Columbia for his Project Icarus.

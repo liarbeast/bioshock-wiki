@@ -1,16 +1,17 @@
+{{SHORTDESC:Elite troops of a divided Columbia}}
 {{Games|BioI|CitC|BaSE2}}
 {{Enemybox
 |image = Founders soldiers.png
 |name = Soldiers
 |location = }}
 {{Quote|Join the Flying Squad!<br> Defend Columbia!|A Columbia Kinetoscope Company Production: Who are the the Vox Populi?|Who are the Vox Populi?}}
-Wielding heavier armor and more powerful weapons than their [[Police (Columbia)|lesser counterparts]], '''Soldiers''' form the elite force of both [[the Founders]] and the [[Vox Populi]]. They are easily distinguishable from other enemies by their padding and ammo belts.
+Ammo belts and thick padding set '''Soldiers''' apart from everyone else the player fights. They are the elite of both the [[Vox Populi]] and [[the Founders]], with better guns and sturdier armor than [[Police (Columbia)|those ranked below them]].
 
-There are three kinds of soldiers [[Booker DeWitt]] encounters. Found exclusively in and around the [[Hall of Heroes]] are [[Slate's Soldiers|Cornelius Slate's Soldiers]], who willingly throw themselves at Booker in the hope of an honorable death. They are easily recognizable due to their brightly-colored and ornamented military uniforms.
+[[Booker DeWitt]] runs into three groups of them. The first, [[Slate's Soldiers|Cornelius Slate's Soldiers]], hold the [[Hall of Heroes]] and its surroundings. Hoping to die with honor, they eagerly charge at Booker in unmistakable, richly decorated uniforms.
 
-The Vox Populi counts several military-like enemies among their ranks. Though not professionally trained like their Founder counterparts, the Vox weapons they wield deal heavy damage while their armor offers them extra protection. They typically wear red hoods and masks with stylized horns.
+The second group fights for the Vox Populi. These enemies never had the professional training that Founder troops receive, but their armor protects them well and their Vox weapons hit hard. Most hide their faces behind masks with stylized horns and wear a red hood.
 
-Soldiers also form the military arm of the Founders in [[Columbia]], also known as the '''Flying Squad'''. They greatly resemble the American Soldiers of World War I, as they are outfitted with blue uniforms, metal helmets, and backpacks. Among their recruitment process, [[Dimwit & Duke]] propaganda was used to encourage kids to join their ranks. Male soldiers wear blue uniforms and wear metal helmets, while certain female soldiers wear white and stylized [[wikipedia:Statue of Liberty|Statue of Liberty]] [[mask]]s.
+The third forms the army of the Founders in [[Columbia]], also known as the '''Flying Squad'''. With their backpacks, metal helmets and blue uniforms, the men resemble American troops from World War I, while some women dress in white with a [[mask]] styled after the [[wikipedia:Statue of Liberty|Statue of Liberty]]. Recruiting begins early, using [[Dimwit & Duke|Duke & Dimwit]] propaganda to encourage children to enlist.
 
 ==Types==
 ==='''''BioShock Infinite'''''===

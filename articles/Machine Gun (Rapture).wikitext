@@ -1,3 +1,4 @@
+{{SHORTDESC:Automatic gun from war-torn Rapture}}
 {{Games|Bio|CHR|Bio2|Bio2M|PT|MD|BaSE1}}
 {{For|the machine gun in ''BioShock Infinite''|Machine Gun (Columbia)}}
 ==''BioShock''==
@@ -13,7 +14,7 @@
 | used = [[Jack]]<br>[[Leadhead Splicer]]s<br>[[J.S. Steinman]]
 }}
 [[File:23.png|left|75px]]
-The '''Machine Gun''' is the second ranged [[BioShock Weapons|weapon]] obtained in ''BioShock'', and can be first located in [[Emergency Access]] in the [[Medical Pavilion]]. It fires a rapid spray of Auto Rounds, each doing a moderate amount of damage, and comes with two variants for organic and armored enemies. Its main weaknesses are heavy recoil and low accuracy. Its main advantages are large ammo capacity and higher damage-per-second, ignoring headshot bonuses and better specialty ammo enjoyed by the [[Pistol (Rapture)|Pistol]] and [[Crossbow]]. The damage can be increased and the recoil reduced with upgrades at a [[Power to the People]] station, increasing the Machine Gun's effectiveness. There is no hit location damage bonus when using this weapon; bullets do the same amount of damage no matter where the target is hit.
+Players of ''BioShock'' can pick up the '''Machine Gun''', the second [[BioShock Weapons|weapon]] in the game that works at a distance, as early as [[Emergency Access]] in the [[Medical Pavilion]]. It empties its Auto Rounds at a furious pace. A single bullet does only moderate harm, but the large supply of ammunition and the damage dealt per second are its great strengths. Two special types of ammunition are available, one against armor and one against living targets. On the downside, the gun kicks hard and is not very precise. The [[Pistol (Rapture)|Pistol]] and the [[Crossbow]] have better special ammunition and reward headshots, whereas a Machine Gun bullet does equal damage wherever it lands. A visit to a [[Power to the People]] station makes the weapon more effective, with upgrades that soften the recoil and raise the damage.
 
 ===Equipment===
 ====[[Auto Round|Ammunition Types - Machine Gun]]====
