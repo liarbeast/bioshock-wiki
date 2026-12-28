@@ -383,26 +383,30 @@ div.cm-editor .cm-selectionBackground {
 	transform: scaleX( -1 );
 }
 
-/* Notices in articles, such as "needs sources". Used by Template:Mbox. */
+/* Notices in articles: a slim bar with an icon, after the Star Citizen Wiki.
+   Used by Template:Mbox. The icons are Wikimedia's Codex icons. */
 .bw-notice {
-	--bw-corner: var( --bw-scoop );
-	--bw-line-background: var( --color-surface-1 );
+	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M11 15H9v-2h2zm0-4H9V5h2z'/%3E%3Cpath d='M10 1a9 9 0 110 18 9 9 0 010-18m0 2a7 7 0 100 14 7 7 0 000-14'/%3E%3C/svg%3E" );
 	display: flex;
-	gap: 12px;
-	margin-block: 16px;
-	padding: 14px 20px;
+	gap: var( --space-xs );
+	margin-block: var( --space-md );
+	padding: var( --space-sm ) var( --space-md );
 	font-size: var( --font-size-small );
+	line-height: var( --line-height-small );
 	background-color: var( --color-surface-1 );
 	border: 1px solid var( --border-color-base );
-	border-radius: var( --bw-corner );
-	corner-shape: scoop;
+	border-radius: var( --border-radius-medium );
 }
 
-/* A small gold diamond, like the bullets in lists */
 .bw-notice::before {
-	content: '\25C6' / '';
+	content: '';
 	flex: none;
-	color: var( --bw-link );
+	width: 1em;
+	height: 1em;
+	margin-block: calc( ( var( --line-height-small ) - 1em ) / 2 );
+	background-color: currentcolor;
+	-webkit-mask: var( --bw-notice-icon ) center / contain no-repeat;
+	mask: var( --bw-notice-icon ) center / contain no-repeat;
 }
 
 .bw-notice__text {
@@ -410,36 +414,12 @@ div.cm-editor .cm-selectionBackground {
 	min-width: 0;
 }
 
-/* Spoiler warning: a line of text between the infobox's art deco lines,
-   at the point where the plot details start. Used by Template:Spoilers. */
-.bw-spoiler {
-	display: flex;
-	align-items: center;
-	gap: 16px;
-	margin-block: 32px;
-	color: var( --color-subtle );
-	text-align: center;
-}
-
-.bw-spoiler::before,
-.bw-spoiler::after {
-	content: '';
-	flex: 1;
-	min-width: 16px;
-	height: 7px;
-	background:
-		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 0 / 45% 1px no-repeat,
-		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 50% / 100% 1px no-repeat,
-		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
-}
-
-.bw-spoiler::after {
-	transform: scaleX( -1 );
-}
-
-.bw-spoiler b {
-	font-weight: var( --font-weight-semi-bold );
-	color: var( --bw-link );
+/* Warnings, such as Template:Spoilers: orange, with a triangle */
+.bw-notice--warning {
+	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M19.765 16.059 18 19H2L.235 16.059l8-15h3.53zM9 14v2h2v-2zm0-8v6h2V6z'/%3E%3C/svg%3E" );
+	color: oklch( 71% 0.164 75 );
+	background-color: oklch( 16% 0.032 46 );
+	border-color: oklch( 25% 0.06 46 );
 }
 
 /* Galleries: the frame around each picture has the infobox's colour and border */
@@ -461,8 +441,7 @@ li.gallerybox div.thumb {
 	.cdx-menu,
 	.oo-ui-menuSelectWidget,
 	.oo-ui-popupWidget-popup,
-	.portable-infobox,
-	.bw-notice {
+	.portable-infobox {
 		/* The border colour, mixed with the background so that it isn't see-through.
 		   Otherwise it gets darker where the straight and curved lines meet. */
 		--bw-line: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) );

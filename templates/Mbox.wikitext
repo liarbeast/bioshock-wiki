@@ -1,4 +1,4 @@
-<div class="bw-notice" role="note"><div class="bw-notice__text">'''{{{header|}}}''' {{{content|}}}{{#if:{{{note|}}}|<br>{{{note}}}}}</div></div><noinclude>
+<div class="bw-notice" role="note"><div class="bw-notice__text">{{{header|}}} {{{content|}}}{{#if:{{{note|}}}|<br>{{{note}}}}}</div></div><noinclude>
 {{Documentation}}
 [[Category:Meta templates|{{PAGENAME}}]]
 </noinclude>

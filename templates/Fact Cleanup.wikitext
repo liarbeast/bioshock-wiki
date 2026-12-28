@@ -1,6 +1,6 @@
 {{Mbox
 |header  = This article needs sources.
-|content = Parts of it are disputed or have no source. Please add [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Cite references] that show where the ''BioShock'' series mentions them. The [[{{TALKPAGENAME}}|talk page]] may say what is missing.
+|content = You can help by [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Cite adding references]. See the [[{{TALKPAGENAME}}|talk page]] for details.
 }}<includeonly>[[Category:Articles needing citations]]</includeonly><noinclude>
 {{Documentation}}
 [[Category:Article management templates|{{PAGENAME}}]]

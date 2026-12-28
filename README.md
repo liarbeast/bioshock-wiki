@@ -74,6 +74,6 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 
 ## Notices and spoiler warnings
 
-`Template:Mbox` is the box behind all article notices, such as "needs sources" and "stub". It uses the infobox's colour, border and corners. The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
+Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
-`Template:Spoilers` is a line of text between the infobox's stepped lines. `Template:SpoilersInfinite` redirects to it.
+`Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. The orange is set in the CSS, because the skin's own warning colour is a bright yellow.
