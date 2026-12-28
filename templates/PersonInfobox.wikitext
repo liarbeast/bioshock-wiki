@@ -1,0 +1,21 @@
+<infobox theme="ibsqrtypetwo">
+	<image source="image"/>
+	<title source="name"><default>{{PAGENAME}}</default></title>
+	<data source="born"><label>'''Date of birth'''</label></data>
+	<data source="birthplace"><label>'''Birthplace'''</label></data>
+	<data source="died"><label>'''Date of death'''</label></data>
+	<header><span>Involvement in the ''BioShock'' series</span></header>
+	<data source="biocredits"><label>'''''[[BioShock]]'''''</label></data>
+	<data source="bio2credits"><label>'''''[[BioShock 2]]'''''</label></data>
+	<data source="mdcredits"><label>'''''[[Minerva's Den (DLC)|Minerva's Den]]'''''</label></data>
+	<data source="bioIcredits"><label>'''''[[BioShock Infinite]]'''''</label></data>
+	<header>External Links</header>
+	<data source="homepage"><label>'''Homepage'''</label><format>[{{{homepage|}}} Official site]</format></data>
+	<data source="mobygames"><label>'''MobyGames'''</label><format>[{{{mobygames|}}} {{{name|{{PAGENAME}}}}}]</format></data>
+	<data source="imdb"><label>'''IMDB'''</label><format>[{{{imdb|}}} {{{name|{{PAGENAME}}}}}]</format></data>
+	<data source="wikipedia"><label>'''Wikipedia'''</label><format>[[Wikipedia:{{{wikipedia|}}}|{{{name|{{PAGENAME}}}}}]]</format></data>
+	<data source="othersite"><label>'''Other'''</label></data>
+</infobox><noinclude>
+{{Documentation}}
+[[Category:Infobox templates|{{PAGENAME}}]]
+</noinclude>
