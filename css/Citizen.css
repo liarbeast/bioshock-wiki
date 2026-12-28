@@ -296,6 +296,12 @@ div.cm-editor .cm-selectionBackground {
 	--background-color-interactive-subtle--active: var( --bw-active );
 }
 
+/* Section headings: only the pencil. The source editor's icon stays on pages that
+   have no visual editor, such as templates and talk pages. */
+.mw-editsection-visualeditor ~ a {
+	display: none;
+}
+
 /* Links in menus */
 .citizen-menu,
 .citizen-dropdown {
