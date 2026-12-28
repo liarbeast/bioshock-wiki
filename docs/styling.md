@@ -133,6 +133,8 @@ Menus, search, dialogs and notices have the page's background colour and small c
 
 Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
 
+A picture at the very top of an infobox gets the same 14px of room above it as it has on each side. If you change the infobox width (`--pi-width`), change that number too.
+
 ### Notices and spoiler warnings
 
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.

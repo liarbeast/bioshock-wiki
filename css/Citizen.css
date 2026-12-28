@@ -353,6 +353,12 @@ div.cm-editor .cm-selectionBackground {
 	padding-bottom: 6px;
 }
 
+/* A picture at the very top gets the same room above it as beside it: pictures are
+   270px wide in a 300px box with a border, which leaves 14px on each side. */
+.portable-infobox:not( .pi-theme-list ) > .pi-image:first-child {
+	padding-top: 14px;
+}
+
 .portable-infobox > .pi-data:last-child {
 	padding-bottom: 20px;
 }
