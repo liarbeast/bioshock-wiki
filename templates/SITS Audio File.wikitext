@@ -1,0 +1,21 @@
+<table class="filedoc">
+<tr><th colspan="2">''There's Something in the Sea'' audio file</th></tr>
+<tr><th class="filedoc-rowtitle">Title</th><td>{{{title|''no title''}}}</td></tr>
+<tr><th class="filedoc-rowtitle">Speaker</th><td>{{#if:{{{speaker|}}}|[[{{{speaker}}}|{{#if:{{{disspeaker|}}}|{{{disspeaker}}}|{{{speaker}}}}}]]|''no speaker''}}</td></tr>
+<tr><th class="filedoc-rowtitle">Level</th><td>{{#switch:{{{level|}}}
+|Map=[[There's Something in the Sea - Phase One: The Map]]
+|Office=[[There's Something in the Sea - Phase Two: Mark Meltzer's Room]]
+|Boat=[[There's Something in the Sea - Phase Three: The Boat]]
+|#default=[[There's Something in the Sea]]
+}}</td></tr>{{#if:{{{location|}}}|
+<tr><th class="filedoc-rowtitle">Location</th><td>{{{location}}}</td></tr>}}
+<tr><th class="filedoc-rowtitle">Transcript article</th><td>[[{{{article|{{{title|}}}}}}|{{#if:{{{disarticle|}}}|{{{disarticle}}}|{{{article|{{{title|}}}}}}}}]]</td></tr>{{#if:{{{source|}}}|
+<tr><th class="filedoc-rowtitle">Source</th><td>{{{source}}}{{#if:{{{sourcepath|}}}|<br>{{{sourcepath}}}}}</td></tr>}}
+</table>
+{{#ifeq:{{NAMESPACENUMBER}}|6|
+== Licensing ==
+{{2K Audio}}
+[[Category:There's Something in the Sea Audio Files|{{{title|{{PAGENAME}}}}}]]}}<noinclude>
+{{Documentation}}
+[[Category:Citation templates|{{PAGENAME}}]]
+</noinclude>

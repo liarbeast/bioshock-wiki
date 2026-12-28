@@ -1,0 +1,4 @@
+{{Flickr4|site=Photobucket|author={{{author|}}}|profile={{{profile|}}}|location={{{location|}}}|date={{{date|}}}}}<noinclude>
+{{Documentation}}
+[[Category:Copyright tags|{{PAGENAME}}]]
+</noinclude>

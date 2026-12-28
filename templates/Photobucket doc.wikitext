@@ -1,0 +1,59 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Credits the photographer of a photo from Photobucket under the Creative Commons Attribution 2.0 licence. Put it on the file page.",
+	"params": {
+		"author": {
+			"label": "Photographer",
+			"description": "The name of the photographer on the site.",
+			"type": "line",
+			"required": true
+		},
+		"profile": {
+			"label": "Profile",
+			"description": "The web address of the photographer's profile.",
+			"type": "url",
+			"required": true
+		},
+		"location": {
+			"label": "Original page",
+			"description": "The web address of the photo's own page.",
+			"type": "url",
+			"required": true
+		},
+		"date": {
+			"label": "Date",
+			"description": "The day the photo was put on the site.",
+			"type": "line",
+			"suggested": true
+		}
+	},
+	"paramOrder": [
+		"author",
+		"profile",
+		"location",
+		"date"
+	],
+	"format": "block"
+}
+</templatedata>
+
+Use it only if the photo's page gives this exact licence, Creative Commons Attribution 2.0.
+
+==Example==
+<pre>
+{{Photobucket
+|author   = Zachmonkey1
+|profile  = https://www.example.org/people/
+|location = https://www.example.org/photo/
+|date     = August 8, 2009
+}}
+</pre>
+{{Photobucket
+|author   = Zachmonkey1
+|profile  = https://www.example.org/people/
+|location = https://www.example.org/photo/
+|date     = August 8, 2009
+}}
+
+The text comes from {{t|Flickr4}}.

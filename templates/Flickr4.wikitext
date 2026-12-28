@@ -1,0 +1,4 @@
+{{Copyrightbox|info=This photo was made by [{{{profile|}}} {{{author|}}}]{{#if:{{{date|}}}|&#32;and put on {{{site|Flickr}}} on {{{date}}}|&#32;and put on {{{site|Flickr}}}}} ([{{{location|}}} original page]). It is licensed under the [https://creativecommons.org/licenses/by/2.0/ Creative Commons Attribution 2.0] licence: anyone may use it, as long as the maker is credited.}}{{#ifeq:{{NAMESPACENUMBER}}|6|[[Category:CC-BY files|{{PAGENAME}}]]}}<noinclude>
+{{Documentation}}
+[[Category:Copyright tags|{{PAGENAME}}]]
+</noinclude>

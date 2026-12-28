@@ -141,7 +141,7 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 
 `Template:Spoilers` is the orange version (`type=warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
 
-The copyright notices on file pages use the same bar, through `Template:Copyrightbox`. The text for material from the games is only in `Template:BioShock Image`; `2K Audio` and `2K Video` reuse it.
+The copyright notices on file pages use the same bar, through `Template:Copyrightbox`. The text for material from the games is only in `Template:BioShock Image`; `2K Audio` and `2K Video` reuse it. `Flickr4` credits photographers under a Creative Commons licence, and `Photobucket` reuses it.
 
 ### Discussion pages
 
