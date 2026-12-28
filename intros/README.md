@@ -1,6 +1,6 @@
 # New introductions and short descriptions
 
-The new introductions for the 100 articles that were edited most. They keep the facts, links and footnotes of the old text. Links and footnotes are left out below to make reading easier.
+The new introductions for the 100 articles that were edited most. They keep the meaning, links and footnotes of the old text, in new words and sentences. Links and footnotes are left out below to make reading easier.
 
 `intros.json` is what **Update from GitHub** reads. Each entry replaces one paragraph:
 
@@ -13,644 +13,644 @@ The entries can stay in the files after they are used. To change an introduction
 
 ## [Booker DeWitt](https://bioshock.miraheze.org/wiki/Booker_DeWitt)
 
-_Private investigator and protagonist of BioShock Infinite_
+_Detective sent to rescue a captive woman_
 
-**Booker DeWitt** is the protagonist of *BioShock Infinite*. A former soldier and Pinkerton agent, he works as a private investigator until he reluctantly travels to Columbia. He has been offered a deal: if he goes to the city and retrieves a girl who is imprisoned there, his debts will be wiped away. As the story unfolds, Booker reveals more about his past and shows that he can make decisions independent of the player. This sets him apart from Jack and Subject Delta, who are silent and faceless avatars for the player, while Booker has a personality of his own.
+Players experience *BioShock Infinite* through the eyes of **Booker DeWitt**, a private detective who once served as a soldier and later as a Pinkerton agent. Deep in debt, he is told that everything he owes will be forgiven if he brings back a girl held captive in Columbia, and he goes there against his own wishes. Earlier leading men such as Jack and Subject Delta never spoke or showed a face, so that players could project themselves onto them. Booker is written as a person in his own right: his history comes to light as the plot moves along, and some of the choices he makes are not up to the player.
 
 ## [Elizabeth](https://bioshock.miraheze.org/wiki/Elizabeth)
 
-_Woman imprisoned in Columbia who can open Tears in BioShock Infinite_
+_Captive woman who can open other worlds_
 
-**Elizabeth** is the deuteragonist of *BioShock Infinite* and *Burial at Sea - Episode 1*, and the protagonist of *Burial at Sea - Episode 2*. She is a nineteen to twenty-year-old woman who has been imprisoned in the flying city of Columbia since she was an infant. Booker DeWitt is sent to get her out of the city and bring her to New York City unharmed. Her guard is Songbird, a monstrous, winged creature who was also her only friend during childhood. As she grew up she began to hate him, because she saw him as a warden who kept her from her freedom. Elizabeth has the power to manipulate Tears in the fabric of time.
+Locked away in the airborne city of Columbia since infancy, **Elizabeth** is nineteen or twenty years old when Booker DeWitt arrives with orders to take her to New York City without a scratch. She shares the spotlight with him in *BioShock Infinite* and *Burial at Sea - Episode 1*, then becomes the lead character of *Burial at Sea - Episode 2*. As a child, her sole companion was Songbird, the monstrous winged being that keeps watch over her. Affection turned to hatred over the years, once she understood that her friend was really the jailer standing between her and freedom. What makes Elizabeth extraordinary is her control over Tears, openings in the fabric of time that she can bend to her will.
 
-Once Booker frees her from her tower on Monument Island, the Founders, Zachary Hale Comstock and Songbird will stop at nothing to recapture her.
+Her escape from the Monument Island tower with Booker's help sets off a relentless hunt. Songbird, Zachary Hale Comstock and the Founders will all pay any price to have her back.
 
 ## [Little Sister](https://bioshock.miraheze.org/wiki/Little_Sister)
 
-_Genetically altered girl who collects ADAM from corpses in Rapture_
+_Altered girl who harvests from the dead_
 
-**Little Sisters** (originally named **Gatherers** by the game developers) are young girls who have been genetically altered and mentally conditioned to collect ADAM from the corpses around Rapture. A Big Daddy accompanies them almost everywhere. Little Sisters have no offensive abilities and are generally immune to damage, except when they are "harvested". Anyone who attacks them, however, faces the wrath of their Big Daddy protector.
+Collecting ADAM from the corpses that litter Rapture is the task of the **Little Sisters**, young girls whose genes and minds have both been tampered with for this purpose. During development, the creators of the game called them **Gatherers**. A girl cannot fight, and apart from being "harvested" there is generally nothing that can hurt her. She seldom walks alone, though: a Big Daddy is nearly always at her side, and anyone who lays a hand on her has to face its fury.
 
 ## [Andrew Ryan](https://bioshock.miraheze.org/wiki/Andrew_Ryan)
 
-_Founder of Rapture and main antagonist for most of BioShock_
+_Tycoon who founded an underwater city_
 
-**Andrew Ryan** (born **Andrei Rianofski**) is the founder of Rapture and the main antagonist for most of *BioShock*. He is one of the most important men in the city: he owns Ryan Industries, owns and operates Hephaestus, and is the Chairman of the Rapture City Council. The Rapture Central Control level is the only place where he appears in person.
+Rapture exists because of **Andrew Ryan** (born **Andrei Rianofski**), the tycoon behind Ryan Industries. Few people in the city hold as much power: he chairs the Rapture City Council, and Hephaestus is both his property and under his management. For the greater part of *BioShock* he is the player's chief enemy, yet the two meet face to face only once, in Rapture Central Control.
 
 ## [There's Something in the Sea](https://bioshock.miraheze.org/wiki/There%27s_Something_in_the_Sea)
 
-_2009 viral game that promoted BioShock 2_
+_Online mystery game about missing girls_
 
-***There's Something in the Sea*** (shortened to *Something in the Sea*) was a viral game that formed part of the marketing campaign for *BioShock 2*. It was launched on www.somethinginthesea.com on March 4, 2009. The game follows the investigation and writings of Mark Meltzer, who first takes an interest in the abductions of young girls on coasts all around the Atlantic Ocean, and later searches for his own daughter after a Big Sister from Rapture kidnaps her. The investigation was split into three phases, each with its own website page where new clues appeared regularly, and each update was presented as a "Day". Alongside the third phase ran another viral campaign: fans who had sent letters to Mark Meltzer's P.O. box were invited to solve clues and take part in real-world events. The website was shut down in 2012, but the fan site Rapture Archives Center preserved almost all of its contents and updates and has displayed them since July 15, 2012.
+To promote *BioShock 2*, a viral game called ***There's Something in the Sea*** (or simply *Something in the Sea*) went online at www.somethinginthesea.com on March 4, 2009. Its story is told through the research and writings of Mark Meltzer. At first he looks into a series of kidnappings of young girls along the Atlantic coasts, but the case becomes personal when a Big Sister from Rapture takes his own daughter. The investigation had three phases. Each one received its own web page, where fresh clues were posted regularly in updates known as "Days". Alongside the third phase ran a second viral campaign, in which fans who had written to Mark Meltzer's P.O. box were asked to crack clues and join events in the real world. Although the site went offline in 2012, nearly everything on it was saved by the fan-run Rapture Archives Center, where it has been on view since July 15, 2012.
 
 ## [Big Daddy](https://bioshock.miraheze.org/wiki/Big_Daddy)
 
-_Human grafted into a diving suit to protect the Little Sisters_
+_Armored diver who protects young girls_
 
-**Big Daddies** are genetically enhanced human beings whose skin and organs have been grafted into an enormous diving suit. Their main purpose is to protect the Little Sisters while escorting them around Rapture. The Alpha Series is an apparent exception to the grafting, though its members are still heavily spliced. Big Daddies were originally named **Protectors**. Little Sisters occasionally call them Mister Bubbles or Mister B, and Splicers call them 'Metal Daddies'. When every Little Sister in a level has been harvested or saved, a Big Daddy will still walk to a vent and bang on it. No Little Sister comes out, so he groans in frustration, bangs again, and finally lets out a sad moan and walks away to look for another one.
+Inside the huge diving suit of a **Big Daddy** is a human being whose genes were enhanced and whose skin and organs were fused with the suit itself. The Alpha Series seems to have been spared this grafting, although its members are heavily spliced too. The developers first named them **Protectors**, Splicers sometimes speak of 'Metal Daddies', and to the Little Sisters they are Mister Bubbles or Mister B. They exist to keep each Little Sister safe on her rounds through Rapture. Once every girl in a level has been saved or harvested, a Big Daddy still goes to the vents and knocks as he always does. Nobody climbs out. He groans in frustration, tries once more, and finally trudges off with a mournful moan to look for a Little Sister elsewhere.
 
-Big Daddies communicate with haunting sounds similar to whale calls, except for the Alpha Series, which use low, inhuman grunts and roars. According to the art book Deco Devolution, the helmets of production model Big Daddies are filled with a bioluminescent chemical substance that shows their emotion or state of mind. It can have three different colors:
+The eerie calls of a Big Daddy resemble the song of a whale, except in the Alpha Series, whose members roar and grunt in deep, inhuman voices. Production models also show how they feel through light. According to the art book Deco Devolution, a bioluminescent chemical fills their helmets and makes their mood or state of mind easier to read. It can take on three different colors.
 
-The surviving Alpha Series in *BioShock 2* have been separated from their Little Sisters for so long that they are in a permanent state of wrath. Subjects Delta and Sigma are exceptions, owing to their unique circumstances.
+Rage never leaves the Alpha Series who are still alive in *BioShock 2*, because they have been apart from their Little Sisters for too long. Only Delta and Sigma escape this fate, thanks to the unusual circumstances they are in.
 
 ## [BioShock 2](https://bioshock.miraheze.org/wiki/BioShock_2)
 
-_2010 sequel to BioShock, developed by 2K Marin_
+_2010 game set in a ruined underwater city_
 
-***BioShock 2*** is the sequel to *BioShock* and continues the grand storyline of Rapture, the underwater metropolis. The game was released on February 9, 2010. Feral Interactive published the Mac OS X version, which was released on March 29, 2012.
+With ***BioShock 2***, the epic tale of the undersea metropolis Rapture that began in *BioShock* gets its next chapter. The sequel arrived in stores on February 9, 2010. Mac OS X users had to wait until March 29, 2012, when Feral Interactive published a version for them.
 
-*BioShock 2* builds and improves on the high-quality effects, unique gameplay elements and immersive atmosphere that defined the first game. It was developed by 2K Marin, which continued the work of Irrational Games, the developer of the first game. A spokesperson for 2K Games initially said that the subtitle "Sea of Dreams" had been dropped. 2K later explained that it was the title of the first teaser trailer, and not a subtitle for the game.
+Development passed from Irrational Games, the makers of the original, to 2K Marin. The new team built on what had set the first game apart, refining its impressive effects, its distinctive gameplay and its absorbing atmosphere. There was some confusion about the name along the way. A spokesperson for 2K Games first said that the subtitle "Sea of Dreams" had been scrapped, but the company later explained that the game never had a subtitle: the phrase was merely what the first teaser trailer was called.
 
 ## [Jack](https://bioshock.miraheze.org/wiki/Jack)
 
-_Protagonist of BioShock who enters Rapture after a plane crash_
+_Plane crash survivor in an underwater city_
 
-**Jack** is the protagonist of *BioShock*. He is a young man who ends up in Rapture against his will, after the airplane he is travelling on crashes near the lighthouse that serves as an entrance to the underwater city. On his journey through Rapture he finds gene-altering substances known as Plasmids, which he uses to empower and protect himself. The passport he used to board the plane gives his full name as Jack Wynand and his age as twenty-four.
+A plane crash in the ocean brings **Jack**, the hero of *BioShock*, to Rapture against his will. The young man was a passenger on the flight, which went down close to the lighthouse that serves as a gateway to the city below the waves. To survive there and grow stronger, he relies on Plasmids, substances that rewrite his genes and that he finds along the way. The passport he traveled with gives his age as twenty-four and his full name as Jack Wynand.
 
 ## [Rapture Businesses](https://bioshock.miraheze.org/wiki/Rapture_Businesses)
 
-_Companies and shops in the underwater city of Rapture_
+_Companies of an underwater city_
 
-Rapture was perhaps the most zealously laissez-faire society in the history of mankind, and commerce flourished there during the city's prime. From large companies like Fontaine Futuristics to smaller ones like Gagnant Bicycles, Rapture kept its promise as a place of opportunity for ambitious entrepreneurs.
+Hardly any society in history has embraced laissez-faire economics as fervently as Rapture, and trade flourished there in the city's heyday. Entrepreneurs with ambition found the opportunities they had been promised, whether they ran a giant such as Fontaine Futuristics or a modest shop like Gagnant Bicycles.
 
 ## [Rapture](https://bioshock.miraheze.org/wiki/Rapture)
 
-_Underwater city founded by Andrew Ryan in 1946_
+_Ruined city at the bottom of the ocean_
 
-**Rapture** (also called the North Atlantic Project or the Rapture Colony) is a massive underwater city born from the personal dreams of Andrew Ryan. He wanted to escape the political, social and religious anxieties of the world after World War II. The city was established on November 5, 1946, and its construction was completed in late 1951. It lies at 63° 2' N, 29° 55' W, about 433 kilometers west of Reykjavik, the capital of Iceland.
+Beneath the Atlantic, 63° 2' N and 29° 55' W, lies the vast city of **Rapture**, roughly 433 kilometers west of Iceland's capital, Reykjavik. Andrew Ryan dreamed it up as a refuge from the political, social and religious fears that gripped the world after World War II. The city, for which the names North Atlantic Project and Rapture Colony are also used, was founded on November 5, 1946. Builders completed their work near the end of 1951.
 
 ## [Rapture Storyline](https://bioshock.miraheze.org/wiki/Rapture_Storyline)
 
-_The story of Rapture, from its founding to its later fate_
+_Rise and fall of an underwater city_
 
-The **Rapture Storyline** describes the events that shaped Rapture and the world around it, from the founding of the city to its demise and what became of it afterwards.
+How Rapture came into being, why it fell and what became of it afterwards is told in the **Rapture Storyline**, which follows the events of its universe from start to finish.
 
 ## [BioShock Infinite](https://bioshock.miraheze.org/wiki/BioShock_Infinite)
 
-_2013 game by Irrational Games, set in the flying city of Columbia_
+_2013 game set in a city in the sky_
 
-***BioShock Infinite*** is the third game in the *BioShock* series and the final project of Irrational Games. It takes place in an entirely different setting from the previous *BioShock* games and is not a direct sequel or prequel to any of them, although it shares similar features, gameplay and concepts. The game was announced on August 12, 2010, and released on March 26, 2013 for PC (Steam), Xbox 360 and PlayStation 3. The Mac version (Mac App Store and Steam) followed on August 29, 2013, and the Linux version (Steam) on March 17, 2015.
+For their last project, Irrational Games left the settings of the earlier games behind. ***BioShock Infinite***, the third installment of the *BioShock* series, was unveiled on August 12, 2010. Its story neither continues nor precedes that of any previous *BioShock* game, and the world is completely new, but many ideas, features and gameplay elements will be familiar to returning players. The first versions, for Xbox 360, PlayStation 3 and PC (Steam), came out on March 26, 2013. Mac owners could buy the game on Steam and the Mac App Store from August 29, 2013, and a Linux edition appeared on Steam on March 17, 2015.
 
 ## [Frank Fontaine](https://bioshock.miraheze.org/wiki/Frank_Fontaine)
 
-_Criminal mastermind and archenemy of Andrew Ryan in BioShock_
+_Con man who fought to rule a sunken city_
 
-**Frank Fontaine** is one of the primary antagonists in *BioShock*. A con man and criminal mastermind, he is the archenemy of Andrew Ryan and led the opposition in the power struggle that caused the collapse of Rapture. He has a coarse, thick Bronx accent.
+Swindler and criminal genius **Frank Fontaine** is Andrew Ryan's greatest rival. The fight for power between the two camps, with Fontaine at the head of the opposition, brought Rapture to ruin. In *BioShock* he is among the main villains, recognizable by the rough, heavy accent of the Bronx.
 
 ## [Subject Delta](https://bioshock.miraheze.org/wiki/Subject_Delta)
 
-_Alpha Series Big Daddy and protagonist of BioShock 2_
+_Armored diver searching for a lost girl_
 
-**Subject Delta** (Symbol: Δ) is the protagonist of *BioShock 2* and was the first Big Daddy subject to be successfully bonded to a Little Sister. The symbol on his suit is Delta, the fourth letter of the Greek alphabet. It shows that he was the fourth counted test subject taken from Persephone to be converted for the Alpha Series at Fontaine Futuristics. In mathematics, Delta is also commonly used to represent change or variation.
+In *BioShock 2*, the player steps into the diving suit of **Subject Delta** (Symbol: Δ). No Big Daddy before him had been successfully bonded to a Little Sister. The mark on his suit is the Greek alphabet's fourth letter, chosen because he was number four among the Persephone test subjects whom Fontaine Futuristics turned into the Alpha Series. Mathematicians often use the same sign to express variation or change.
 
 ## [Brigid Tenenbaum](https://bioshock.miraheze.org/wiki/Brigid_Tenenbaum)
 
-_Geneticist who discovered ADAM and created the Little Sisters_
+_Geneticist who regrets altering children_
 
-**Dr. Brigid Tenenbaum** is the geneticist who discovered ADAM and helped turn it into products for commercial sale. She also created the Little Sisters and is seen as their "mother". Over time she came to regret her part in creating them and to care a great deal about their safety, looking after them like a mother and calling them her "little ones". Players can win her allegiance by saving the Little Sisters rather than harvesting them for ADAM.
+Without the geneticist **Dr. Brigid Tenenbaum**, nobody in Rapture would have known about ADAM: she discovered the substance and had a hand in turning it into goods that could be sold. The Little Sisters are her creation as well. In time she grew deeply attached to the girls and came to regret what she had done to them. She now looks after her "little ones" as a "mother" would, and their safety means a great deal to her. Players who rescue the children, rather than harvest their ADAM, can count on her support.
 
 ## [Zachary Hale Comstock](https://bioshock.miraheze.org/wiki/Zachary_Hale_Comstock)
 
-_Leader of the Founders and main antagonist of BioShock Infinite_
+_Self-proclaimed prophet of a flying city_
 
-**Zachary Hale Comstock** is the main antagonist of *BioShock Infinite*. He is the leader of The Founders, the ultra-nationalist and nativist political party that founded the floating city of Columbia. In the city he has earned the titles "Prophet" and "Father Comstock". He claims that he can predict the future of Columbia, the attacks of his enemies, and the actions of the False Shepherd.
+Known to the people of Columbia as "Father Comstock" and the "Prophet", **Zachary Hale Comstock** is the principal villain of *BioShock Infinite*. He heads The Founders, the party of ultra-nationalists and nativists that established the city in the sky. By his own account he can see the future, which tells him what lies ahead for Columbia, when his enemies will strike and what the False Shepherd is going to do.
 
 ## [Big Sister](https://bioshock.miraheze.org/wiki/Big_Sister)
 
-_Former Little Sister with extreme powers in BioShock 2_
+_Altered girl grown into a fierce guard_
 
-**Big Sisters** are Little Sisters who have passed puberty and become unstable and confrontational in the environment of Rapture, eight years after the events of *BioShock*. They interact with the Little Sisters, manage them and protect them. Their powers go far beyond those of normal Plasmid users. This may be because their growing bodies adapted to the ADAM that was created inside them as children, which gives them a much greater natural affinity for the powers that ADAM creates.
+Some Little Sisters did not stay little. By the time eight years have passed since *BioShock*, those who went through puberty in Rapture have grown into **Big Sisters**: unstable, aggressive, and in charge of managing and guarding the younger girls. No ordinary Plasmid user comes close to matching their strength. One possible explanation is that their bodies, which had been producing ADAM since childhood, adjusted to it as they matured. This would give them a far stronger natural bond with the abilities it provides.
 
 ## [Sander Cohen](https://bioshock.miraheze.org/wiki/Sander_Cohen)
 
-_Mad artist who rules over Fort Frolic in BioShock_
+_Mad artist who turns bodies into statues_
 
-**Sander Cohen** is a poet, composer, sculptor and playwright who rules over Fort Frolic. He was already a renowned artist of many forms in New York City, and became a leading figure in Rapture's art community. When Rapture descended into chaos, he went mad and became sadistically indifferent to the deaths and suffering of others. The Splicers in his dominion are entirely subject to his whims, in life and in death. Examples of his "art" can be seen all around Fort Frolic: the plaster figures are in fact horrifically murdered Splicers and other unfortunate victims, coated in plaster.
+Fort Frolic is the kingdom of **Sander Cohen**, who writes poems and plays, composes music and makes sculptures. He had already won fame in New York City for his many talents before he rose to the top of the art scene in Rapture. As Rapture collapsed, so did his sanity, and the pain and death of other people now leave him cruelly unmoved. Every Splicer in his realm lives and dies as he pleases. His "art" is on display throughout the district: what look like plaster statues are really the bodies of brutally murdered Splicers and other unlucky victims, covered in a layer of plaster.
 
 ## [Bouncer](https://bioshock.miraheze.org/wiki/Bouncer)
 
-_Type of Big Daddy that attacks with an oversized drill_
+_Armored diver with a giant drill_
 
-The **Bouncer** is one of the five functional types of Big Daddies, together with the Rosie, Rumbler, Alpha Series and Lancer. Its main weapon is an oversized Drill (a spinning harpoon in the case of the Elite Bouncer), which is attached to its right arm and powered by the internal combustion engine on its back. Bouncers are more agile than Rosies, but entirely ineffective in ranged combat. They usually attack with powerful blows at close range, and a fast charge is their only way to attack from a distance. The Bouncer and the Rosie are the only Big Daddies with an Elite form.
+A gigantic Drill on the right arm, driven by a combustion engine on the back, makes the **Bouncer** easy to recognize. Elite Bouncers carry a spinning harpoon in its place. Five kinds of Big Daddy are in working order, the other four being the Rosie, the Rumbler, the Alpha Series and the Lancer. A Bouncer moves more nimbly than a Rosie but has no way of shooting at enemies. It prefers to get close and land crushing blows, and a swift charge is all it has to threaten a target further away. Elite versions exist only of these two types, the Bouncer and the Rosie.
 
 ## [Eleanor Lamb](https://bioshock.miraheze.org/wiki/Eleanor_Lamb)
 
-_Daughter of Sofia Lamb and former Little Sister in BioShock 2_
+_Young woman controlled by her mother_
 
-**Eleanor Lamb** is the daughter of Sofia Lamb and a former Little Sister in Rapture. The events of *BioShock 2* begin when she contacts Subject Delta, roughly ten years after the 1958 New Year's Eve Riots. Even after those ten years, Eleanor remembers Delta and knows that he is searching for her. Throughout the game she communicates with him mentally through their pair bond, and leaves him gifts and messages written on the walls of the city. In the story of *BioShock 2*, the way Delta treats the Little Sisters and NPCs has a strong influence on her behavior and personality.
+Some ten years after the 1958 New Year's Eve Riots, a message from **Eleanor Lamb** to Subject Delta sets the plot of *BioShock 2* in motion. The daughter of Sofia Lamb was once a Little Sister in Rapture, and a decade has not erased her memory of Delta. She is aware that he is trying to find her. While he does so, she speaks to him in his thoughts through the bond they share as a pair, writes to him on the city's walls and leaves presents along his path. What kind of person she turns out to be depends strongly on how Delta treats the Little Sisters and the other characters he meets.
 
 ## [Rapture Timeline](https://bioshock.miraheze.org/wiki/Rapture_Timeline)
 
-_Chronological list of events in the history of Rapture_
+_History of an underwater city by date_
 
-This timeline lists the events in the history of Rapture in chronological order. It is based on information from the *BioShock* game series, *There's Something in the Sea* and *BioShock: Rapture*. Where no specific month or day is given, the event is only known to have happened within that year or month.
+Listed here in chronological order is everything that is known to have happened in the history of Rapture. The information was gathered from the *BioShock* games, from *There's Something in the Sea* and from the novel *BioShock: Rapture*. An entry without a day or month means that the sources only reveal the month or year in which the event took place.
 
 ## [Atlas](https://bioshock.miraheze.org/wiki/Atlas)
 
-_Revolutionary who guides Jack through Rapture in BioShock_
+_Rebel leader in an underwater city_
 
-**Atlas** is a significant character in *BioShock* who guides Jack through the failed utopia after his arrival. He is the revolutionary who led many of the disillusioned people of Rapture against Andrew Ryan and his supporters during the Civil War. Atlas has an Irish accent, more specifically that of working class Dublin.
+Disappointed citizens of Rapture found a leader in **Atlas**, who headed the revolt against Andrew Ryan and those loyal to him in the Civil War. He plays a major part in *BioShock*: when Jack arrives in the ruins of this would-be paradise, it is Atlas who shows him the way. His voice gives him away as Irish, or more precisely as a working class Dubliner.
 
 ## [Columbia](https://bioshock.miraheze.org/wiki/Columbia)
 
-_Flying city and primary setting of BioShock Infinite_
+_City that floats in the sky_
 
-**Columbia** is a city that floats in the sky and the primary setting of *BioShock Infinite*. Zachary Hale Comstock founded it, commissioned by the United States government, as a symbol of American political and religious ideals. The scientific discoveries of the physicist Rosalind Lutece made it possible for the city to fly. Columbia was completed in 1893 and seceded from the United States in 1902.
+High above the ground floats **Columbia**, the city where most of *BioShock Infinite* is set. The United States government paid for its construction, and its founder, Zachary Hale Comstock, meant it to embody the political and religious ideals of America. The discoveries of the physicist Rosalind Lutece are what keep it in the air. Nine years after its completion in 1893, the city broke away from the United States in 1902.
 
 ## [BioShock Infinite Removed Content](https://bioshock.miraheze.org/wiki/BioShock_Infinite_Removed_Content)
 
-_Content that did not make it into the final version of BioShock Infinite_
+_Ideas cut from the 2013 game_
 
-*BioShock Infinite* was revised many times while 2K Games and Irrational Games were developing it. This article records all content that appears in game files, development trailers or concept art, but did not make it into the final version of the game.
+Much of what 2K Games and Irrational Games came up with for *BioShock Infinite* never reached players, as the game was reworked time and again before its release. This article collects those lost ideas, as far as they can be found in concept art, in trailers from the development period or in the files of the game.
 
-Because these elements were removed or left unused in the final version, they should not be considered canon to the game's history, nor actual parts of its universe.
+Nothing described below made it into the finished game, either because it was cut or because it was never put to use. It is therefore not canon, and does not belong to the history or the universe of the game.
 
 ## [Sofia Lamb](https://bioshock.miraheze.org/wiki/Sofia_Lamb)
 
-_Psychiatrist, leader of Rapture and main antagonist of BioShock 2_
+_Psychiatrist who rules an underwater city_
 
-**Dr. Sofia Lamb** M.D, Ph.D, is the main antagonist of *BioShock 2*. A clinical psychiatrist, she has taken over Andrew Ryan's position as the leader of Rapture, although her ideology is completely different from his. Lamb has a southeastern British accent.
+Andrew Ryan is gone in *BioShock 2*, and **Dr. Sofia Lamb** M.D, Ph.D, has taken over as ruler of Rapture. The clinical psychiatrist, whose accent places her in the southeast of Britain, is the game's main villain. Her beliefs could hardly be further removed from those of the man she succeeded.
 
-## [Alpha Series (Big Daddy)](https://bioshock.miraheze.org/wiki/Alpha_Series_%28Big_Daddy%29)
+## [Alpha Series (Big Daddy)](https://bioshock.miraheze.org/wiki/Alpha_Series_(Big_Daddy))
 
-_First type of Big Daddy to be bonded to Little Sisters_
+_First armored divers made to guard girls_
 
-The **Alpha Series** is a type of Big Daddy and the predecessor of all other Big Daddy models. It was the first line of protectors to be bonded to Little Sisters. The Alpha Series is introduced in *BioShock 2* as a new type of enemy.
+Every later Big Daddy model can be traced back to the **Alpha Series**, the earliest protectors that were bonded to Little Sisters. Players first run into them as a new enemy in *BioShock 2*.
 
 ## [Songbird](https://bioshock.miraheze.org/wiki/Songbird)
 
-_Winged guardian and keeper of Elizabeth in BioShock Infinite_
+_Giant winged guard of a captive woman_
 
-**Songbird** is the guardian and keeper of Elizabeth, feared by the citizens of Columbia. Whether he is a creature or a construct is unclear, as his origins are undetermined.
+Whether **Songbird** is a living creature or something that was built is not known, and neither is its origin. What is clear is that the people of Columbia live in fear of it, and that it guards Elizabeth and keeps her where she is.
 
 ## [Rosie](https://bioshock.miraheze.org/wiki/Rosie)
 
-_Type of Big Daddy that fights with a rivet gun_
+_Armored diver with a rivet gun_
 
-The **Rosie** is one of the five functional types of Big Daddies in Rapture, together with the Bouncer, the Rumbler, the Alpha Series and the Lancer. Rosies are assigned to protect Little Sisters, and also help out as mechanics and maintenance workers in Rapture. Their main weapon is a giant Rivet Gun. They are taller, slower and less agile than the Bouncer, but their long-range gun makes them just as dangerous.
+When something in Rapture needs fixing, a **Rosie** may well be the one to do it. This type of Big Daddy assists with repairs and upkeep in addition to watching over Little Sisters, and carries an enormous Rivet Gun as its main weapon. Being tall and slow, it lacks the agility of a Bouncer, but the reach of its gun makes up for that and leaves it no less deadly. The Rumbler, the Alpha Series and the Lancer complete the list of five Big Daddy types that still function.
 
 ## [Splicer](https://bioshock.miraheze.org/wiki/Splicer)
 
-_Most common enemy in BioShock and BioShock 2_
+_Person driven mad by gene-altering drugs_
 
-**Splicers** are the most common enemies in the first two games of the *BioShock* series, and also appear as such in the DLC of the third.
+No enemy turns up more often in the first two *BioShock* games than the **Splicers**, who also return in the downloadable content of the third.
 
 ## [Vigor](https://bioshock.miraheze.org/wiki/Vigor)
 
-_Tonic that gives extraordinary abilities in BioShock Infinite_
+_Drink that gives special powers_
 
-**Vigors** are the wondrous tonics of Columbia, which give extraordinary abilities to anyone who drinks them. They are powered by Salts, which can be found in their raw form in phials or absorbed by consuming special foods (usually stimulants such as coffee, cigarettes and soda). Like Plasmids, Vigors have notable side effects, which are visible on the user's arm. They also affect the user's mental stability: taking a new type of Vigor causes short hallucinations. All Vigors but one have an alternate use that is activated by charging them, ranging from enhanced attacks to stationary traps that deal four times as much damage.
+One sip of a **Vigor** is enough to gain astonishing powers. These miraculous tonics from Columbia run on Salts, which can be picked up in raw form in phials or absorbed by consuming certain products, mostly stimulants such as coffee, soda and cigarettes. As with Plasmids, there is a price to pay. The drinker's arm visibly changes, and the first taste of each new Vigor brings on brief hallucinations that disturb the mind. All but one of them can be charged for a second effect, for instance a stronger attack or a trap that stays in place and does four times the damage.
 
-*BioShock Infinite* has eight Vigors, which can be found by exploring Columbia or bought from Veni! Vidi! Vigor! vending machines. The same machines sell two upgrades for each tonic, at greater prices. The effects of two Vigors can also be combined to get the best of both.
+Players can collect eight Vigors in *BioShock Infinite*. Some lie hidden around Columbia, and the Veni! Vidi! Vigor! vending machines sell them too. The same machines offer two improvements for every tonic, at a steeper price. Using two Vigors together merges their effects, so that the player benefits from the strengths of both.
 
 ## [Yi Suchong](https://bioshock.miraheze.org/wiki/Yi_Suchong)
 
-_Medical researcher in Rapture who studied ADAM and Plasmids_
+_Greedy scientist who altered children_
 
-**Dr. Yi Suchong** M.D. (易蘇崇) was a leading medical researcher in Rapture. He studied ADAM and how it could be used to create Plasmids and alter brain function, and he created the Little Sisters and Big Daddies. Suchong, who usually referred to himself in the third person, was an egomaniacal opportunist who used even tragic events such as war to his own benefit. He fitted perfectly into the society of Rapture and simply worked for the highest bidder.
+Money was all that mattered to **Dr. Yi Suchong** M.D. (易蘇崇), who would work for anyone as long as they paid the most. That attitude made him a perfect match for Rapture, where he ranked among the foremost medical researchers. His studies of ADAM led to new Plasmids and to ways of altering the brain, and he helped bring both the Little Sisters and the Big Daddies into the world. Suchong had an enormous ego, tended to speak of himself as "Suchong" rather than "I", and saw a chance for profit even in tragedies such as war.
 
 ## [BioShock](https://bioshock.miraheze.org/wiki/BioShock)
 
-_2007 first person shooter by Irrational Games, set in Rapture_
+_2007 game set in a ruined underwater city_
 
-***BioShock*** is the first game in the *BioShock* series. It was released on August 21, 2007 in North America and on August 24 in Europe and Australia, in a standard edition and a limited edition. Feral Interactive published the Mac OS X version, which was released on October 22, 2009. A sequel, *BioShock 2*, followed on February 9, 2010.
+North American players were the first to get their hands on ***BioShock***, on August 21, 2007. Europe and Australia followed three days later, on August 24. Buyers could choose between a regular version and a limited edition. Feral Interactive brought the game to Mac OS X on October 22, 2009, and the sequel, *BioShock 2*, came out on February 9, 2010.
 
-*BioShock* is a "genetically enhanced", horror-themed action-adventure and first person shooter by Irrational Games. While exploring the underwater dystopia of Rapture, the player is urged to turn everything into a weapon. Players can biologically modify their own body with Plasmids, hack devices and systems, upgrade their weapons, craft new ammo variants, and experiment with different battle techniques. The philosophy, architecture and society of Rapture were strongly inspired by the works of Ayn Rand, especially the novel *Atlas Shrugged*. The developers describe the game as a "spiritual successor" to *System Shock 2*, their previous PC title. Critics gave *BioShock* high praise in their reviews for its atmospheric audio and visual quality, its absorbing and original plot, and its unique gaming experience.
+Irrational Games calls *BioShock* a "spiritual successor" to *System Shock 2*, the PC game it made earlier. It is a first person shooter that mixes action, adventure and horror, with a "genetically enhanced" twist. In the underwater dystopia of Rapture, anything can serve as a weapon. Players are encouraged to alter their own bodies with Plasmids, take over machines by hacking them, improve their guns, make new kinds of ammunition and try out all sorts of tactics. The writings of Ayn Rand, above all her novel *Atlas Shrugged*, left a clear mark on the city's philosophy, architecture and society. Critics were full of praise in their reviews, pointing to the original and gripping story, the look and sound that create its atmosphere, and an experience unlike that of other games.
 
 ## [Fort Frolic](https://bioshock.miraheze.org/wiki/Fort_Frolic)
 
-_Seventh level of BioShock, ruled by the artist Sander Cohen_
+_Theater district ruled by a mad artist_
 
-**Fort Frolic** is the seventh level of *BioShock*. The egocentric, demented artist Sander Cohen traps Jack here and cuts him off from both Atlas and Ryan. Before he may leave the district and finally reach Hephaestus, Jack has to track down and kill Cohen's former disciples.
+There is no way out of **Fort Frolic** until Sander Cohen says so. In the seventh level of *BioShock*, the deranged and self-obsessed artist traps Jack and blocks all contact with Atlas and Ryan. Only by hunting down Cohen's former disciples and killing them can Jack earn his passage out of the district and on to Hephaestus.
 
 ## [Columbia Storyline](https://bioshock.miraheze.org/wiki/Columbia_Storyline)
 
-_The story of Columbia, from its creation to its later fate_
+_Rise and fall of a city in the sky_
 
-The **Columbia Storyline** covers the events surrounding the city of Columbia, from its creation to its demise and what became of it afterwards.
+From the birth of Columbia to its fall and what came after, the **Columbia Storyline** retraces everything that happened to the city.
 
 ## [Augustus Sinclair](https://bioshock.miraheze.org/wiki/Augustus_Sinclair)
 
-_Businessman who guides Subject Delta in BioShock 2_
+_Businessman profiting from a fallen city_
 
-**Augustus Sinclair, Esq.** is a significant character in *BioShock 2*, in which he guides Subject Delta to Eleanor Lamb. He was a prominent businessman and one of the key figures in the science community of Rapture. His business, Sinclair Solutions, was one of the city's most important companies for Plasmid research.
+Businessman **Augustus Sinclair, Esq.** made a name for himself in the scientific world of Rapture. Few firms did more to advance Plasmid research than Sinclair Solutions, the company he owned. In *BioShock 2* he takes on an important role as the guide who leads Subject Delta to Eleanor Lamb.
 
-## [Machine Gun (Rapture)](https://bioshock.miraheze.org/wiki/Machine_Gun_%28Rapture%29)
+## [Machine Gun (Rapture)](https://bioshock.miraheze.org/wiki/Machine_Gun_(Rapture))
 
-_Rapid-fire weapon in BioShock_
+_Gun with a high rate of fire_
 
-The **Machine Gun** is the second ranged weapon that the player obtains in *BioShock*. It can first be found in Emergency Access in the Medical Pavilion. It fires a rapid spray of Auto Rounds that each do a moderate amount of damage, and has two ammo variants, for organic and for armored enemies. Its main advantages are its large ammo capacity and its higher damage-per-second, not counting the headshot bonuses and better specialty ammo of the Pistol and Crossbow. Its main weaknesses are heavy recoil and low accuracy. Upgrades from a Power to the People station increase the damage and reduce the recoil, which makes the Machine Gun more effective. Bullets do the same amount of damage wherever they hit the target, so there is no hit location bonus.
+A high rate of fire is the main feature of the **Machine Gun**. Players of *BioShock* can pick up this weapon, the second in the game that works at a distance, as early as Emergency Access in the Medical Pavilion. It empties its Auto Rounds at a furious pace, and although a single bullet does only moderate harm, the large magazine and the damage dealt per second are its great strengths. Two special types of ammunition are available, one against armor and one against living targets. On the downside, the gun kicks hard and is not very precise. The Pistol and the Crossbow have better special ammunition and reward headshots, whereas a Machine Gun bullet does equal damage wherever it lands. A visit to a Power to the People station makes the weapon more effective, with upgrades that soften the recoil and raise the damage.
 
 ## [BioShock 2 Multiplayer](https://bioshock.miraheze.org/wiki/BioShock_2_Multiplayer)
 
-_Multiplayer mode of BioShock 2, set during the Rapture Civil War_
+_Online battles in an underwater civil war_
 
-***BioShock 2: Fall of Rapture*** is the full **Multiplayer** experience included in *BioShock 2*. It was developed by Digital Extremes and works as a stand-alone game with its own content, gameplay and setting.
+Packed in with *BioShock 2* is a complete second game: ***BioShock 2: Fall of Rapture***, the **Multiplayer** mode built by Digital Extremes. It stands on its own, with a separate setting, its own content and its own style of play.
 
-The game is set during the Rapture Civil War, approximately a year before the events of the first *BioShock*. Players take the role of spliced characters who test products for Sinclair Solutions. This company, owned by Augustus Sinclair, tries to profit from the conflict between Andrew Ryan and Atlas while it conducts field testing for Ryan Industries.
+About a year before Jack sets foot in the city in *BioShock*, the Rapture Civil War is raging, and this is when the game is set. Augustus Sinclair hopes to earn money from the battle between Atlas and Andrew Ryan. His firm, Sinclair Solutions, also runs field tests on behalf of Ryan Industries. Players become the spliced test subjects who try out its products in combat.
 
 ## [Motorized Patriot](https://bioshock.miraheze.org/wiki/Motorized_Patriot)
 
-_Automaton and Heavy Hitter enemy in BioShock Infinite_
+_Armed robot that looks like a US hero_
 
-The **Motorized Patriot** is an automaton that was built in Columbia to resemble a major figure from American history. It is one of the "Heavy Hitters", a class of enemies in *BioShock Infinite*.
+Great names from the history of the United States served as models for the **Motorized Patriot**, a walking machine made in Columbia that looks like one of them. In *BioShock Infinite* it is one of the enemies known as "Heavy Hitters".
 
 ## [BioShock 2 Audio Diaries](https://bioshock.miraheze.org/wiki/BioShock_2_Audio_Diaries)
 
-_List of the audio diaries in BioShock 2_
+_Recordings left behind in a sunken city_
 
-**Audio Diaries** are the main way the *BioShock* series tells its story. The citizens of Rapture recorded them as notes for themselves or as messages for other residents. After picking up an audio diary, players can usually choose whether to play it. A handful of diaries that are crucial to the plot start playing as soon as they are picked up.
+Much of the story in the *BioShock* series is told by **Audio Diaries**, recordings that the people of Rapture left behind. Some made them to remember things, others to pass on a message to a fellow resident. Listening is usually optional after picking one up. Only a few, which are vital to the plot, begin to play by themselves.
 
-The main campaign of *BioShock 2* has 129 obtainable audio diaries in total. Finding 100 of them in a single playthrough (not counting the ones that were removed from the game) unlocks the **Rapture Historian** achievement/trophy.
+The main story of *BioShock 2* contains 129 diaries that can be collected. Tracking down 100 of them within one playthrough earns the player the **Rapture Historian** achievement or trophy. Diaries that were cut from the game do not count.
 
 ## [Lady Smith](https://bioshock.miraheze.org/wiki/Lady_Smith)
 
-_Splicer model of an upper-class matron in Rapture_
+_Snobbish rich woman who lost her mind_
 
-**Lady Smith** is a Splicer model based on one of the upper-class matrons of Rapture. She is also a caricature of the stereotypical rich WASP (White Anglo-Saxon Protestant): elitist, prejudiced and shallow. She often makes bigoted remarks or threatens to "send the boy out to give you (the player) a good thrashing."
+Snobbish, narrow-minded and superficial, **Lady Smith** is a parody of the wealthy WASP (White Anglo-Saxon Protestant) as people like to imagine her. This Splicer model represents the matrons of Rapture's high society. Bigoted comments come easily to her, and so do threats to "send the boy out to give you (the player) a good thrashing."
 
-By *BioShock 2*, Lady Smith has deteriorated further. She often talks about her past life and reveals that she raised at least three children. She does not seem to be aware of her situation, and believes that she has been evicted from her home and is living on the streets. When she is aggressive, dying or hypnotized, however, her old delusions of grandeur return. At times she appears to think that her enemies have come to evict her from her current property, take her last few possessions, or even threaten her children.
+Things have only gotten worse for her by the time of *BioShock 2*. Lady Smith is under the impression that she was thrown out of her house and is now homeless, with no idea of what is really going on. She reminisces a lot, and mentions at least three children whom she brought up. Now and then she takes her attackers for people who have come to put her out on the street again, to steal the little she has left, or even to harm her children. The grand lady of old resurfaces when she fights, when she dies and when she is under hypnosis.
 
-## [There's Something in the Sea - Phase Three: The Boat](https://bioshock.miraheze.org/wiki/There%27s_Something_in_the_Sea_-_Phase_Three%3A_The_Boat)
+## [There's Something in the Sea - Phase Three: The Boat](https://bioshock.miraheze.org/wiki/There%27s_Something_in_the_Sea_-_Phase_Three:_The_Boat)
 
-_Third phase of the viral game that promoted BioShock 2_
+_A father's search for his daughter at sea_
 
-**Phase Three** of "There's Something in the Sea" started on November 5, 2009 and continues the story from Phase Two, Mark's Room. In November 1968, Mark Meltzer leaves Baltimore, Maryland by boat to continue the search for his daughter Cindy overseas.
+Baltimore, Maryland, November 1968: Mark Meltzer boards a boat to look for his daughter Cindy across the sea. So begins **Phase Three** of "There's Something in the Sea", which started on November 5, 2009 and picks up the thread where Phase Two, Mark's Room, had dropped it.
 
 ## [Burial at Sea - Episode 2](https://bioshock.miraheze.org/wiki/Burial_at_Sea_-_Episode_2)
 
-_2014 BioShock Infinite DLC with Elizabeth as the player character_
+_A woman's story in a falling sunken city_
 
-***BioShock Infinite: Burial at Sea - Episode 2*** is the second part of the story-driven downloadable content (DLC) for *BioShock Infinite*. Players take the role of Elizabeth as she explores Rapture at the start of its fall. The episode was released on March 25, 2014 for PlayStation 3, Xbox 360, Windows PC and Mac, at a price of $15.00 USD. It is also part of the *BioShock Infinite* Season Pass, *BioShock Infinite: The Complete Edition* and *BioShock: The Collection*.
+Elizabeth takes over as the playable character in ***BioShock Infinite: Burial at Sea - Episode 2***, which sends her through Rapture as the city's downfall begins. The episode concludes the story-based downloadable content (DLC) for *BioShock Infinite*. It went on sale on March 25, 2014 for Xbox 360, PlayStation 3, Mac and Windows PC at a price of $15.00 USD. Owners of the *BioShock Infinite* Season Pass, *BioShock Infinite: The Complete Edition* or *BioShock: The Collection* get it as part of their purchase.
 
-## [Handyman (Enemy)](https://bioshock.miraheze.org/wiki/Handyman_%28Enemy%29)
+## [Handyman (Enemy)](https://bioshock.miraheze.org/wiki/Handyman_(Enemy))
 
-_Half-man, half-machine enemy in BioShock Infinite_
+_Half man, half machine_
 
-The **Handyman** is a recurring enemy that Booker DeWitt faces on his journey in *BioShock Infinite*. Created in Columbia, it is half man, half machine and belongs to the Heavy Hitter enemies.
+Part man and part machine, the **Handyman** was created in Columbia and stands in the way of Booker DeWitt more than once in *BioShock Infinite*. The game classes this enemy as a Heavy Hitter.
 
 ## [Mark Meltzer](https://bioshock.miraheze.org/wiki/Mark_Meltzer)
 
-_Father searching for his daughter in There's Something in the Sea_
+_Father looking for his kidnapped daughter_
 
-**Mark G. Meltzer** is the man behind the investigation in *There's Something in the Sea*. He sets out to find his kidnapped daughter, Cindy Meltzer, and his journey eventually leads him to the city of Rapture. He was born in 1922, which makes him 46 years old at the time of the search. The kidnappings force Mark to leave his life behind and search tirelessly for the underwater city. His only possible way into Rapture is a dangerous trail of clues and riddles.
+A desperate father drives the plot of *There's Something in the Sea*. When his daughter Cindy Meltzer is abducted, **Mark G. Meltzer**, born in 1922 and 46 years of age at that point, gives up the life he knew to go and find her. All his energy goes into locating a city under the sea. The only road there is a perilous series of riddles and clues, and at the end of it he does indeed reach Rapture.
 
 ## [BioShock Infinite Weapons](https://bioshock.miraheze.org/wiki/BioShock_Infinite_Weapons)
 
-_List of the weapons in BioShock Infinite_
+_Weapons used in a city in the sky_
 
-In *BioShock Infinite*, Booker DeWitt has a powerful **arsenal** at his disposal, from unstoppable melee attacks to devastating explosive weapons. He can use Vigors at the same time as his weapons, but every use depletes his Salts. Besides the Sky-Hook, Booker can only carry two weapons at a time, so he has to drop one of his current guns to pick up another.
+From brutal melee strikes to explosives that level everything in sight, Booker DeWitt can draw on an impressive **arsenal** in *BioShock Infinite*. The Sky-Hook is always with him, but there is room for just two other weapons, which means that picking up a new gun requires leaving one behind. Vigors do not take up a place, and he can use them at the same moment as a weapon, at the cost of some Salts each time.
 
-Most of the weapons below are manufactured by the Founders. Some are alternate models engineered by the Vox Populi, with their own advantages and disadvantages. The two versions of a weapon only look alike: they have separate upgrades and ammunition.
+Most of the weapons listed here come from the factories of the Founders. The Vox Populi have designed their own versions of several, with different strengths and weaknesses. However alike the two may look, they do not share ammunition, and upgrades for one do nothing for the other.
 
-Of the fourteen weapons in the game, twelve can be upgraded up to four times at the Minuteman's Armory vending machines.
+The vending machines of Minuteman's Armory sell improvements for all but two of the game's fourteen weapons, with a maximum of four for each.
 
-Weapons of the Vox Populi can cause more damage than those of the Founders.
+In terms of raw damage, the guns of the Vox Populi can outdo their Founder equivalents.
 
 ## [Rapture Civil War](https://bioshock.miraheze.org/wiki/Rapture_Civil_War)
 
-_Conflict that devastated Rapture and its people_
+_War that destroyed an underwater city_
 
-The **Rapture Civil War** was the most destructive conflict in the history of Rapture. In it, two titans pitted their will against each other: Frank Fontaine and Andrew Ryan. When the hostilities ended, the city and its people were devastated.
+Never did Rapture suffer greater destruction than in the **Rapture Civil War**. Two giants, Andrew Ryan and Frank Fontaine, each set out to impose their will on the other. When the fighting finally stopped, both the city and the people living in it lay in ruins.
 
 ## [Power to the People](https://bioshock.miraheze.org/wiki/Power_to_the_People)
 
-_Vending machine in Rapture that upgrades weapons_
+_Machine that improves weapons_
 
-**Power to the People** is a vending machine that upgrades weapons and can only be used once. The machines are scattered throughout Rapture. Each gives one upgrade to a weapon of the player's choice, after which the station stops working. Fontaine Futuristics created the machines and installed the first ones in 1957. They were meant to protect the citizens of Rapture, although Frank Fontaine may have built them in a cynical and self-serving attempt to spur armed conflict among those same citizens. Various combatants used them many times during the war, and they were a successful business venture for Fontaine Futuristics.
+Anyone in Rapture who wants a better weapon can turn to **Power to the People**, a vending machine found all over the city. Users pick one of their weapons and receive a single upgrade for it, and then the machine shuts down for good. Fontaine Futuristics designed the machines and put up the first of them in 1957. On paper they were there to help citizens defend themselves. The real motive of Frank Fontaine may have been more cynical, namely to set the people of Rapture against each other for his own gain. Fighters on various sides made frequent use of them during the war, and the company did very well out of it.
 
 ## [Burial at Sea - Episode 1](https://bioshock.miraheze.org/wiki/Burial_at_Sea_-_Episode_1)
 
-_2013 BioShock Infinite DLC with Booker DeWitt in Rapture_
+_Detective story in an underwater city_
 
-***BioShock Infinite: Burial at Sea - Episode 1*** is the first part of the story-driven downloadable content for *BioShock Infinite*. It puts the player in the shoes of Booker DeWitt in a new story, set in the city of Rapture right before its fall. The episode was released on November 12, 2013 for PlayStation 3, Xbox 360, Windows PC and OSX, at a price of $14.99 USD. It is also included in the *BioShock Infinite* Season Pass, *BioShock Infinite: The Complete Edition* and *BioShock: The Collection*.
+Rapture on the brink of collapse is the backdrop of ***BioShock Infinite: Burial at Sea - Episode 1***, in which players once again become Booker DeWitt, this time in a new story. It opens the two-part, story-based downloadable content for *BioShock Infinite*. The release for Windows PC, OSX, Xbox 360 and PlayStation 3 took place on November 12, 2013, with a price tag of $14.99 USD. The *BioShock Infinite* Season Pass, *BioShock Infinite: The Complete Edition* and *BioShock: The Collection* all include it as well.
 
 ## [Vox Populi](https://bioshock.miraheze.org/wiki/Vox_Populi)
 
-_Underground group that rebels against the Founders in Columbia_
+_Armed rebels in a city in the sky_
 
-The **Vox Populi** (Latin for "Voice of the People") are a militant underground insurgency group, led primarily by the revolutionary Daisy Fitzroy. They are in open conflict with Zachary Hale Comstock and the Founders, whose puritanical and xenophobic ideology they reject. At first, the middle and upper classes of Columbia see the Vox as little more than a worrisome nuisance and derisively call them "anarchists". As Booker DeWitt makes his way through Columbia, it becomes clear that the city is on the verge of revolution, and in the end an all-out destructive war breaks out.
+"Voice of the People" is what the Latin name of the **Vox Populi** means. This armed underground movement in Columbia, with the revolutionary Daisy Fitzroy as its most important leader, wants nothing to do with the puritanical and xenophobic beliefs of Zachary Hale Comstock and his Founders, and fights them openly. Well-off and middle-class citizens at first wave the rebels away as "anarchists" who are a nuisance and little more. The further Booker DeWitt travels, the clearer it becomes that they are wrong. Revolution is in the air, and in the end the whole city is consumed by war.
 
 ## [Audio Diary](https://bioshock.miraheze.org/wiki/Audio_Diary)
 
-_Voice recording by a citizen of Rapture that players can collect_
+_Voice recording left by a city resident_
 
-**Audio Diaries** (or **Audio Logs**) are the main way the story is told in *BioShock*, *BioShock 2* and *Burial at Sea*. The citizens of Rapture recorded them as notes for themselves or as messages for other residents. An Audio Diary that is picked up is automatically stored in the in-game menu, and the player can play the last one found by pressing its key. A handful of diaries that are crucial to the plot start playing as soon as they are picked up.
+Voices from the past tell most of the story in *BioShock*, *BioShock 2* and *Burial at Sea*. They are heard on **Audio Diaries**, or **Audio Logs**, which residents of Rapture recorded to keep track of their own thoughts or to tell others something. Each one that the player finds is saved in a menu of its own. Pressing the assigned key plays the newest, while a small number that are essential to the plot start without being asked.
 
-Audio Diaries are played on the Accu-Vox Personal Voice Recorder, the device that also records them. It is a product of Fontaine Futuristics, which started manufacturing it more than five years before Rapture's Civil War.
+Behind every recording is an Accu-Vox Personal Voice Recorder. Fontaine Futuristics had already been making the device for over five years when the Civil War broke out in Rapture.
 
 ## [Medical Pavilion](https://bioshock.miraheze.org/wiki/Medical_Pavilion)
 
-_Second level of BioShock, home to the surgeon J.S. Steinman_
+_Hospital district run by a mad surgeon_
 
-**Medical Pavilion** is the second level of *BioShock* and follows Welcome to Rapture. Jack comes here to gain access to Neptune's Bounty, and is confronted by the mad surgeon Dr. Steinman. In this level he also acquires ADAM and fights a Big Daddy for the first time.
+A deranged surgeon awaits Jack in the **Medical Pavilion**, the level of *BioShock* that comes after Welcome to Rapture and is the second in the game. Jack needs to get through to Neptune's Bounty, but Dr. Steinman stands in his way. Two other firsts take place here: Jack obtains ADAM, and he battles a Big Daddy.
 
 ## [Arcadia](https://bioshock.miraheze.org/wiki/Arcadia)
 
-_Fifth level of BioShock, with simulated natural spaces_
+_Forest in an underwater city_
 
-**Arcadia** is the fifth level of *BioShock*. In its simulated natural spaces, the player has to fight for survival against a new and disturbing enemy: the Houdini Splicers.
+Artificial nature surrounds the player in **Arcadia**, level five of *BioShock*. Staying alive among the greenery is a challenge, because this is where the unsettling Houdini Splicers make their first appearance.
 
 ## [BioShock 2 Removed Content](https://bioshock.miraheze.org/wiki/BioShock_2_Removed_Content)
 
-_Content that did not make it into the final version of BioShock 2_
+_Ideas cut from the 2010 game_
 
-The developers at 2K Marin tried out numerous ideas for *BioShock 2* before the game reached its final version. This article covers all recorded content that did not make it into the game, or that was modified beforehand. Because these elements were deliberately removed or left unused, they should not be considered canon to the game's history, nor an actual part of its universe.
+2K Marin tried out many ideas while making *BioShock 2*, and not all of them survived. Everything on record that was changed or dropped before the game was finished can be found in this article. The developers left these elements out deliberately, so they are not canon and form no part of the game's history or universe.
 
 ## [J.S. Steinman](https://bioshock.miraheze.org/wiki/J.S._Steinman)
 
-_Mad surgeon and overseer of the Medical Pavilion in BioShock_
+_Surgeon who lost his mind_
 
-**Dr. J. S. Steinman**, M.D., is the overseer of the Medical Pavilion. He was an accomplished surgeon who rose to prominence throughout Rapture, until his abuse of ADAM made him lose his grip on reality.
+Before ADAM destroyed his mind, **Dr. J. S. Steinman**, M.D., was a gifted surgeon whose name was well known in Rapture. Addiction to the substance made him lose touch with reality. The Medical Pavilion is under his supervision.
 
 ## [ADAM](https://bioshock.miraheze.org/wiki/ADAM)
 
-_Substance from sea slugs that can rewrite genetic material_
+_Sea slug substance that rewrites genes_
 
-**ADAM** is a chemical substance that can rewrite genetic material. It lets users alter their body, genetic makeup and natural abilities, with no direct limit other than their imagination. ADAM does this by supporting the formation of potent stem cells that can turn into any type of cell, including a variety of unnatural ones. This process is also often compared to a benign form of cancer, because the chemical slowly destroys the native tissue cells and replaces them with unstable stem versions.
+Imagination is the only real limit to what **ADAM** can do. The chemical rewrites a person's genes, so that users can reshape their bodies, their genetic makeup and their natural talents. It works by stimulating the growth of powerful stem cells, which can turn into every type of cell, even types that do not occur in nature. Many compare the process to a benign cancer, since healthy tissue is gradually broken down and unstable stem cells take its place.
 
-In its raw form, ADAM is a viscous, green liquid, as the audio diary Hatred reveals. It is harvested from a special type of Sea Slug and then refined into a usable product, a serum known as a Plasmid. It is the Plasmid that can then be used to alter genetic material.
+Raw ADAM is a thick green fluid, as the audio diary Hatred makes clear. It comes from a particular species of Sea Slug and cannot be used right away. Only after it has been refined into a serum, a Plasmid, is it able to change someone's genes.
 
-In the *BioShock* series, players use ADAM to develop their character's abilities. They can spend it at a Gatherer's Garden on Plasmids and Gene Tonics, which give the protagonist new abilities or improve existing ones.
+For players of the *BioShock* games, ADAM is the currency of character growth. A Gatherer's Garden accepts it as payment for Gene Tonics and Plasmids, which either teach the protagonist something new or strengthen what they can already do.
 
-## [Shotgun (Rapture)](https://bioshock.miraheze.org/wiki/Shotgun_%28Rapture%29)
+## [Shotgun (Rapture)](https://bioshock.miraheze.org/wiki/Shotgun_(Rapture))
 
-_Weapon in BioShock, BioShock 2 and BioShock 2 Multiplayer_
+_Shotgun used in an underwater city_
 
-The **Shotgun** is a weapon that players can use in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*.
+Three games let the player wield the **Shotgun**: *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*.
 
 ## [Welcome to Rapture](https://bioshock.miraheze.org/wiki/Welcome_to_Rapture)
 
-_First real level of BioShock, which serves as a tutorial_
+_Arrival area of an underwater city_
 
-**Welcome to Rapture** is the first real level of the game. It serves as a tutorial in which players receive their first weapon and Plasmid. They also meet a variety of enemies: Splicers, Rapture's automated security (Security Cameras, Security Bots and Turrets), and of course the Little Sisters and their Big Daddy protectors. The level introduces Atlas, who guides the player, and Andrew Ryan, the creator of Rapture. Protest signs and abandoned luggage in the closed Bathysphere Station and the ravaged Kashmir Restaurant are evidence of the conflict that brought down the city's ordered society. Once the player has left this area, there is no way back.
+The adventure starts for real in **Welcome to Rapture**, a level that teaches the basics. Players get hold of their first weapon and their first Plasmid, hear from their guide Atlas, and learn about Andrew Ryan, the man who built Rapture. They also find out what they are up against. There are Splicers, there is the city's automated security with its Turrets, Security Bots and Security Cameras, and there are the Little Sisters with the Big Daddies who protect them. Protest signs and forgotten suitcases in the closed Bathysphere Station, together with the wrecked Kashmir Restaurant, hint at the conflict that tore society apart. Those who leave the area cannot come back.
 
 ## [Neptune's Bounty](https://bioshock.miraheze.org/wiki/Neptune%27s_Bounty)
 
-_Third level of BioShock, home to the fisherman Peach Wilkins_
+_Fishing harbor of an underwater city_
 
-**Neptune's Bounty** (occasionally called **Port Neptune**) is the third level of *BioShock*. Jack arrives in the emergency Bathysphere that is docked at the Medical Pavilion. To escape the city with Atlas and his family, he has to get into the Smuggler's Hideout. A fisherman named Peach Wilkins will only let him in once Jack has obtained a Research Camera and taken pictures of three different Spider Splicers.
+An emergency Bathysphere at the Medical Pavilion takes Jack to **Neptune's Bounty**, the third level of *BioShock*, which some call **Port Neptune**. He hopes to flee the city with Atlas and his family through the Smuggler's Hideout, but the fisherman Peach Wilkins will not let him in for free. Wilkins wants photographs of three separate Spider Splicers, and to take them, Jack first has to find a Research Camera.
 
 ## [BioShock 2 Gene Tonics](https://bioshock.miraheze.org/wiki/BioShock_2_Gene_Tonics)
 
-_List of the Gene Tonics in BioShock 2_
+_Serums that improve the body_
 
-**Gene Tonics** are special serums made from processed ADAM. They insert modified stem cells into the body, which allows genetic modification and mutation and gives the user what some might call "super powers". In *BioShock 2*, the player, as Subject Delta, can choose from a vast selection of Tonics and equip up to eighteen of them with Tonic Slot upgrades. Up to that maximum, they can be mixed in any order, and they can be swapped at a Gene Bank. Most Tonics are bought at a Gatherer's Garden or found throughout the game, and the rest are earned through research. In *BioShock 2*, Gene Tonic bottles glow bright blue.
+Bottles with a bright blue glow contain the **Gene Tonics** of *BioShock 2*. The serum inside is refined ADAM, which brings modified stem cells into the body and causes its genes to change and mutate. Some would describe the result as "super powers". A wide range is on offer to the player, who controls Subject Delta. Up to eighteen can be active at once if enough Tonic Slots have been bought, in whatever combination and order the player likes, and a Gene Bank allows them to be exchanged. The majority are sold at a Gatherer's Garden or lie around in the levels, and research yields the rest.
 
 ## [Telekinesis](https://bioshock.miraheze.org/wiki/Telekinesis)
 
-_Plasmid that picks up and throws objects_
+_Power to move objects from a distance_
 
-**Telekinesis** is an active Plasmid in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. It instantly picks up a movable object, draws it in and keeps it floating steadily. At the cost of EVE, the object can then be thrown over a great distance and with great force, which causes heavy physical damage to enemies. Outside of combat, Telekinesis lets the player collect items, search containers and loot corpses that are otherwise out of reach.
+With **Telekinesis**, the player can grab things without touching them. This active Plasmid from *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer* pulls a loose object closer in an instant and keeps it hovering steadily in the air. For some EVE, the object can then be hurled a long way with tremendous force, and an enemy who is hit takes serious physical damage. It has peaceful uses too. Items, containers and bodies that are normally out of reach can be picked up, searched and looted from afar.
 
 ## [Rosalind Lutece](https://bioshock.miraheze.org/wiki/Rosalind_Lutece)
 
-_Quantum physicist who guides Booker DeWitt in BioShock Infinite_
+_Physicist who studies other universes_
 
-**Rosalind Lutece** is a quantum physicist in *BioShock Infinite* who wrote books about scientific studies on alternate universes. Together with Robert, her "twin brother", she guides Booker DeWitt through Columbia on his mission to retrieve Elizabeth.
+Alternate universes are the specialty of **Rosalind Lutece**, a quantum physicist who has published books about her research into them. In *BioShock Infinite* she appears together with Robert, her "twin brother". The pair point Booker DeWitt in the right direction as he searches Columbia for Elizabeth.
 
 ## [Rumbler](https://bioshock.miraheze.org/wiki/Rumbler)
 
-_Type of Big Daddy with heavy firepower, introduced in BioShock 2_
+_Armored diver with heavy weapons_
 
-The **Rumbler** is a type of Big Daddy introduced in *BioShock 2* that specializes in defensive and long-range combat. It has more firepower than its earlier brethren, but is somewhat less bulky. It is one of the five functioning types of Big Daddy, together with the Alpha Series, Bouncer, Rosie and Lancer.
+Defense and fighting from a distance are what the **Rumbler** does best. This Big Daddy made its debut in *BioShock 2*. Older models are somewhat bulkier, but they cannot compete with its firepower. Together with the Rosie, the Bouncer, the Lancer and the Alpha Series, it makes up the five types that still work.
 
 ## [Rivet Gun](https://bioshock.miraheze.org/wiki/Rivet_Gun)
 
-_Weapon in Rapture that fires large rivets with great accuracy_
+_Tool turned weapon that fires rivets_
 
-The **Rivet Gun** is a formidable weapon in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer* that fires large Rivets with great accuracy. Certain members of the Alpha Series, such as Subject Delta and Subject Sigma, use a prototype as their basic ranged weapon. It works much like Jack's Pistol. Rosies use a simpler version, which can be looted after they are killed.
+Heavy Rivets become deadly projectiles in the **Rivet Gun**, a powerful and very precise weapon from *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. More than one version exists. Members of the Alpha Series, including Subject Delta and Subject Sigma, carry a prototype that fills the same role as Jack's Pistol, namely that of the standard gun for ranged combat. The model used by Rosies is simpler, and can be taken from them once they are dead.
 
 ## [Early Splicers](https://bioshock.miraheze.org/wiki/Early_Splicers)
 
-_Splicers locked up in Fontaine's Department Store in Burial at Sea_
+_Addicts locked up in a department store_
 
-The **Early Splicers** in *Burial at Sea* are the precursors of the ADAM-mutated, war-scarred enemies that Jack, Subject Delta and Subject Sigma face later. They have been locked up in Fontaine's Department Store, and many of them have already lost their sanity. Driven by a manic craving for ADAM, they search for the few drinkable Plasmids that remain. They also carry injuries from fighting the Rapture authorities and each other.
+Years before Jack, Subject Delta and Subject Sigma fight the war-torn mutants that ADAM has made of them, the **Early Splicers** roam *Burial at Sea*. Their prison is Fontaine's Department Store, where a good number have gone insane. A frantic hunger for ADAM sends them looking for the last drinkable Plasmids. Many are wounded as well, from clashes with the authorities of Rapture and from fights with one another.
 
 ## [Baby Jane](https://bioshock.miraheze.org/wiki/Baby_Jane)
 
-_Splicer model of a failed theater actress in Rapture_
+_Failed actress who lost her mind_
 
-**Baby Jane** is a Splicer model of a failed theater actress who came to Rapture to be in show business. She can be heard lamenting that her looks have been ruined. Even so, she still believes that she is a star, and seems mostly oblivious to the collapse of society around her.
+Dreams of a career in show business brought **Baby Jane** to Rapture. Success on the stage never came, but this Splicer model still sees herself as a star and barely notices that society is falling apart around her. What does upset her is the loss of her beauty, about which she can be heard complaining.
 
-In *BioShock 2*, her dialogue indicates that she has turned to prostitution to get by. She still laments the loss of her beauty and her fall from the spotlight.
+Her fall is complete in *BioShock 2*. Judging by what she says, Baby Jane now survives through prostitution, and she continues to mourn her good looks and her time in the limelight.
 
 ## [Houdini Splicer](https://bioshock.miraheze.org/wiki/Houdini_Splicer)
 
-_Splicer that can disappear and reform somewhere else_
+_Mutant who can vanish and reappear_
 
-**Houdini Splicers** are a unique kind of Splicer. They can turn into an invisible cloud of molecules and reform somewhere else, and are one of the few types known to use offensive Plasmids. There are two types. Ordinary Houdini Splicers wield fire and appear in *BioShock*, *BioShock 2*, its downloadable content *Minerva's Den*, and *Burial at Sea - Episode 2*, which is downloadable content for *BioShock Infinite*. The second type wields ice, is much stronger, and appears in the later levels of the first game and in *Minerva's Den*. A non-hostile variant that uses both fire and ice-based Plasmids can briefly be seen in *Burial at Sea - Episode 1*.
+Unlike other enemies, **Houdini Splicers** can dissolve into an invisible cloud of molecules and take shape again in another spot. Hardly any other Splicer is known to attack with Plasmids as they do. The common variety throws fire and is found in *BioShock*, *BioShock 2*, its expansion *Minerva's Den* and *Burial at Sea - Episode 2*, part of the downloadable content for *BioShock Infinite*. A second variety fights with ice. It is considerably stronger and shows up only in *Minerva's Den* and towards the end of the first game. *Burial at Sea - Episode 1* has a short scene with a harmless one, who handles both ice and fire.
 
 ## [Tear](https://bioshock.miraheze.org/wiki/Tear)
 
-_Rip in time and space that reveals an alternate universe_
+_Opening to another universe_
 
-A **Tear** is a rip in time and space that reveals an alternate universe, which does not exist in the current world of Columbia. Everyone in Columbia can see Tears, but only Elizabeth and the Lutece twins can create and interact with them. By tapping into a Tear, Elizabeth can bring objects from the other side into the current world.
+Look through a **Tear** and another universe becomes visible, one that is not part of the present world of Columbia. It is a crack in space and time. The whole population of the city can see them, but opening Tears and doing something with them is reserved for the Lutece twins and Elizabeth, who is able to pull objects through from the other side.
 
-On his journey through Columbia, Booker DeWitt can come across multiple Tears that help him fight back against the city's inhabitants. Elizabeth brings their contents into Columbia's world when Booker asks her to.
+Tears can turn a battle around. Booker DeWitt comes across a number of them in his struggle with the people of Columbia, and he only has to ask for Elizabeth to bring what is inside into their own world.
 
 ## [Kashmir Restaurant](https://bioshock.miraheze.org/wiki/Kashmir_Restaurant)
 
-_High-class restaurant at the Welcome Center in Rapture_
+_Fancy restaurant attacked by rebels_
 
-The **Kashmir Restaurant** was a well-known, high-class restaurant in the Welcome Center, where the rich and famous could enjoy fine dining in a relaxing environment. On New Year's Eve of 1958 it became the first target in a series of murderous attacks led by Atlas to take control of Rapture.
+Rapture's wealthy and famous loved to dine at the **Kashmir Restaurant**, a renowned and exclusive spot in the Welcome Center with excellent food and a calm atmosphere. That ended on New Year's Eve of 1958. Atlas had launched a wave of deadly attacks in order to seize control of Rapture, and the restaurant was the first to be hit.
 
 ## [Dionysus Park](https://bioshock.miraheze.org/wiki/Dionysus_Park)
 
-_Sixth level of BioShock 2 and former retreat of Sofia Lamb_
+_Art park in an underwater city_
 
-**Dionysus Park** is the sixth level of *BioShock 2*. It was the private retreat of Sofia Lamb, devoted to the exploration of art and culture. The player has to pass through the park to reach Fontaine Futuristics and Eleanor Lamb. However, Stanley Poole will only give Subject Delta access to the Atlantic Express, and so let him travel onwards, once he has rid the park of all its Little Sisters.
+Art and culture were at the heart of **Dionysus Park**, a retreat that Sofia Lamb kept for herself. As the sixth level of *BioShock 2*, it lies between the player and Fontaine Futuristics, where Eleanor Lamb is. The journey continues on the Atlantic Express, but Stanley Poole keeps Subject Delta from boarding until not a single Little Sister is left in the park.
 
-## [Pistol (Rapture)](https://bioshock.miraheze.org/wiki/Pistol_%28Rapture%29)
+## [Pistol (Rapture)](https://bioshock.miraheze.org/wiki/Pistol_(Rapture))
 
-_Weapon in BioShock and BioShock 2 Multiplayer_
+_Handgun used in an underwater city_
 
-The **Pistol** is a weapon that players can use in *BioShock* and *BioShock 2 Multiplayer*. It deals a moderate amount of damage, with a good rate of fire, range and accuracy.
+Accurate, quick to fire and useful at long range, the **Pistol** is a dependable gun that does a fair amount of damage. It is available to players of *BioShock* and *BioShock 2 Multiplayer*.
 
 ## [Fireman](https://bioshock.miraheze.org/wiki/Fireman)
 
-_First Heavy Hitter enemy that Booker fights in BioShock Infinite_
+_Armored soldier who fights with fire_
 
-The **Fireman** is an enemy in *BioShock Infinite* and the first of the Heavy Hitters that Booker DeWitt fights on his journey through Columbia. Both the Founders and the Vox Populi employ Firemen as shock troopers, and the player encounters them several times in the game.
+Of all the Heavy Hitters in *BioShock Infinite*, the **Fireman** is the first that Booker DeWitt has to fight in Columbia. Both the Vox Populi and the Founders send these enemies into battle as shock troops, so the player meets them on several occasions.
 
 ## [Robert Lutece](https://bioshock.miraheze.org/wiki/Robert_Lutece)
 
-_Physicist who guides Booker DeWitt in BioShock Infinite_
+_Physicist from another universe_
 
-**Robert Lutece** is a physicist and supporting character in *BioShock Infinite*. Throughout the game, he and his female counterpart, Rosalind, escort Booker DeWitt to and across the city of Columbia and offer him aid. Along the way they carry out several experiments, in which they present Booker with choices and try to predict the outcome. Robert frequently bets against his "sister", and usually wins. Although the Luteces mainly help Booker, they once aided Zachary Hale Comstock, and even supplied him with the technology needed to create Columbia. Unlike Rosalind, Robert is not a fatalist. He often tries to bring a humane angle to her purely scientific perspective. As Rosalind describes it, where she sees *King Lear*, Robert sees only a blank page.
+Physicist **Robert Lutece** believes that things can still turn out differently. His female counterpart, Rosalind, is a fatalist who looks at everything through the eyes of a scientist, and he often tries to add some humanity to her view. She once put it this way: she sees *King Lear* where Robert sees nothing but an empty page. In *BioShock Infinite*, the two have supporting roles as the companions who take Booker DeWitt to Columbia and assist him throughout the city. On the way they use him for experiments, giving him a choice and trying to guess what he will do. Robert likes to bet against his "sister" and usually beats her. While most of what they do is to Booker's benefit, they were formerly on the side of Zachary Hale Comstock, who could never have created Columbia without their technology.
 
 ## [Daisy Fitzroy](https://bioshock.miraheze.org/wiki/Daisy_Fitzroy)
 
-_Leader of the Vox Populi in BioShock Infinite_
+_Rebel leader in a city in the sky_
 
-**Daisy Fitzroy** is the leader of the Vox Populi: intelligent, charismatic and brutal.
+Charm, a sharp mind and ruthless violence are combined in **Daisy Fitzroy**, who leads the Vox Populi.
 
 ## [Adonis Luxury Resort](https://bioshock.miraheze.org/wiki/Adonis_Luxury_Resort)
 
-_First level of BioShock 2, set in the ruins of a resort_
+_Ruined resort in an underwater city_
 
-The **Adonis Luxury Resort** (called simply **BioShock 2** on its loading screen) is the first level of *BioShock 2*. Subject Delta wakes up here among the sealife-infested ruins, ten years after he was shot dead during the 1958 New Year's Eve celebrations. He sets out through Rapture to find Eleanor Lamb, his former Little Sister, and encounters a Big Sister for the first time.
+Ten years after he was shot dead during the festivities of New Year's Eve 1958, Subject Delta opens his eyes again in the **Adonis Luxury Resort**. The sea has claimed the building, and its creatures have settled among the ruins. This opening level of *BioShock 2*, which the loading screen just calls **BioShock 2**, marks the start of Delta's search through Rapture for Eleanor Lamb, who used to be his Little Sister. A Big Sister crosses his path here for the first time.
 
 ## [Jeremiah Fink](https://bioshock.miraheze.org/wiki/Jeremiah_Fink)
 
-_Rich and powerful founder of Fink Manufacturing in Columbia_
+_Ruthless factory owner in a flying city_
 
-**Jeremiah Fink** is one of the richest and most powerful men in Columbia. He founded the Fink Manufacturing conglomerate, and is its president and principal 'inventor'. He also hosts the raffle that is held every year on Columbia's Independence Day.
+Not many people in Columbia have as much money or influence as **Jeremiah Fink**. He established the Fink Manufacturing conglomerate, runs it as president and passes for its leading 'inventor'. Each year he also presents the raffle held on Columbia's Independence Day.
 
 ## [Gilbert Alexander](https://bioshock.miraheze.org/wiki/Gilbert_Alexander)
 
-_Scientist who bonded Big Daddies to Little Sisters_
+_Scientist who bonded guards to children_
 
-**Dr. Gilbert Alexander** was a scientist who worked first for Frank Fontaine and later for Andrew Ryan. He developed the impractical Pair Bonding mechanism, which links Alpha Series Big Daddies to Little Sisters. The first pair was Eleanor Lamb and Subject Delta, in whose creation Alexander was also heavily involved.
+Eleanor Lamb and Subject Delta were the first to be joined by Pair Bonding, a technique for linking an Alpha Series Big Daddy to a Little Sister that proved impractical. The scientist behind it was **Dr. Gilbert Alexander**. He also played a large part in the creation of these two. Frank Fontaine was his first employer in this work, and Andrew Ryan his next.
 
 ## [Brute Splicer](https://bioshock.miraheze.org/wiki/Brute_Splicer)
 
-_Large and strong type of Splicer in BioShock 2_
+_Huge, muscular mutant_
 
-The **Brute Splicer** is a type of Splicer in *BioShock 2* with its own unique model. Brute Splicers are created by splicing the leftovers of two Gene Tonics, Sports Boost and Armored Shell. Leo Hartwig invented this cocktail and tested it on himself first. Their abnormal size and muscles suggest that they have absorbed more ADAM than the average Splicer. With much more health and brute force, they are also harder to take down. There are three types: normal Brute Splicers, Elite Brute Splicers, and Fiery Brute Splicers, which only appear in *Minerva's Den*.
+Mixing what was left of two Gene Tonics, Sports Boost and Armored Shell, produced the **Brute Splicer** of *BioShock 2*. Leo Hartwig thought up the cocktail and tried it on himself. The giant size and bulging muscles of these Splicers, who have a model of their own, suggest that they took in more ADAM than most. Bringing one down is hard work, because an ordinary Splicer has nowhere near the same health and strength. Besides the normal version there is an Elite Brute Splicer, and *Minerva's Den* adds a Fiery one that is found nowhere else.
 
 ## [BioShock 2 Characters](https://bioshock.miraheze.org/wiki/BioShock_2_Characters)
 
-_List of the known citizens of Rapture in BioShock 2_
+_People of a ruined underwater city_
 
-Rapture attracted the world's best and brightest, or at least people who had fallen under the spell of Andrew Ryan's economic and social philosophy. All kinds of people came to the city, from artists and scientists to engineers and athletes. When society collapsed into civil war, the citizens struggled to survive and to rebuild their lives in the aftermath. This list contains the known citizens of Rapture who appear or are mentioned in *BioShock 2*.
+Artists, scientists, engineers, athletes: people of every kind moved to Rapture. They were the greatest talents in the world, or had at any rate fallen for the ideas of Andrew Ryan about society and the economy. Then civil war broke the community apart, and those who remained had to fight for survival and try to build a new life. The known citizens who appear in *BioShock 2*, or whose names come up in it, are listed below.
 
 ## [Plasmid](https://bioshock.miraheze.org/wiki/Plasmid)
 
-_Serum made from ADAM that gives its user special powers_
+_Serum that gives special powers_
 
-**Plasmids** are special serums made from processed ADAM. They introduce modified stem cells into the body, which allows genetic modification and mutation and gives the user what some might call "super powers". Active Plasmids need EVE to work, while passive Plasmids, called Gene Tonics, take effect as soon as they are equipped. Plasmids are powerful, but using them too much leads to physical and mental addiction and instability. This was a major factor in the eventual downfall of society in Rapture.
+What some might call "super powers" came to Rapture in the form of **Plasmids**, serums made from refined ADAM. They carry altered stem cells into the body, where they modify and mutate the genes. An active Plasmid uses up EVE every time, while the passive kind, known as a Gene Tonic, works for as long as it is equipped. All this power has a dark side. Heavy users become addicted and unstable, in body as well as in mind, and that contributed greatly to the collapse of the city.
 
 ## [Columbia Timeline](https://bioshock.miraheze.org/wiki/Columbia_Timeline)
 
-_Chronological list of events in the history of Columbia_
+_History of a city in the sky by date_
 
-This **timeline** lists the historical events revealed in *BioShock Infinite* in chronological order. Where no specific month or day is given, the event is only known to have happened within that year or month.
+This **timeline** puts the historical events that *BioShock Infinite* reveals in the right order. Where the day or month is missing, the game tells us no more than the month or year.
 
 ## [Research Camera](https://bioshock.miraheze.org/wiki/Research_Camera)
 
-_Item that earns research rewards in the BioShock games_
+_Camera used to study enemies_
 
-The **Research Camera** is an item that players can use in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. It does no direct damage to enemies, unlike the weapons in the games, but lets the player earn research rewards.
+The **Research Camera** takes pictures and is not a real weapon. Players of *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer* cannot hurt anyone with it directly, but using it on enemies earns them research rewards.
 
 ## [Siren Alley](https://bioshock.miraheze.org/wiki/Siren_Alley)
 
-_Fifth level of BioShock 2, home to Father Simon Wales_
+_Red-light district of an underwater city_
 
-**Siren Alley** is the fifth level of *BioShock 2*. The next train stop, Dionysus Park, is flooded with sea water, so Delta has to reach the district's pumping station to drain it. He is confronted by Father Simon Wales, a fierce lieutenant of Sofia Lamb who ministers to his own flock of the Rapture Family.
+Seawater has flooded Dionysus Park, the next station on the line, and the pumps that can drain it are in **Siren Alley**. Delta therefore has to reach the pumping station in this fifth level of *BioShock 2*. Opposing him is Father Simon Wales, a fanatical lieutenant of Sofia Lamb who preaches to his own congregation of the Rapture Family.
 
 ## [Mlle Blanche de Glace](https://bioshock.miraheze.org/wiki/Mlle_Blanche_de_Glace)
 
-_Actress and playable character in BioShock 2 Multiplayer_
+_French actress in an underwater city_
 
-**Mademoiselle Blanche de Glace** (often called the **Actress**) is a playable character in *BioShock 2 Multiplayer* who speaks with a French accent. She is a bonus character that has to be unlocked, and was the eighth character revealed in Faces of Rapture's Civil War by the Cult of Rapture.
+Players of *BioShock 2 Multiplayer* can step into the shoes of **Mlle Blanche de Glace**, whom many simply call the **Actress**. Her accent is unmistakably French. As a bonus character, she has to be unlocked first. When the Cult of Rapture introduced the Faces of Rapture's Civil War one by one, Blanche was number eight.
 
 ## [Crossbow](https://bioshock.miraheze.org/wiki/Crossbow)
 
-_Weapon in BioShock, BioShock 2 Multiplayer and Burial at Sea_
+_Crossbow used in an underwater city_
 
-The **Crossbow** is a weapon that players can use in *BioShock*, the *Challenge Rooms*, *BioShock 2 Multiplayer* and *Burial at Sea - Episode 2*.
+Players can take up the **Crossbow** in *BioShock*, in its *Challenge Rooms*, in *BioShock 2 Multiplayer* and in *Burial at Sea - Episode 2*.
 
-## [Ryan Amusements (Level)](https://bioshock.miraheze.org/wiki/Ryan_Amusements_%28Level%29)
+## [Ryan Amusements (Level)](https://bioshock.miraheze.org/wiki/Ryan_Amusements_(Level))
 
-_Third level of BioShock 2, set in an amusement park_
+_Theme park in an underwater city_
 
-**Ryan Amusements** is the third level of *BioShock 2*. Delta meets Augustus Sinclair here, a former savvy businessman who becomes his next ally and guide through Rapture. A frozen gate blocks their way to the next train station, and to defrost it they need the Incinerate! Plasmid that is sold at the park. This is also the first level in which Delta fights a Big Daddy, adopts a Little Sister and gathers ADAM with her.
+Ice blocks the gate to the next train station, and the Plasmid that can melt it, Incinerate!, is for sale in **Ryan Amusements**. That is why Delta visits this park in the third level of *BioShock 2*. From here on he has the help of Augustus Sinclair, once a shrewd businessman and now his guide through Rapture. Delta also faces several things for the first time: a fight with a Big Daddy, the adoption of a Little Sister and the collection of ADAM at her side.
 
-## [Scripted Events (BioShock Infinite)](https://bioshock.miraheze.org/wiki/Scripted_Events_%28BioShock_Infinite%29)
+## [Scripted Events (BioShock Infinite)](https://bioshock.miraheze.org/wiki/Scripted_Events_(BioShock_Infinite))
 
-_List of the scripted events throughout Columbia_
+_Small scenes in a city in the sky_
 
-**Scripted Events in *BioShock Infinite*** are situations that the game's designers deliberately placed throughout Columbia. They advance the narrative, but do not play an important role in the story. During these events, characters may perform unique actions or speak original dialogue that the normal character models do not have. This article records what is said and done by individuals who are too minor to have their own page.
+Certain scenes that players witness around Columbia were staged by the designers of *BioShock Infinite*. These **Scripted Events** help the narrative along, even though they carry little weight in the main story. Characters who take part may have lines and movements that the standard models lack. What is said and done by those who are too minor for a page of their own is recorded in this article.
 
 ## [Security Bot](https://bioshock.miraheze.org/wiki/Security_Bot)
 
-_Flying security device in Rapture that players can hack_
+_Flying robot with a machine gun_
 
-**Security Bots** are Security Devices in Rapture that appear in *BioShock*, *BioShock 2* and all their downloadable content. Many belong to Andrew Ryan, while others are controlled by Splicers or various local 'bosses'. The player can hack them to turn them into friendly protectors, with a maximum of two at a time. As the games progress, the bots become much tougher to hack and more expensive to buy out, but an Auto-Hack always works the same way. A Bot Shutdown Panel can be used to turn off an alarm set off by the security system. Security Bots have helicopter-like rotors, what appears to be an outboard boat motor, and machine guns. *Minerva's Den* introduces versions with Lasers, Rockets or Tasers. Like the city's Turrets, many of them appear to be improvised devices.
+Rotors like those of a helicopter, a machine gun and what looks like the outboard motor of a boat make up a **Security Bot**. Like the Turrets of Rapture, many of these Security Devices look as if they were cobbled together. They fly around in *BioShock*, *BioShock 2* and all of the downloadable content for both, and *Minerva's Den* adds models armed with Tasers, Rockets or Lasers. A good part of them belongs to Andrew Ryan, while Splicers and local 'bosses' command others. The player can win them over by hacking and may have two of these loyal guards at a time. Hacking a bot, or paying it off, gets harder and more expensive later in the games, but an Auto-Hack works just as well as before. To silence an alarm raised by the security system, use a Bot Shutdown Panel.
 
 ## [Barbara Johnson](https://bioshock.miraheze.org/wiki/Barbara_Johnson)
 
-_Housewife and playable character in BioShock 2 Multiplayer_
+_Housewife in an underwater city_
 
-**Barbara Johnson** (often called the **Housewife**) is a selectable character in *BioShock 2 Multiplayer*. She was the second character shown in Faces of Rapture's Civil War by the Cult of Rapture.
+Among the characters that can be chosen in *BioShock 2 Multiplayer* is **Barbara Johnson**, better known to many as the **Housewife**. The Cult of Rapture presented her second in its series on the Faces of Rapture's Civil War.
 
 ## [Spider Splicer](https://bioshock.miraheze.org/wiki/Spider_Splicer)
 
-_Splicer that clings to ceilings and throws hooks_
+_Mutant who crawls on ceilings_
 
-**Spider Splicers** are Splicers that have evolved to a new extreme. They can cling to the ceiling, perform acrobatic feats that no normal human could, and hurl red-hot hooks at their foes from afar. This makes them one of the most difficult types of Splicer to defeat.
+Look up when **Spider Splicers** are around, because these Splicers cling to ceilings. They have mutated further than most, which lets them perform leaps and tumbles that no ordinary person could manage. From a distance they pelt their enemies with glowing hot hooks. Few Splicers are harder to beat.
 
 ## [Electro Bolt](https://bioshock.miraheze.org/wiki/Electro_Bolt)
 
-_Plasmid that strikes targets with electricity_
+_Power to shoot electricity_
 
-**Electro Bolt** is an active Plasmid that instantly strikes a target enemy or object with a bolt of electricity, at the cost of EVE. When it is selected, glowing blue streaks of electricity run up the user's arm and hand. The Plasmid is available in *BioShock*, *BioShock 2* and its downloadable content *The Protector Trials* and *Minerva's Den*, and *BioShock 2 Multiplayer*.
+Blue sparks crackle along the hand and arm of anyone who readies **Electro Bolt**. Firing this active Plasmid costs EVE and sends an immediate jolt of electricity into the chosen enemy or object. It is available in *BioShock*, *BioShock 2*, *BioShock 2 Multiplayer* and two pieces of downloadable content for the second game, *The Protector Trials* and *Minerva's Den*.
 
 ## [Wrench](https://bioshock.miraheze.org/wiki/Wrench)
 
-_Melee weapon in BioShock and BioShock 2 Multiplayer_
+_Tool used as a weapon_
 
-The **Wrench** is a melee weapon in both *BioShock* and *BioShock 2 Multiplayer*. It was forged in Rapture by De la Plante Tools, and is also a common weapon of choice for Thuggish Splicers.
+De la Plante Tools of Rapture made the **Wrench**, which does its work at close quarters in both *BioShock* and *BioShock 2 Multiplayer*. Many Thuggish Splicers like to fight with one too.
 
 ## [The Founders](https://bioshock.miraheze.org/wiki/The_Founders)
 
-_Ultra-nationalist party that controls Columbia in BioShock Infinite_
+_Ruling party of a city in the sky_
 
-The **Founders** are a political party and one of the major citizen factions in the city of Columbia. They see themselves as the true founders of the city, which explains their name, and try to model their ideals after the Founding Fathers of the United States. The party stands for ultra-nationalism, religious zealotry in the divinity of Father Zachary Hale Comstock, jingoism, militarism, elitism, white supremacy and extreme xenophobia. It is at war with the Vox Populi, an anarcho-communist resistance group. The Founders believe above all that Elizabeth will lead them to an apocalyptic cleansing of the "Sodom below" and remake it in Columbia's image. They also believe that a "False Shepherd" will try to lead her astray. Both the police force and the military of Columbia are aligned with the Founders.
+Politics in Columbia is dominated by the **Founders**, a party with a large following among the citizens. Its members regard themselves as the people who truly founded the city, hence the name, and look to the Founding Fathers of the United States as an example for their ideals. In practice they stand for ultra-nationalism, militarism, jingoism, elitism, white supremacy and an extreme form of xenophobia, and they worship Father Zachary Hale Comstock with fanatical devotion as a divine figure. At the core of their faith is a prophecy. Elizabeth will one day guide them as they purge the "Sodom below" in an apocalypse and rebuild it in the likeness of Columbia, unless a "False Shepherd" manages to turn her from the path. The police and the army of the city are on their side. Their opponents in the ongoing war are the Vox Populi, a resistance movement of anarcho-communists.
 
-## [Incinerate!](https://bioshock.miraheze.org/wiki/Incinerate%21)
+## [Incinerate!](https://bioshock.miraheze.org/wiki/Incinerate!)
 
-_Plasmid that sets enemies and objects on fire_
+_Power to set things on fire_
 
-**Incinerate!** is an active Plasmid in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. It instantly sets a targeted enemy or object on fire, at the cost of EVE.
+A snap decision and a little EVE are all it takes to set something on fire with **Incinerate!**, an active Plasmid. Whatever the player aims at, be it an enemy or an object, ignites at once. It can be used in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*.
 
-The target is immediately engulfed in flames and takes fire damage over time, until it dies or the flames go out. Incinerate! works against all enemies, except those that are resistant or immune to fire. It also has an area of effect, so enemies and objects close to the burning target catch fire as well. Objects in the environment can be ignited too, and propane tanks and similar items can even explode. Enemies can put out the flames by running into water, and enemies and objects that are already in water are not affected. Incinerate! also melts ice, which is necessary to reach some areas.
+Flames cover the target straight away and keep on hurting an enemy until they burn out or the victim dies. Only foes who are immune or resistant to fire have little to fear. The fire also spreads to anyone and anything touching the target or standing close by. Things in the surroundings can be lit too, and some of them, such as propane tanks, will even blow up. Water is the remedy: enemies put themselves out by running into it, and nothing that stands in it will burn. The heat has a practical use as well, since certain areas can only be reached by melting the ice in the way.
 
 ## [Soldiers](https://bioshock.miraheze.org/wiki/Soldiers)
 
-_Elite troops of the Founders and the Vox Populi in BioShock Infinite_
+_Elite troops in a city in the sky_
 
-**Soldiers** are the elite force of both the Founders and the Vox Populi. They have heavier armor and more powerful weapons than their lesser counterparts, and their padding and ammo belts make them easy to tell apart from other enemies.
+Ammo belts and thick padding set **Soldiers** apart from everyone else the player fights. They are the elite of both the Vox Populi and the Founders, with better guns and sturdier armor than those ranked below them.
 
-Booker DeWitt encounters three kinds of soldiers. Cornelius Slate's Soldiers are only found in and around the Hall of Heroes, where they willingly throw themselves at Booker in the hope of an honorable death. Their brightly colored and ornamented military uniforms make them easy to recognize.
+Booker DeWitt runs into three groups of them. The first, Cornelius Slate's Soldiers, stay in the Hall of Heroes and its surroundings. Hoping to die with honor, they charge at Booker of their own free will. Their colorful, richly decorated uniforms are impossible to miss.
 
-The Vox Populi also have several military-like enemies among their ranks. They are not professionally trained like the Founders' soldiers, but their weapons deal heavy damage and their armor gives them extra protection. They typically wear red hoods and masks with stylized horns.
+The second group fights for the Vox Populi. These enemies never had the professional training that Founder troops receive, but their armor protects them well and their Vox weapons hit hard. Most hide their faces behind masks with stylized horns and wear a red hood.
 
-The third kind is the military arm of the Founders in Columbia, also known as the **Flying Squad**. With their blue uniforms, metal helmets and backpacks, they greatly resemble the American soldiers of World War I. Dimwit & Duke propaganda was used in their recruitment to encourage kids to join. Male soldiers wear blue uniforms and metal helmets, while certain female soldiers wear white and stylized Statue of Liberty masks.
+The third is the army of the Founders in Columbia, which also goes by the name **Flying Squad**. With their backpacks, metal helmets and blue uniforms, its members could pass for American troops from World War I. That is the outfit of the men. Some of the women dress in white instead, with a mask styled after the Statue of Liberty. The army starts recruiting early, and uses the Dimwit & Duke propaganda to make children want to enlist.
 
 ## [Peach Wilkins](https://bioshock.miraheze.org/wiki/Peach_Wilkins)
 
-_Fisherman and smuggler in Neptune's Bounty_
+_Fisherman who led a gang of smugglers_
 
-**Peach Wilkins** lives in Neptune's Bounty and appears to have been one of the leaders of the smugglers who worked for Frank Fontaine.
+Smuggling for Frank Fontaine was the business of **Peach Wilkins**, who seems to have been one of the men in charge of the crew. He lives in Neptune's Bounty.
 
 ## [Hephaestus](https://bioshock.miraheze.org/wiki/Hephaestus)
 
-_Eighth level of BioShock, where Rapture gets its power_
+_Power plant of an underwater city_
 
-**Hephaestus** (or **Hephaestus Core**) is the eighth level of *BioShock*. Jack arrives by bathysphere from Fort Frolic. The city's founder has barricaded himself in Ryan's office in Rapture Central Control, and Jack has to find a way in.
+The founder of the city has locked himself in his office in Rapture Central Control. To get to him, Jack must first pass through **Hephaestus**, also called **Hephaestus Core**, where he arrives by bathysphere after leaving Fort Frolic. It is the eighth level of *BioShock*.
 
 ## [Point Prometheus](https://bioshock.miraheze.org/wiki/Point_Prometheus)
 
-_Twelfth level of BioShock, where Jack becomes part Big Daddy_
+_Lab where armored divers are made_
 
-**Point Prometheus** is the twelfth level of *BioShock*. To pursue Frank Fontaine through the Proving Grounds, Jack has to turn himself partly into a Big Daddy here.
+The hunt for Frank Fontaine leads through the Proving Grounds, but Jack can only follow him there after becoming a Big Daddy himself, at least in part. This happens in **Point Prometheus**, the twelfth level of *BioShock*.
 
-## [Pauper's Drop (Level)](https://bioshock.miraheze.org/wiki/Pauper%27s_Drop_%28Level%29)
+## [Pauper's Drop (Level)](https://bioshock.miraheze.org/wiki/Pauper%27s_Drop_(Level))
 
-_Fourth level of BioShock 2, governed by Grace Holloway_
+_Slum of an underwater city_
 
-**Pauper's Drop** is the fourth level of *BioShock 2*. Grace Holloway, the local governor for Sofia Lamb, has put the train station in lockdown, so Subject Delta has to find her and get the security override key. Delta also acquires a Research Camera here and is introduced to research, in order to learn from Brute Splicers how to clear a path through wreckage.
+All trains are at a standstill in **Pauper's Drop**, the fourth level of *BioShock 2*. Grace Holloway, who governs the area for Sofia Lamb, has locked down the station and holds the key that overrides the security system. Subject Delta must track her down to get it. Wreckage blocks part of the way, and the secret of clearing it can be learned from Brute Splicers. For this purpose Delta receives a Research Camera and is taught how research works.
 
 ## [Oscar Calraca](https://bioshock.miraheze.org/wiki/Oscar_Calraca)
 
-_Playboy and playable character in BioShock 2 Multiplayer_
+_Playboy in an underwater city_
 
-**Oscar Calraca** (often called the **Playboy**) is a playable character in *BioShock 2 Multiplayer*. He and Louie McGraff are available to players who bought the Sinclair Solutions Tester Pack downloadable content. Oscar was the ninth character revealed in Faces of Rapture's Civil War by the Cult of Rapture.
+Only players who bought the Sinclair Solutions Tester Pack can choose **Oscar Calraca**, nicknamed the **Playboy**, in *BioShock 2 Multiplayer*. The same downloadable pack adds Louie McGraff. Oscar was the ninth person to be featured in the Faces of Rapture's Civil War, a series by the Cult of Rapture.
 
 ## [BioShock Cultural References](https://bioshock.miraheze.org/wiki/BioShock_Cultural_References)
 
-_References to games, philosophy and real history in BioShock_
+_Real history behind the 2007 game_
 
-*BioShock* is a complex game with many **references** to gaming, philosophy and real-world history.
+History, philosophy and other video games have all left their traces in *BioShock*. This article explains the **references** that are woven into this many-layered game.
