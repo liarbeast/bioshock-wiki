@@ -215,13 +215,13 @@ The articles came from Fandom with code for extensions that this wiki doesn't us
 5. Search:
 
    ```
-   \{\{HelpCaption\|
+   \{\{HelpCaption(?=\s*[|}])
    ```
 
    Replace with:
 
    ```
-   {{subst:HelpCaption|
+   {{subst:HelpCaption
    ```
 
 6. Search:
