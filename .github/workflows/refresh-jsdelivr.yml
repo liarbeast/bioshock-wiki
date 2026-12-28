@@ -40,19 +40,29 @@ jobs:
                   print(name, error)
                   return False
 
-          old = ["wiki-files.json", "intros/intros.json", "intros/descriptions.json", *json.load(open("wiki-files.json"))]
-          for attempt in range(6):
-              old = [name for name in old if not is_new(name)]
-              if not old:
-                  print("jsDelivr has the newest version of every file.")
-                  break
-              for name in old:
-                  print("Refreshing", name)
+          def refresh(names):
+              for name in names:
                   try:
                       get("purge.jsdelivr.net", name)
                   except OSError as error:
                       print(name, error)
+
+          # jsDelivr has servers around the world. A server elsewhere can still have
+          # an old copy when the one nearest to GitHub doesn't, or can copy an old
+          # file from another server just after a refresh. So refresh everything, twice.
+          files = ["wiki-files.json", "intros/intros.json", "intros/descriptions.json", *json.load(open("wiki-files.json"))]
+          refresh(files)
+          time.sleep(60)
+          refresh(files)
+
+          for attempt in range(6):
               time.sleep(20)
+              old = [name for name in files if not is_new(name)]
+              if not old:
+                  print("jsDelivr has the newest version of every file.")
+                  break
+              print("Still old: " + ", ".join(old))
+              refresh(old)
           else:
               raise SystemExit("Still old on jsDelivr: " + ", ".join(old))
           PY
