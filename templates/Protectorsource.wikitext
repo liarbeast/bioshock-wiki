@@ -1,0 +1,11 @@
+<onlyinclude>{{#switch:{{lc:{{{1|}}}}}
+|icon=<span style="vertical-align:10%;">[[File:Protectortrials icon.png|20px|link=The Protector Trials]]</span><span class="source-note" title="Only in The Protector Trials DLC">?</span>
+|#default={{Mbox|content={{#switch:{{lc:{{{1|}}}}}
+  |end=End of information based on ''The Protector Trials'' DLC.
+  |contradict=The following is based on ''[[The Protector Trials]]'' DLC and contradicts [[wikipedia:Canon (fiction)|canon]] sources.
+  |semi=The following is based on ''[[The Protector Trials]]'' DLC and some details might contradict [[wikipedia:Canon (fiction)|canon]].
+  |#default=The following is based on ''[[The Protector Trials]]'' DLC and has not been confirmed by [[wikipedia:Canon (fiction)|canon]] sources.
+  }}}}
+}}</onlyinclude>
+{{Documentation}}
+[[Category:Notice templates|{{PAGENAME}}]]
