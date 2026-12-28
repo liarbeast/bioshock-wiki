@@ -259,6 +259,11 @@ blockquote::before {
 		var( --bw-quote-ink ) 100% 100% / 1px 14px no-repeat;
 }
 
+/* As much room above the line as below it: the skin moves quotes up a little */
+p:not( .mw-empty-elt ) + blockquote {
+	margin-top: var( --space-content-unit );
+}
+
 /* The line is exactly as tall as the text */
 blockquote > p:first-child {
 	margin-top: 0;
