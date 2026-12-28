@@ -1,0 +1,30 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The base of the copyright notices on file pages. Use it to make a copyright notice, not directly on a page.",
+	"params": {
+		"info": {
+			"label": "Text",
+			"description": "What the notice says about the copyright.",
+			"type": "content",
+			"required": true
+		}
+	},
+	"paramOrder": [
+		"info"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Copyrightbox
+|info = This file is in the public domain.
+}}
+</pre>
+{{Copyrightbox
+|info = This file is in the public domain.
+}}
+
+The old settings <code>cr</code> and <code>font</code> are ignored. The look comes from {{t|Mbox}}.

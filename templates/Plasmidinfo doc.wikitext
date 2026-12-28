@@ -1,0 +1,94 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card for one Plasmid.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the Plasmid.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"damage": {
+			"label": "Effect",
+			"description": "What the Plasmid does.",
+			"type": "content",
+			"required": true
+		},
+		"duration": {
+			"label": "Duration",
+			"description": "How long the effect lasts.",
+			"type": "content"
+		},
+		"cost": {
+			"label": "Casting cost",
+			"description": "The EVE used for each cast.",
+			"type": "content"
+		},
+		"manifestation": {
+			"label": "Manifestation",
+			"description": "How the player's hands look while it is active.",
+			"type": "content"
+		},
+		"location": {
+			"label": "Location",
+			"description": "Where it is found or bought.",
+			"type": "content"
+		},
+		"rank": {
+			"label": "Rank",
+			"description": "The rank that unlocks it, for multiplayer.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"damage",
+		"duration",
+		"cost",
+		"manifestation",
+		"location",
+		"rank"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Plasmidinfo
+|icon          = [[File:Inc.png]]
+|name          = Incinerate! 1
+|damage        = Approximately 12 Fire per second
+|duration      = Varies by enemy
+|cost          = Approximately 48 EVE
+|manifestation = Orange glows of radiating heat moving through Jack's wrists.
+|location      = Found at the Eternal Flame Crematorium in the [[Medical Pavilion]]
+}}
+</pre>
+{{Plasmidinfo
+|icon          = [[File:Inc.png]]
+|name          = Incinerate! 1
+|damage        = Approximately 12 Fire per second
+|duration      = Varies by enemy
+|cost          = Approximately 48 EVE
+|manifestation = Orange glows of radiating heat moving through Jack's wrists.
+|location      = Found at the Eternal Flame Crematorium in the [[Medical Pavilion]]
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

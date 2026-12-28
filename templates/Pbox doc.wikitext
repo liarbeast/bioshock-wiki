@@ -1,0 +1,2 @@
+<noinclude>{{Documentationpage}}</noinclude>
+This template showed the notices of Fandom's editor projects, such as {{t|Businesses Project}}. It is empty since December 2026, so those notices no longer appear. It stays because about 360 articles still ask for them. Don't use it in new articles.

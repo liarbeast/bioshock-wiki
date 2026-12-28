@@ -1,0 +1,26 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Tells administrators to keep a file that looks unused. Put it on the file page.",
+	"params": {
+		"1": {
+			"label": "Page",
+			"description": "The name of a page that uses the file.",
+			"type": "line",
+			"suggested": true
+		},
+		"reason": {
+			"label": "Reason",
+			"description": "Another reason to keep the file, instead of a page.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"reason"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+The look comes from {{t|Mbox}}.

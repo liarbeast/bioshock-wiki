@@ -1,0 +1,31 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "One row of an item card: a label with a value. The row isn't shown when the value is empty. Only for use inside Template:Card.",
+	"params": {
+		"1": {
+			"label": "Label",
+			"description": "The label on the left.",
+			"type": "content",
+			"required": true
+		},
+		"2": {
+			"label": "Value",
+			"description": "The text on the right.",
+			"type": "content",
+			"suggested": true
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Card|name=Bloodlust|rows={{Card row|Effect|Heals a little with every blow.}}}}
+</pre>
+{{Card|name=Bloodlust|rows={{Card row|Effect|Heals a little with every blow.}}}}

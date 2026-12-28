@@ -1,0 +1,135 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "A card with the upgrades of one BioShock Infinite weapon.",
+	"params": {
+		"icon": {
+			"label": "Picture",
+			"description": "The picture, as a link to its file.",
+			"type": "content",
+			"required": true,
+			"example": "[[File:Blood.png]]"
+		},
+		"name": {
+			"label": "Name",
+			"description": "The name of the weapon.",
+			"type": "content",
+			"required": true
+		},
+		"caption": {
+			"label": "In-game text",
+			"description": "The text that the game shows. It appears as a quote.",
+			"type": "content"
+		},
+		"upgrade1": {
+			"label": "Upgrade 1",
+			"description": "The name of upgrade 1.",
+			"type": "content",
+			"suggested": true
+		},
+		"effect1": {
+			"label": "Effect 1",
+			"description": "What upgrade 1 does.",
+			"type": "content"
+		},
+		"cost1": {
+			"label": "Cost 1",
+			"description": "The price of upgrade 1.",
+			"type": "content"
+		},
+		"upgrade2": {
+			"label": "Upgrade 2",
+			"description": "The name of upgrade 2.",
+			"type": "content",
+			"suggested": false
+		},
+		"effect2": {
+			"label": "Effect 2",
+			"description": "What upgrade 2 does.",
+			"type": "content"
+		},
+		"cost2": {
+			"label": "Cost 2",
+			"description": "The price of upgrade 2.",
+			"type": "content"
+		},
+		"upgrade3": {
+			"label": "Upgrade 3",
+			"description": "The name of upgrade 3.",
+			"type": "content",
+			"suggested": false
+		},
+		"effect3": {
+			"label": "Effect 3",
+			"description": "What upgrade 3 does.",
+			"type": "content"
+		},
+		"cost3": {
+			"label": "Cost 3",
+			"description": "The price of upgrade 3.",
+			"type": "content"
+		},
+		"upgrade4": {
+			"label": "Upgrade 4",
+			"description": "The name of upgrade 4.",
+			"type": "content",
+			"suggested": false
+		},
+		"effect4": {
+			"label": "Effect 4",
+			"description": "What upgrade 4 does.",
+			"type": "content"
+		},
+		"cost4": {
+			"label": "Cost 4",
+			"description": "The price of upgrade 4.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"icon",
+		"name",
+		"caption",
+		"upgrade1",
+		"effect1",
+		"cost1",
+		"upgrade2",
+		"effect2",
+		"cost2",
+		"upgrade3",
+		"effect3",
+		"cost3",
+		"upgrade4",
+		"effect4",
+		"cost4"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Weapon Upgrades
+|icon     = [[File:BSI Weapons 12.png]]
+|name     = Hand Cannon
+|upgrade1 = Damage Boost 1
+|effect1  = Increases Hand Cannon damage by 25%.
+|cost1    = $448
+|upgrade2 = Reload Increase
+|effect2  = Increases Hand Cannon reload speed by 50%.
+|cost2    = $656
+}}
+</pre>
+{{Weapon Upgrades
+|icon     = [[File:BSI Weapons 12.png]]
+|name     = Hand Cannon
+|upgrade1 = Damage Boost 1
+|effect1  = Increases Hand Cannon damage by 25%.
+|cost1    = $448
+|upgrade2 = Reload Increase
+|effect2  = Increases Hand Cannon reload speed by 50%.
+|cost2    = $656
+}}
+
+==Changing the look==
+The layout is in {{t|Card}} and {{t|Card row}}, which all item cards share. The colours, spacing and corners come from <code>.bw-card</code> in [[MediaWiki:Citizen.css]].

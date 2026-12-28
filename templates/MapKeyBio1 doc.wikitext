@@ -1,0 +1,11 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Explains the icons on a BioShock level map. Put it below the map.",
+	"params": {},
+	"paramOrder": [],
+	"format": "inline"
+}
+</templatedata>
+
+To use it, type {{t|MapKeyBio1}}. The look comes from <code>.bw-key</code> in [[MediaWiki:Citizen.css]].

@@ -1,0 +1,40 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Shows how many Little Sisters a level has. Put it at the top of the section New Discoveries.",
+	"params": {
+		"1": {
+			"label": "Little Sisters",
+			"description": "How many there are.",
+			"type": "number",
+			"required": true,
+			"suggestedvalues": [
+				"1",
+				"2",
+				"3"
+			]
+		},
+		"2": {
+			"label": "Extra Little Sister",
+			"description": "Fill in 1 if one more can appear through the Extra Little Sister Bug.",
+			"type": "number",
+			"suggestedvalues": [
+				"0",
+				"1"
+			],
+			"default": "0"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Little Sisters|2|1}}
+</pre>
+{{Little Sisters|2|1}}

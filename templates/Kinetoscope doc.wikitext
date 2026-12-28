@@ -1,0 +1,117 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The transcript of a Kinetoscope or Need to Know Theater film, with its poster and location. Only for articles about one film.",
+	"params": {
+		"name": {
+			"label": "Title",
+			"description": "The title of the film. Known titles get their poster by themselves.",
+			"type": "line",
+			"required": true
+		},
+		"level": {
+			"label": "Level",
+			"description": "The level where it is found. The article gets the category of that level.",
+			"type": "line",
+			"required": true
+		},
+		"poster": {
+			"label": "Poster",
+			"description": "Another picture than the one that belongs to the title.",
+			"type": "line"
+		},
+		"additionallevel": {
+			"label": "Second level",
+			"description": "Another level where it is found.",
+			"type": "line"
+		},
+		"additionallevel2": {
+			"label": "Third level",
+			"description": "Another level where it is found.",
+			"type": "line"
+		},
+		"transcript": {
+			"label": "Transcript",
+			"description": "The titles in the film, or what is said.",
+			"type": "content",
+			"suggested": true
+		},
+		"content": {
+			"label": "Content",
+			"description": "A description of the film. It gets its own heading.",
+			"type": "content"
+		},
+		"location": {
+			"label": "Location",
+			"description": "A short description of the exact place.",
+			"type": "content",
+			"suggested": true
+		},
+		"additionallocation": {
+			"label": "Second location",
+			"description": "Where it is in the second level.",
+			"type": "content"
+		},
+		"additionallocation2": {
+			"label": "Third location",
+			"description": "Where it is in the third level.",
+			"type": "content"
+		},
+		"locationimg": {
+			"label": "Picture of the location 1",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc": {
+			"label": "Description of picture 1",
+			"description": "The description of that picture.",
+			"type": "line"
+		},
+		"locationimg2": {
+			"label": "Picture of the location 2",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc2": {
+			"label": "Description of picture 2",
+			"description": "The description of that picture.",
+			"type": "line"
+		},
+		"locationimg3": {
+			"label": "Picture of the location 3",
+			"description": "A picture of the place, as File:Name. Not a link.",
+			"type": "line"
+		},
+		"locationimgdesc3": {
+			"label": "Description of picture 3",
+			"description": "The description of that picture.",
+			"type": "line"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"level",
+		"poster",
+		"additionallevel",
+		"additionallevel2",
+		"transcript",
+		"content",
+		"location",
+		"additionallocation",
+		"additionallocation2",
+		"locationimg",
+		"locationimgdesc",
+		"locationimg2",
+		"locationimgdesc2",
+		"locationimg3",
+		"locationimgdesc3"
+	],
+	"format": "block"
+}
+</templatedata>
+
+==Changing the look==
+The box is an infobox. {{t|Audio Diary}} and {{t|Voxophone}} work in the same way. The colours, spacing and corners come from <code>.portable-infobox</code> in [[MediaWiki:Citizen.css]].
+
+==Adding a poster==
+Add the title and the picture to the list at the top of this template, in the GitHub repository.
