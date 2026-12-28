@@ -1,0 +1,17 @@
+<includeonly>|-
+| align="center" | '''[[{{{name}}}|{{{altname|{{{name}}}}}}]]'''
+| align="center" | {{{desc}}}
+| align="center" data-sort-value={{{score|}}} | {{#if:{{{score|}}}|'''{{{score}}}G'''}}
+| align="center" | {{#switch: {{lc:{{{trophy}}}}}
+|bronze=[[File:Bronze-med.png|33px]]
+|silver=[[File:Silver-med.png|30px]]
+|gold=[[File:Gold-med.png|30px]]
+|platinum=[[File:Platinumicon.png|30px]]
+}}
+| align="center" | {{{image-xbox|{{{image|}}}}}}
+| align="center" | {{{image-ps|{{{image|}}}}}}
+| align="center" | {{{image-pc|{{{image|}}}}}}</includeonly>
+<noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

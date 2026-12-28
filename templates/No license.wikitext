@@ -1,0 +1,4 @@
+<div class="bw-notice bw-notice--warning" role="note"><div class="bw-notice__text">'''This file has no information on its copyright status.''' It may be deleted if that is not added.</div></div><includeonly>[[Category:Files with unknown copyright status|{{PAGENAME}}]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Copyright tags|{{PAGENAME}}]]
+</noinclude>

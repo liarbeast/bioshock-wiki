@@ -1,0 +1,70 @@
+<infobox>
+<title source="name"/>
+<image source="poster"><default>{{#switch:{{{name}}}
+|A City in the Sky? Impossible!=Kinetoscope A City in the Sky Impossible.png
+|A City Mourns...=Kinetoscope A City Mourns.png
+|A Look Back at Opening Day=Kinetoscope A Look Back on Opening Day.png
+|Battleship Falls=Kinetoscope Battleship Falls.png
+|Battleship Bay=Kinetoscope Battleship Bay.png
+|Behold the Miracle Child! A Prophecy is Fulfilled!=Kinetoscope Behold the Miracle Child.png
+|Beware The False Shepherd!=Kinetoscope Beware the False Shepard.png
+|Crime Comes to 'Shanty-Town'...=Kinetoscope Crime Comes to Shanty-Town.png
+|Danger on All Sides!=Kinetoscope Danger On All Sides.png
+|Father Comstock's Gift of Prophecy=Kinetoscope Father Comstock's Gift of Prophecy.png
+|Fitzroy Spotted!=Kinetoscope Fitzroy Spotted.png
+|Gun-Smith Set Free!=Kinetoscope Gun-Smith Set Free.png
+|Hummingbirds=Kinetoscope Hummingbirds.png
+|Lutece's Brother Arrives in Columbia!=Kinetoscope Lutece's Brother Arrives in Columbia.png
+|Mighty Songbird Patrols the Skies!=Kinetoscope Mighty Songbird Patrols the Skies.png
+|Solving the Irish Problem=Kinetoscope Solving the Irish Problem.png
+|Sunrise=Kinetoscope Sunrise.png
+|The Envy of All His Peers=Kinetoscope The Envy Of All His Peers.png
+|The First Lady=Kinetoscope The First Lady.png
+|The Lamb is the Future of the City=Kinetoscope The Lamb is the Future of the City.png
+|The Path of the Vox Populi...=Kinetoscope The Path of the Vox Populi.png
+|The Prophet Stands Up to Foes: Within and Without!=Kinetoscope The Prophet Stands Up to Foes.png
+|Uncanny Mystery in Columbia...=Kinetoscope Uncanny Mystery in Columbia.png
+|We Secede from the So-Called 'Union'=Kinetoscope We Secede From the So-Called Union.png
+|Who are the Vox Populi?=Kinetoscope Who Are the Vox Populi.png
+|Who Needs the Power Company?=Kinetoscope Who Needs the Power Company.png
+|Columbia to Sterilize Dimwits and Defectives!|Visit Battleship Bay!|The Death of Our Lady.=Kinetoscope Blank.png
+|Write Your Own Love Story!=Kinetoscope Write Your Own Love Story.png
+|Fink Makes Half-Men into Handy-Men!=Kinetoscope Fink Makes Half-Men into Handy-Men.png
+|Magical Melodies Sweep Columbia!=Kinetoscope Magical Melodies Sweep Columbia.png
+|Troy and Courtnee: First Audition=Kinetoscope Troy and Courtnee First Audition.png
+|Motion Capture Process=Kinetoscope Motion Capture Process.png
+|Liz Begs for Booker Evolution=Kinetoscope Liz Begs for Booker Evolution.png
+|The Greatness of Dr. Brigid Tenenbaum=NTKT Brigid Tenenbaum Poster.png
+|Free Men & Free Markets=NTKT FreeMen Poster.png
+|Taking the Taint Out of Fontaine=NTKT Taint Fontaine Poster.png
+|The Big Daddy=NTKT The Bouncer Poster.png
+|The Black Dream=Deco Kinetoscope The Black Dream DIFF.png
+|The March Hare=Deco Kinetoscope The March Hare DIFF.png
+|Sex Without Compromise=NTKT Sex Without Compromise.png
+|Regardèrent et Furent Observés=Cohen Kinetoscope BAS2.png
+|Message Received, Ryan!=NTKT Atlas.png
+|Kinetoscope Seized from the Graveyard Shift Bar=Kinetoscope_Graveyard_Shift_Bar.png
+}}</default></image>
+<data source="level"><label>Level</label><format>[[{{{level}}}]]</format></data>
+<data source="additionallevel"><label>Also in</label><format>[[{{{additionallevel}}}]]{{#if:{{{additionallevel2|}}}|<br>[[{{{additionallevel2}}}]]}}</format></data>
+</infobox>
+{{#if:{{{content|}}}|
+==Content==
+{{{content}}}}}
+
+{{#if:{{{transcript|}}}|'''Transcript:''' ''{{{transcript}}}''}}
+
+{{#if:{{{location|}}}|'''Location''': {{{location}}}}}
+
+{{#if:{{{additionallocation|}}}|'''Additional Location{{#if:{{{additionallevel2|}}}|s}}''': {{{additionallocation}}}{{#if:{{{additionallocation2|}}}|, {{{additionallocation2}}}}}}}
+
+{{#if:{{{locationimg|}}}|[[{{{locationimg}}}|200px|{{#if:{{{locationimgdesc|}}}|{{{locationimgdesc}}}|{{{name}}}}}]]}} {{#if:{{{locationimg2|}}}|[[{{{locationimg2}}}|200px|{{#if:{{{locationimgdesc2|}}}|{{{locationimgdesc2}}}|{{{name}}}}}]]}} {{#if:{{{locationimg3|}}}|[[{{{locationimg3}}}|200px|{{#if:{{{locationimgdesc3|}}}|{{{locationimgdesc3}}}|{{{name}}}}}]]}}<includeonly>
+{{#switch: {{{level}}}
+|BioShock Infinite Removed Content=[[Category:BioShock Infinite Removed Kinetoscopes]]
+|High Street=[[Category:High Street Need to Know Theaters]]
+|Housewares=[[Category:Housewares Need to Know Theaters]]
+|[[Category:{{{level}}} Kinetoscopes]]
+}}{{#if:{{{additionallevel|}}}|[[Category:{{{additionallevel}}} Kinetoscopes]]}}{{#if:{{{additionallevel2|}}}|[[Category:{{{additionallevel2}}} Kinetoscopes]]}}</includeonly><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

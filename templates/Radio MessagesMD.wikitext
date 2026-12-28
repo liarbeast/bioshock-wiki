@@ -1,0 +1,8 @@
+{{Navheading
+|Radio MessagesMD
+|[[Radio Messages]] in [[Minerva's Den (DLC)|''Minerva's Den'']]
+|text = [[Radio Messages: Minerva's Den|Minerva's Den]] · [[Radio Messages: Operations|Operations]] · [[Radio Messages: The Thinker|The Thinker]]
+}}<noinclude>
+{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>

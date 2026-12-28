@@ -1,0 +1,4 @@
+{{Mbox|content={{{info|}}}}}<noinclude>
+{{Documentation}}
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

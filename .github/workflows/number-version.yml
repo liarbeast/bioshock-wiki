@@ -1,0 +1,31 @@
+name: Give the files for the wiki's update button a new version number
+
+# The button reads the files through jsDelivr, which keeps old copies of a branch
+# for hours. It never has an old copy of a new tag, so every change to main gets
+# one: wiki-1, wiki-2 and so on. The button looks for the highest number, so don't
+# delete or move these tags.
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One at a time, so two changes never get the same number
+concurrency: number-version
+
+jobs:
+  number:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          last=$(git ls-remote --tags origin 'wiki-*' | sed -nE 's|.*refs/tags/wiki-([0-9]+)$|\1|p' | sort -n | tail -1)
+          next="wiki-$(( ${last:-0} + 1 ))"
+          git tag "$next"
+          git push origin "refs/tags/$next"
+          echo "This version is $next."

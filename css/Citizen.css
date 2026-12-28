@@ -342,9 +342,11 @@ div.cm-editor .cm-selectionBackground {
 	border: 1px solid var( --border-color-base );
 }
 
-/* Extra room at the top and bottom, to stay clear of the scoops */
+/* The title: centred, like the picture and the section titles. Extra room at the
+   top and bottom, to stay clear of the scoops. */
 .portable-infobox .pi-title {
 	padding-block: 20px 12px;
+	text-align: center;
 }
 
 .portable-infobox .pi-title + .pi-image {
@@ -353,6 +355,22 @@ div.cm-editor .cm-selectionBackground {
 
 .portable-infobox > .pi-data:last-child {
 	padding-bottom: 20px;
+}
+
+/* A small line above the title that says what kind of thing the article is about,
+   such as "Audio diary". In a template: <data name="type"> right before the title. */
+.portable-infobox [data-item-name='type'] {
+	padding-block: 20px 0;
+	font-size: var( --font-size-small );
+	text-align: center;
+}
+
+.portable-infobox [data-item-name='type'] .pi-data-value {
+	flex: 1;
+}
+
+.portable-infobox [data-item-name='type'] + .pi-title {
+	padding-top: 0;
 }
 
 /* No lines between the rows */
@@ -398,6 +416,26 @@ div.cm-editor .cm-selectionBackground {
 .portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
 .bw-divider::after {
 	transform: scaleX( -1 );
+}
+
+/* Boxes that are only a list of links, such as Template:Overview: centred */
+.portable-infobox.pi-theme-list {
+	--pi-item-spacing: 6px 16px;
+	padding-block: var( --space-md );
+	text-align: center;
+}
+
+.portable-infobox.pi-theme-list .pi-image img {
+	width: auto;
+	max-height: 10rem;
+}
+
+.portable-infobox.pi-theme-list > :is( .pi-title, .pi-data:last-child ) {
+	padding-block: 6px;
+}
+
+.portable-infobox.pi-theme-list .pi-data-value {
+	flex: 1;
 }
 
 /* Panels: the infobox's colour and border, for notices and for the blocks on the
@@ -450,6 +488,75 @@ div.cm-editor .cm-selectionBackground {
 	display: flex;
 	flex-wrap: wrap;
 	gap: var( --space-sm );
+}
+
+/* Cards: a picture, a title and rows with a label. For Plasmids, Tonics, Gear,
+   ammunition and upgrades, such as Template:Tonicinfo. */
+.bw-card {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-md );
+	max-width: 40rem;
+	margin-block: var( --space-md );
+}
+
+.bw-card__icon {
+	flex: none;
+	max-width: 8rem;
+}
+
+/* No empty space or red link when the picture is missing */
+.bw-card__icon:not( :has( img ) ) {
+	display: none;
+}
+
+.bw-card__icon img {
+	max-width: 100%;
+	height: auto;
+}
+
+.bw-card__text {
+	flex: 1 1 16rem;
+	min-width: 0;
+}
+
+.bw-card__title {
+	font-family: var( --bw-font-heading );
+	font-size: var( --font-size-large );
+	font-weight: var( --font-weight-semi-bold );
+	color: var( --color-emphasized );
+}
+
+.bw-card__row + .bw-card__title {
+	margin-top: var( --space-md );
+}
+
+.bw-card blockquote {
+	margin-block: var( --space-xs );
+}
+
+.bw-card__row {
+	display: grid;
+	grid-template-columns: 7rem minmax( 0, 1fr );
+	gap: var( --space-sm );
+	margin-top: var( --space-xs );
+	font-size: var( --font-size-small );
+	line-height: var( --line-height-small );
+}
+
+.bw-card__label {
+	font-weight: var( --font-weight-medium );
+	color: var( --color-emphasized );
+}
+
+/* The key below a map: icons with their meaning */
+.bw-key {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-xs ) var( --space-md );
+	justify-content: center;
+	margin-block: var( --space-md );
+	font-size: var( --font-size-small );
 }
 
 /* Side by side, in equal columns that wrap on small screens. .page-info is the
@@ -685,6 +792,11 @@ li.gallerybox div.thumb {
 	margin-block: var( --space-xs );
 }
 
+.portable-infobox .bw-audio {
+	width: 100%;
+	margin-block: 0;
+}
+
 /* Scooped corners. This is the only place that draws them: to give something
    else the same corners, add it to this list. The sizes are --bw-scoop and
    --bw-scoop-small, at the top of this file. Settings for one element:
@@ -718,11 +830,12 @@ li.gallerybox div.thumb {
 			--bw-line: var( --bw-line-color, color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) ) );
 			border-color: var( --bw-line );
 			border-radius: 0;
-			background-image:
+			--bw-corner-lines:
 				radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
+			background-image: var( --bw-corner-lines );
 			background-origin: border-box;
 			-webkit-mask:
 				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
@@ -735,6 +848,25 @@ li.gallerybox div.thumb {
 				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
 				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
 		}
+	}
+}
+
+/* A picture that fills the box covers those curves, so draw them again on top of
+   it. The layer is as large as the box including its border. Add other boxes
+   with a picture up to the edge here too, if their ::after is still free. */
+@supports not ( corner-shape: scoop ) {
+	.bw-tile,
+	.portable-infobox {
+		position: relative;
+	}
+
+	.bw-tile::after,
+	.portable-infobox::after {
+		content: '';
+		position: absolute;
+		inset: -1px;
+		background-image: var( --bw-corner-lines );
+		pointer-events: none;
 	}
 }
 

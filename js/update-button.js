@@ -4,18 +4,56 @@
    different, and saves the pages you tick under your own account. Which file
    belongs to which page is listed in wiki-files.json in the repository.
 
+   It also offers the new introductions in intros/intros.json and the short
+   descriptions in intros/descriptions.json. Those replace one paragraph or add
+   one line, and leave the rest of the article alone.
+
    The repository has to be public: the wiki only allows scripts to read GitHub
    through cdn.jsdelivr.net, which serves public repositories only. */
 ( function () {
 	'use strict';
 
-	const source = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@main/';
+	const repository = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@';
 	const summary = 'Update from [https://github.com/liarbeast/bioshock-wiki GitHub]';
 
-	// The browser would otherwise reuse a file it downloaded up to a week ago
+	let version;
+
+	async function versionExists( number ) {
+		const response = await fetch( `${ repository }wiki-${ number }/wiki-files.json`, { cache: 'no-store' } );
+		if ( !response.ok && response.status !== 404 ) {
+			throw new Error( `GitHub's files could not be read (${ response.status }).` );
+		}
+		return response.ok;
+	}
+
+	// Every change to main gets a tag: wiki-1, wiki-2 and so on. The newest is found
+	// by doubling the number until it doesn't exist, then halving the gap. Reading
+	// main itself is not an option, because jsDelivr keeps old copies of it for hours.
+	async function findNewestVersion() {
+		let newest = 0;
+		let missing = 1;
+		while ( await versionExists( missing ) ) {
+			newest = missing;
+			missing *= 2;
+		}
+		while ( missing - newest > 1 ) {
+			const middle = Math.floor( ( newest + missing ) / 2 );
+			if ( await versionExists( middle ) ) {
+				newest = middle;
+			} else {
+				missing = middle;
+			}
+		}
+		if ( !newest ) {
+			throw new Error( 'No version was found on GitHub.' );
+		}
+		return newest;
+	}
+
+	// The browser would otherwise reuse an answer it got earlier
 	async function download( file ) {
 		const path = file.split( '/' ).map( encodeURIComponent ).join( '/' );
-		const response = await fetch( source + path, { cache: 'no-store' } );
+		const response = await fetch( `${ repository }wiki-${ version }/${ path }`, { cache: 'no-store' } );
 		if ( !response.ok ) {
 			throw new Error( `GitHub's copy of ${ file } could not be read (${ response.status }).` );
 		}
@@ -25,6 +63,76 @@
 	// The same clean-up that MediaWiki does when it saves a page
 	function clean( text ) {
 		return text.replace( /\r\n?/g, '\n' ).normalize( 'NFC' ).trimEnd();
+	}
+
+	async function fingerprint( text ) {
+		const hash = await crypto.subtle.digest( 'SHA-256', new TextEncoder().encode( text ) );
+		return Array.from( new Uint8Array( hash ), ( byte ) => byte.toString( 16 ).padStart( 2, '0' ) ).join( '' ).slice( 0, 16 );
+	}
+
+	// The article with one paragraph replaced, or unchanged if the old paragraph
+	// isn't there: it was replaced before, or someone edited it on the wiki
+	async function replaceParagraph( content, { starts, length, sha256, text } ) {
+		for ( let at = content.indexOf( starts ); at !== -1; at = content.indexOf( starts, at + 1 ) ) {
+			if ( await fingerprint( content.slice( at, at + length ) ) === sha256 ) {
+				return content.slice( 0, at ) + text + content.slice( at + length );
+			}
+		}
+		return content;
+	}
+
+	// Only for articles without a description, so it never undoes a later edit
+	function addDescription( content, description ) {
+		return !description || /\{\{\s*SHORTDESC\s*:/i.test( content ) ?
+			content :
+			`{{SHORTDESC:${ description }}}\n${ content }`;
+	}
+
+	async function findArticleChanges( api ) {
+		const [ paragraphs, descriptions ] = ( await Promise.all( [
+			download( 'intros/intros.json' ),
+			download( 'intros/descriptions.json' )
+		] ) ).map( ( text ) => JSON.parse( text ) );
+		const titles = [ ...new Set( [ ...paragraphs.map( ( { page } ) => page ), ...Object.keys( descriptions ) ] ) ];
+		const changes = [];
+		for ( let i = 0; i < titles.length; i += 50 ) {
+			const result = await api.post( {
+				action: 'query',
+				prop: 'revisions',
+				rvprop: 'ids|timestamp|user|content',
+				rvslots: 'main',
+				titles: titles.slice( i, i + 50 ),
+				formatversion: 2
+			} );
+			for ( const page of result.query.pages ) {
+				const revision = page.revisions && page.revisions[ 0 ];
+				if ( !revision ) {
+					continue;
+				}
+				const old = revision.slots.main.content;
+				let text = old;
+				for ( const paragraph of paragraphs.filter( ( p ) => p.page === page.title ) ) {
+					text = await replaceParagraph( text, paragraph );
+				}
+				const parts = text === old ? [] : [ 'introduction' ];
+				const described = addDescription( text, descriptions[ page.title ] );
+				if ( described !== text ) {
+					parts.push( 'description' );
+				}
+				if ( parts.length ) {
+					changes.push( { title: page.title, text: described, revision, parts } );
+				}
+			}
+		}
+		return changes.sort( ( a, b ) => titles.indexOf( a.title ) - titles.indexOf( b.title ) );
+	}
+
+	// Whole files first. A page that is also a file gets its other changes next time
+	async function findAllChanges( api ) {
+		version = await findNewestVersion();
+		const [ files, articles ] = await Promise.all( [ findChanges( api ), findArticleChanges( api ) ] );
+		const titles = new Set( files.map( ( change ) => change.title ) );
+		return [ ...files, ...articles.filter( ( change ) => !titles.has( change.title ) ) ];
 	}
 
 	// Every page whose text on the wiki differs from the file on GitHub
@@ -146,7 +254,7 @@
 
 		UpdateDialog.prototype.getReadyProcess = function ( data ) {
 			return UpdateDialog.super.prototype.getReadyProcess.call( this, data ).next( () => {
-				findChanges( api ).then(
+				findAllChanges( api ).then(
 					( changes ) => this.showChanges( changes ),
 					( error ) => this.panel.$element.text( errorText( error ) )
 				);
@@ -155,14 +263,14 @@
 
 		UpdateDialog.prototype.showChanges = function ( changes ) {
 			if ( !changes.length ) {
-				this.panel.$element.text( 'The wiki is up to date. If you just changed something on GitHub, try again in a few minutes.' );
+				this.panel.$element.text( `The wiki is up to date with version ${ version } on GitHub. If you just changed something there, try again in a minute.` );
 				return;
 			}
 			rows = changes.map( ( change ) => {
 				const checkbox = new OO.ui.CheckboxInputWidget( { selected: true } );
 				const field = new OO.ui.FieldLayout( checkbox, {
 					align: 'inline',
-					label: change.title,
+					label: change.parts ? `${ change.title } (new ${ change.parts.join( ' and ' ) })` : change.title,
 					help: change.revision ?
 						`Last changed on the wiki by ${ change.revision.user || 'a hidden user' }, ${ new Date( change.revision.timestamp ).toLocaleString() }` :
 						'New page',
@@ -183,7 +291,7 @@
 				return { change, checkbox, field, $row };
 			} );
 			this.panel.$element.empty().append(
-				$( '<p>' ).text( 'These pages differ from GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page\'s history.' ),
+				$( '<p>' ).text( `These pages differ from version ${ version } on GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page's history.` ),
 				rows.map( ( row ) => row.$row )
 			);
 			this.actions.setMode( 'choose' );
