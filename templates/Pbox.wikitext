@@ -1,0 +1,1 @@
+<noinclude>This template is empty on purpose, so that the notices from Fandom's editor projects no longer show in articles.[[Category:Project Templates|{{PAGENAME}}]]</noinclude>

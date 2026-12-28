@@ -42,6 +42,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Mbox1.wikitext` | [Template:Mbox1](https://bioshock.miraheze.org/wiki/Template:Mbox1) |
 | `templates/No license.wikitext` | [Template:No license](https://bioshock.miraheze.org/wiki/Template:No_license) |
 | `templates/Overview.wikitext` | [Template:Overview](https://bioshock.miraheze.org/wiki/Template:Overview) |
+| `templates/Pbox.wikitext` | [Template:Pbox](https://bioshock.miraheze.org/wiki/Template:Pbox) |
 | `templates/Plasmidinfo.wikitext` | [Template:Plasmidinfo](https://bioshock.miraheze.org/wiki/Template:Plasmidinfo) |
 | `templates/Radio Messages1.wikitext` | [Template:Radio Messages1](https://bioshock.miraheze.org/wiki/Template:Radio_Messages1) |
 | `templates/Radio Messages2.wikitext` | [Template:Radio Messages2](https://bioshock.miraheze.org/wiki/Template:Radio_Messages2) |
