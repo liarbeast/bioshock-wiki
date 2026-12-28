@@ -402,7 +402,18 @@ div.cm-editor .cm-selectionBackground {
 
 /* Boxes that are only a list of links, such as Template:Overview: centred */
 .portable-infobox.pi-theme-list {
+	--pi-item-spacing: 6px 16px;
+	padding-block: var( --space-md );
 	text-align: center;
+}
+
+.portable-infobox.pi-theme-list .pi-image img {
+	width: auto;
+	max-height: 10rem;
+}
+
+.portable-infobox.pi-theme-list > :is( .pi-title, .pi-data:last-child ) {
+	padding-block: 6px;
 }
 
 .portable-infobox.pi-theme-list .pi-data-value {
