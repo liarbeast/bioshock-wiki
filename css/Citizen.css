@@ -204,6 +204,18 @@ h6 {
 	font-family: var( --bw-font-heading );
 }
 
+/* Discussion pages (DiscussionTools). Citizen gives topic titles the body font
+   with !important, so change the variable it uses. */
+.ext-discussiontools-init-section :is( h1, h2, h3, h4, h5, h6 ),
+.ext-discussiontools-ui-newTopic-sectionTitle .oo-ui-inputWidget-input {
+	--font-family-base: var( --bw-font-heading );
+}
+
+/* No drawing of flowers on empty discussion pages */
+.ext-discussiontools-emptystate-logo {
+	display: none;
+}
+
 /* Bullets: diamonds, open ones for lists inside a list. With :where(), any
    template that styles its own list still wins. */
 :where( .mw-parser-output ul ) {
