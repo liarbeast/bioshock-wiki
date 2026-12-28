@@ -56,7 +56,7 @@ Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers, so t
 `js/update-button.js` adds **Update from GitHub** to your user menu. It compares the files on `main` with the wiki, lists the pages that differ, and saves the ticked ones under your account. Nothing changes until you press **Update**, and old versions stay in each page's history. Styling and scripts need interface administrator rights.
 
 - **Setting it up:** paste the whole file into your own `Special:MyPage/common.js` on the wiki and save. Do this again only when `js/update-button.js` itself changes.
-- **Adding a page:** put the file in the repository and add a line with the file and its wiki page to `wiki-files.json`. The two temporary templates and `articles/` are left out on purpose, because they are used once.
+- **Adding a page:** put the file in the repository and add a line with the file and its wiki page to `wiki-files.json`. The two temporary templates and `articles/` are used once. Take their lines out once they are on the wiki, or the button will offer to undo later edits to those articles.
 - **Public repository:** the wiki only lets scripts read GitHub through jsDelivr, which serves public repositories. jsDelivr keeps old copies for hours, so `.github/workflows/refresh-jsdelivr.yml` refreshes them after every change to `main`.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
