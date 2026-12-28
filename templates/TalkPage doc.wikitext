@@ -1,0 +1,11 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Explains at the top of a discussion page what the page is for. Only use it on discussion pages that need the reminder.",
+	"params": {},
+	"paramOrder": [],
+	"format": "inline"
+}
+</templatedata>
+
+To use it, type {{t|TalkPage}} at the top of the discussion page. The link to the article and the link to start a new topic are filled in automatically. The look comes from {{t|Mbox}}.
