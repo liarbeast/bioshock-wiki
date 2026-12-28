@@ -1,0 +1,4 @@
+{{Copyrightbox|info=This {{{type|image}}} comes from the ''[[BioShock]]'' series or from a website of [[2K Games]]. The copyright and the trademarks in it belong to [[Wikipedia:Take-Two Interactive|Take-Two Interactive Software, Inc.]] and its subsidiaries. It is not covered by this wiki's Creative Commons licence.<br>We use it to illustrate articles about its subject. We believe that this is [[Wikipedia:Fair use|fair use]] under [[Wikipedia:Copyright law of the United States|United States copyright law]], because it does not stand in the way of selling the original and this wiki does not use it to make a profit.}}{{#ifeq:{{NAMESPACENUMBER}}|6|[[Category:Fair use files]]}}<noinclude>
+{{Documentation}}
+[[Category:Copyright tags|{{PAGENAME}}]]
+</noinclude>

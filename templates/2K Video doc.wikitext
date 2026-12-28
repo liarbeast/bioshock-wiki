@@ -1,0 +1,16 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The copyright notice for videos from the BioShock games or from 2K. Put it on the file page.",
+	"params": {},
+	"format": "inline"
+}
+</templatedata>
+
+==How to use==
+<pre>
+== Licensing ==
+{{2K Video}}
+</pre>
+
+The text comes from {{t|BioShock Image}}.

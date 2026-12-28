@@ -87,5 +87,11 @@
 	"templates/Vigorinfo doc.wikitext": "Template:Vigorinfo/doc",
 	"templates/Weapon Upgrades doc.wikitext": "Template:Weapon Upgrades/doc",
 	"templates/Homepage featured.wikitext": "Template:Homepage featured",
-	"home/Homepage.wikitext": "BioShock Wiki"
+	"home/Homepage.wikitext": "BioShock Wiki",
+	"templates/BioShock Image.wikitext": "Template:BioShock Image",
+	"templates/BioShock Image doc.wikitext": "Template:BioShock Image/doc",
+	"templates/2K Audio.wikitext": "Template:2K Audio",
+	"templates/2K Audio doc.wikitext": "Template:2K Audio/doc",
+	"templates/2K Video.wikitext": "Template:2K Video",
+	"templates/2K Video doc.wikitext": "Template:2K Video/doc"
 }
