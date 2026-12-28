@@ -75,6 +75,11 @@
 	--color-base--hover: oklch( 16% 0.03 var( --bw-text-hue ) );
 	--color-subtle: oklch( 42% 0.045 var( --bw-text-hue ) );
 	--color-placeholder: oklch( 48% 0.04 var( --bw-text-hue ) );
+	/* Warnings: text and icon, background and border. These are the skin's own
+	   settings, so every warning on the wiki is this orange, not only our bars. */
+	--color-warning: oklch( 50% 0.12 65 );
+	--background-color-warning-subtle: oklch( 95% 0.03 75 );
+	--border-color-warning: oklch( 84% 0.07 75 );
 	/* Behind open menus on small screens */
 	--background-color-backdrop-light: color-mix( in oklch, var( --color-surface-0 ) calc( var( --backdrop-opacity ) * 100% ), transparent );
 }
@@ -101,6 +106,9 @@
 	--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
 	--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
 	--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+	--color-warning: oklch( 71% 0.164 75 );
+	--background-color-warning-subtle: oklch( 16% 0.032 46 );
+	--border-color-warning: oklch( 25% 0.06 46 );
 	--bw-header-opacity: 0.8;
 	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 	--bw-header-scrolled: 0.625;
@@ -131,6 +139,9 @@
 		--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
 		--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
 		--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+		--color-warning: oklch( 71% 0.164 75 );
+		--background-color-warning-subtle: oklch( 16% 0.032 46 );
+		--border-color-warning: oklch( 25% 0.06 46 );
 		--bw-header-opacity: 0.8;
 		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 		--bw-header-scrolled: 0.625;
@@ -417,12 +428,12 @@ div.cm-editor .cm-selectionBackground {
 	min-width: 0;
 }
 
-/* Warnings, such as Template:Spoilers: orange, with a triangle */
+/* Warnings, such as Template:Spoilers: the warning colours, with a triangle */
 .bw-notice.bw-notice--warning {
-	--bw-line: oklch( 25% 0.06 46 );
+	--bw-line: var( --border-color-warning );
 	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M19.765 16.059 18 19H2L.235 16.059l8-15h3.53zM9 14v2h2v-2zm0-8v6h2V6z'/%3E%3C/svg%3E" );
-	color: oklch( 71% 0.164 75 );
-	background-color: oklch( 16% 0.032 46 );
+	color: var( --color-warning );
+	background-color: var( --background-color-warning-subtle );
 	border-color: var( --bw-line );
 }
 

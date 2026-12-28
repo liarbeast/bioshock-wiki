@@ -76,4 +76,4 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
-`Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. The orange is set in the CSS, because the skin's own warning colour is a bright yellow.
+`Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
