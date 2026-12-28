@@ -455,27 +455,29 @@ li.gallerybox div.thumb {
 	/* Browsers without corner-shape: cut the corners out with a mask instead,
 	   and redraw the border along each curve. */
 	@supports not ( corner-shape: scoop ) {
-		/* The border colour, mixed with the background so that it isn't see-through.
-		   Otherwise it gets darker where the straight and curved lines meet. */
-		--bw-line: var( --bw-line-color, color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) ) );
-		border-color: var( --bw-line );
-		border-radius: 0;
-		background-image:
-			radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
-		background-origin: border-box;
-		-webkit-mask:
-			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
-		mask:
-			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+		& {
+			/* The border colour, mixed with the background so that it isn't see-through.
+			   Otherwise it gets darker where the straight and curved lines meet. */
+			--bw-line: var( --bw-line-color, color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) ) );
+			border-color: var( --bw-line );
+			border-radius: 0;
+			background-image:
+				radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
+			background-origin: border-box;
+			-webkit-mask:
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+			mask:
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+		}
 	}
 }
 
