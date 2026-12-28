@@ -4,6 +4,9 @@
    different, and saves the pages you tick under your own account. Which file
    belongs to which page is listed in wiki-files.json in the repository.
 
+   It also offers the new introductions in intros/intros.json. Those replace
+   one paragraph and leave the rest of the article alone.
+
    The repository has to be public: the wiki only allows scripts to read GitHub
    through cdn.jsdelivr.net, which serves public repositories only. */
 ( function () {
@@ -25,6 +28,59 @@
 	// The same clean-up that MediaWiki does when it saves a page
 	function clean( text ) {
 		return text.replace( /\r\n?/g, '\n' ).normalize( 'NFC' ).trimEnd();
+	}
+
+	async function fingerprint( text ) {
+		const hash = await crypto.subtle.digest( 'SHA-256', new TextEncoder().encode( text ) );
+		return Array.from( new Uint8Array( hash ), ( byte ) => byte.toString( 16 ).padStart( 2, '0' ) ).join( '' ).slice( 0, 16 );
+	}
+
+	// The article with one paragraph replaced, or unchanged if the old paragraph
+	// isn't there: it was replaced before, or someone edited it on the wiki
+	async function replaceParagraph( content, { starts, length, sha256, text } ) {
+		for ( let at = content.indexOf( starts ); at !== -1; at = content.indexOf( starts, at + 1 ) ) {
+			if ( await fingerprint( content.slice( at, at + length ) ) === sha256 ) {
+				return content.slice( 0, at ) + text + content.slice( at + length );
+			}
+		}
+		return content;
+	}
+
+	async function findNewIntros( api ) {
+		const paragraphs = JSON.parse( await download( 'intros/intros.json' ) );
+		const titles = [ ...new Set( paragraphs.map( ( { page } ) => page ) ) ];
+		const changes = [];
+		for ( let i = 0; i < titles.length; i += 50 ) {
+			const result = await api.post( {
+				action: 'query',
+				prop: 'revisions',
+				rvprop: 'ids|timestamp|user|content',
+				rvslots: 'main',
+				titles: titles.slice( i, i + 50 ),
+				formatversion: 2
+			} );
+			for ( const page of result.query.pages ) {
+				const revision = page.revisions && page.revisions[ 0 ];
+				if ( !revision ) {
+					continue;
+				}
+				let text = revision.slots.main.content;
+				for ( const paragraph of paragraphs.filter( ( p ) => p.page === page.title ) ) {
+					text = await replaceParagraph( text, paragraph );
+				}
+				if ( text !== revision.slots.main.content ) {
+					changes.push( { title: page.title, text, revision, intro: true } );
+				}
+			}
+		}
+		return changes.sort( ( a, b ) => titles.indexOf( a.title ) - titles.indexOf( b.title ) );
+	}
+
+	// Whole files first. A page that is also a file gets its introduction next time
+	async function findAllChanges( api ) {
+		const [ files, intros ] = await Promise.all( [ findChanges( api ), findNewIntros( api ) ] );
+		const titles = new Set( files.map( ( change ) => change.title ) );
+		return [ ...files, ...intros.filter( ( change ) => !titles.has( change.title ) ) ];
 	}
 
 	// Every page whose text on the wiki differs from the file on GitHub
@@ -146,7 +202,7 @@
 
 		UpdateDialog.prototype.getReadyProcess = function ( data ) {
 			return UpdateDialog.super.prototype.getReadyProcess.call( this, data ).next( () => {
-				findChanges( api ).then(
+				findAllChanges( api ).then(
 					( changes ) => this.showChanges( changes ),
 					( error ) => this.panel.$element.text( errorText( error ) )
 				);
@@ -162,7 +218,7 @@
 				const checkbox = new OO.ui.CheckboxInputWidget( { selected: true } );
 				const field = new OO.ui.FieldLayout( checkbox, {
 					align: 'inline',
-					label: change.title,
+					label: change.intro ? `${ change.title } (new introduction)` : change.title,
 					help: change.revision ?
 						`Last changed on the wiki by ${ change.revision.user || 'a hidden user' }, ${ new Date( change.revision.timestamp ).toLocaleString() }` :
 						'New page',
