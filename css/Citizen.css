@@ -508,7 +508,6 @@ div.cm-editor .cm-selectionBackground {
 	display: flex;
 	flex-wrap: wrap;
 	gap: var( --space-md );
-	max-width: 40rem;
 	margin-block: var( --space-md );
 }
 
