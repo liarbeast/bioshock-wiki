@@ -1,0 +1,189 @@
+<includeonly>{{safesubst:#switch:{{safesubst:PAGENAME}}
+|Adonis Luxury Resort=<gallery mode="packed" heights="220">
+File:Adonis L0 extra.png|[[Adonis Luxury Resort/L0|Level Zero (original)]]
+File:Adonis_L0_extra.png|[[Adonis Luxury Resort/L0 extra|Level Zero]]
+File:Adonis L1.png|[[Adonis Luxury Resort/L1|Level One (original)]]
+File:Adonis_Luxury_Resorts_L1_extra.png|[[Adonis Luxury Resort/L1 extra|Level One]]
+</gallery>
+|Apollo Square=<gallery mode="packed" heights="220">
+File:Apollo Square Map.png|[[Apollo Square/Map|Map]]
+File:Apollo diary.png|[[Apollo Square/ADMap|Audio Diaries]]
+File:Apollo plasmid.png|[[Apollo Square/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Arcadia=<gallery mode="packed" heights="220">
+File:Arcadia Map.png|[[Arcadia/Map|Map]]
+File:Arcadia diary.png|[[Arcadia/ADMap|Audio Diaries]]
+File:Arcadia plasmid.png|[[Arcadia/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Atlantic Express (Level)=<gallery mode="packed" heights="220">
+File:AtlanticExpressL1.png|[[Atlantic Express (Level)/L1|Level One (original)]]
+File:AtlanticExpress L2.png|[[Atlantic Express (Level)/L2|Level Two (original)]]
+File:AtlanticExpressL3.png|[[Atlantic Express (Level)/L3|Level Three (original)]]
+File:AtlanticExpress L4.png|[[Atlantic Express (Level)/L4|Level Four (original)]]
+File:Atlantic Express L1 extra.png|[[Atlantic Express (Level)/L1 extra|Level One]]
+File:Atlantic Express L2 extra.png|[[Atlantic Express (Level)/L2 extra|Level Two]]
+File:Atlantic Express L3 extra.png|[[Atlantic Express (Level)/L3 extra|Level Three]]
+File:Atlantic Express L4 extra.png|[[Atlantic Express (Level)/L4 extra|Level Four]]
+</gallery>
+|Atlantic Express Train Upkeep=<gallery mode="packed" heights="220">
+File:PT Train Upkeep L1.png|[[Atlantic Express Train Upkeep/L1|Level One]]
+File:PT Train Upkeep L2.png|[[Atlantic Express Train Upkeep/L2|Level Two]]
+</gallery>
+|Dionysus Park=<gallery mode="packed" heights="220">
+File:DionysusPark L1 extra.png|[[Dionysus Park/L1 extra|Level One]]
+File:DionysusPark L1.png|[[Dionysus Park/L1|Level One (original)]]
+File:DionysusPark L2 extra.png|[[Dionysus Park/L2 extra|Level Two]]
+File:DionysusPark L2.png|[[Dionysus Park/L2|Level Two (original)]]
+File:DionysusPark L3 extra.png|[[Dionysus Park/L3 extra|Level undefined]]
+File:DionysusPark L3.png|[[Dionysus Park/L3|Level undefined (original)]]
+</gallery>
+|Farmer's Market=<gallery mode="packed" heights="220">
+File:Farmer's Market Map.png|[[Farmer's Market/Map|Map]]
+File:Farmers diary.png|[[Farmer's Market/ADMap|Audio Diaries]]
+File:Farmers plasmid.png|[[Farmer's Market/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Folly of Dionysus=<gallery mode="packed" heights="220">
+File:PT Folly of Dionysos.png|[[Folly of Dionysus/L1|Level One]]
+</gallery>
+|Fontaine Futuristics (Level)=<gallery mode="packed" heights="220">
+File:FontaineFuturistics L1 extra.png|[[Fontaine Futuristics (Level)/L1 extra|Level One]]
+File:FontaineFuturistics_L2_extra.png|[[Fontaine Futuristics (Level)/L2 extra|Level Two]]
+File:FontaineFuturistics_L3_extra.png|[[Fontaine Futuristics (Level)/L3 extra|Level Three]]
+File:FontaineFuturistics L4 extra.png|[[Fontaine Futuristics (Level)/L4 extra|Level Four]]
+File:FontaineFuturistics_L5_extra.png|[[Fontaine Futuristics (Level)/L5 extra|Level Five]]
+File:FontaineFuturistics L1.png|[[Fontaine Futuristics (Level)/L1|Level One (original)]]
+File:FontaineFuturistics_L2.png|[[Fontaine Futuristics (Level)/L2|Level Two (original)]]
+File:FontaineFuturistics_L3.png|[[Fontaine Futuristics (Level)/L3|Level Three (original)]]
+File:FontaineFuturistics L4.png|[[Fontaine Futuristics (Level)/L4|Level Four (original)]]
+File:FontaineFuturistics L5.png|[[Fontaine Futuristics (Level)/L5|Level Five (original)]]
+</gallery>
+|Fort Frolic=<gallery mode="packed" heights="220">
+File:Fort Frolic Map.png|[[Fort Frolic/Map|Map]]
+File:Frolic diary.png|[[Fort Frolic/ADMap|Audio Diaries]]
+File:Frolic plasmid.png|[[Fort Frolic/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Hephaestus=<gallery mode="packed" heights="220">
+File:Hephaestus Map.png|[[Hephaestus/Map|Map]]
+File:Hephaestus diary.png|[[Hephaestus/ADMap|Audio Diaries]]
+File:Hephaestus plasmid.png|[[Hephaestus/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Inner Persephone=<gallery mode="packed" heights="220">
+File:Inner Persephone Lvl1.png|[[Inner Persephone/L1|Level One (original)]]
+File:Inner Persephone Lvl2.png|[[Inner Persephone/L2|Level Two (original)]]
+File:Inner_Persephone_Lvl2_extra.png|[[Inner Persephone/L2 extra|Level Two]]
+File:Inner Persephone Lvl3.png|[[Inner Persephone/L3|Level Three (original)]]
+File:Inner_Persephone_Lvl3_extra.png|[[Inner Persephone/L3 extra|Level Three]]
+File:Inner Persephone Lvl4.png|[[Inner Persephone/L4|Level Four (original)]]
+File:Inner Persephone Lvl4 extra.png|[[Inner Persephone/L4 extra|Level Four]]
+File:Inner Persephone Lvl5.png|[[Inner Persephone/L5|Level Five (original)]]
+</gallery>
+|Medical Pavilion=<gallery mode="packed" heights="220">
+File:Medical Pavilion Map.png|[[Medical Pavilion/Map|Map]]
+File:Medical diary.png|[[Medical Pavilion/ADMap|Audio Diaries]]
+File:Medical plasmid.png|[[Medical Pavilion/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Minerva's Den (Level)=<gallery mode="packed" heights="220">
+File:MinervasDen_L0_extra.png|[[Minerva's Den (Level)/L0 extra|Level Zero]]
+File:MinervasDen_L0.png|[[Minerva's Den (Level)/L0|Level Zero (original)]]
+File:MinervasDen_L1_extra.png|[[Minerva's Den (Level)/L1 extra|Level One]]
+File:MinervasDen_L1.png|[[Minerva's Den (Level)/L1|Level One (original)]]
+File:MinervasDen_L2_extra.png|[[Minerva's Den (Level)/L2 extra|Level Two]]
+File:MinervasDen_L2.png|[[Minerva's Den (Level)/L2|Level Two (original)]]
+</gallery>
+|Neptune's Bounty=<gallery mode="packed" heights="220">
+File:Neptune's Bounty Map.png|[[Neptune's Bounty/Map|Map]]
+File:Neptune diary.png|[[Neptune's Bounty/ADMap|Audio Diaries]]
+File:Neptune plasmid.png|[[Neptune's Bounty/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Olympus Heights=<gallery mode="packed" heights="220">
+File:Olympus Hights Map.png|[[Olympus Heights/Map|Map]]
+File:Olympus diary.png|[[Olympus Heights/ADMap|Audio Diaries]]
+File:Olympus plasmids.png|[[Olympus Heights/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Operations=<gallery mode="packed" heights="220">
+File:Operations L1 extra.png|[[Operations/L1 extra|Level One]]
+File:Operations L2 extra.png|[[Operations/L2 extra|Level Two]]
+File:Operations L3 extra.png|[[Operations/L3 extra|Level Three]]
+File:Operations L4 extra.png|[[Operations/L4 extra|Level Four]]
+File:Operations L1.png|[[Operations/L1|Level One (original)]]
+File:Operations L2.png|[[Operations/L2|Level Two (original)]]
+File:Operations L3.png|[[Operations/L3|Level Three (original)]]
+File:Operations L4.png|[[Operations/L4|Level Four (original)]]
+</gallery>
+|Outer Persephone=<gallery mode="packed" heights="220">
+File:OuterPersephone_extra.png|[[Outer Persephone/L1 extra|Level One]]
+File:OuterPersephone.png|[[Outer Persephone/L1|Level One (original)]]
+</gallery>
+|Pauper's Drop (Level)=<gallery mode="packed" heights="220">
+File:Pauper'sDrop L1.png|[[Pauper's Drop (Level)/L1|Level One (original)]]
+File:Pauper'sDrop L2.png|[[Pauper's Drop (Level)/L2|Level Two (original)]]
+File:Pauper'sDrop L3.png|[[Pauper's Drop (Level)/L3|Level Three (original)]]
+File:Pauper'sDrop L4.png|[[Pauper's Drop (Level)/L4|Level Four (original)]]
+File:Pauper'sDrop L5.png|[[Pauper's Drop (Level)/L5|Level Five (original)]]
+File:Pauper'sDrop L1 extra.png|[[Pauper's Drop (Level)/L1 extra|Level One]]
+File:Pauper'sDrop L2 extra.png|[[Pauper's Drop (Level)/L2 extra|Level Two]]
+File:Pauper'sDrop L3 extra.png|[[Pauper's Drop (Level)/L3 extra|Level Three]]
+File:Pauper'sDrop L4 extra.png|[[Pauper's Drop (Level)/L4 extra|Level Four]]
+File:Pauper'sDrop L5 extra.png|[[Pauper's Drop (Level)/L5 extra|Level Five]]
+</gallery>
+|Pauper's Drop Market=<gallery mode="packed" heights="220">
+File:PT Paupers Drop Market L1.png|[[Pauper's Drop Market/L1|Level One]]
+File:PT Paupers Drop Market L2.png|[[Pauper's Drop Market/L2|Level Two]]
+</gallery>
+|Persephone Cell Block F=<gallery mode="packed" heights="220">
+File:PT Persephone Cellblock F.png|[[Persephone Cell Block F/L1|Level One]]
+</gallery>
+|Point Prometheus=<gallery mode="packed" heights="220">
+File:Point Prometheus Map.png|[[Point Prometheus/Map|Map]]
+File:Prometheus diary.png|[[Point Prometheus/ADMap|Audio Diaries]]
+File:Prometheus plasmid.png|[[Point Prometheus/PaTMap|Plasmids and Tonics]]
+</gallery>
+|Proving Grounds=<gallery mode="packed" heights="220">
+File:Proving Grounds Map.png|[[Proving Grounds/Map|Map]]
+</gallery>
+|Rapture Central Control=<gallery mode="packed" heights="220">
+File:Rapture Central Control Map.png|[[Rapture Central Control/Map|Map]]
+File:CentralControl diary.png|[[Rapture Central Control/ADMap|Audio Diaries]]
+</gallery>
+|Ryan Amusements (Level)=<gallery mode="packed" heights="220">
+File:RyanAmusements L1.png|[[Ryan Amusements (Level)/L1|Level One (original)]]
+File:RyanAmusements L2.png|[[Ryan Amusements (Level)/L2|Level Two (original)]]
+File:RyanAmusements L3.png|[[Ryan Amusements (Level)/L3|Level Three (original)]]
+File:RyanAmusements L1 extra.png|[[Ryan Amusements (Level)/L1 extra|Level One]]
+File:RyanAmusements L2 extra.png|[[Ryan Amusements (Level)/L2 extra|Level Two]]
+File:RyanAmusements L3 extra.png|[[Ryan Amusements (Level)/L3 extra|Level Three]]
+</gallery>
+|Simon Wales' Church=<gallery mode="packed" heights="220">
+File:PT Simon Wales Church L1.png|[[Simon Wales' Church/L1|Level One]]
+File:PT Simon Wales Church L2.png|[[Simon Wales' Church/L2|Level Two]]
+</gallery>
+|Siren Alley=<gallery mode="packed" heights="220">
+File:SirenAlley L0 extra.png|[[Siren Alley/L0 extra|Level Zero]]
+File:SirenAlley L1 extra.png|[[Siren Alley/L1 extra|Level One]]
+File:SirenAlley L2 extra.png|[[Siren Alley/L2 extra|Level Two]]
+File:SirenAlley L3 extra.png|[[Siren Alley/L3 extra|Level Three]]
+File:SirenAlley L0.png|[[Siren Alley/L0|Level Zero (original)]]
+File:SirenAlley L1.png|[[Siren Alley/L1|Level One (original)]]
+File:SirenAlley L2.png|[[Siren Alley/L2|Level Two (original)]]
+File:SirenAlley L3.png|[[Siren Alley/L3|Level Three (original)]]
+</gallery>
+|Smuggler's Hideout=<gallery mode="packed" heights="220">
+File:Smuggler's Hideout Map.png|[[Smuggler's Hideout/Map|Map]]
+File:Smugglers diary.png|[[Smuggler's Hideout/ADMap|Audio Diaries]]
+</gallery>
+|The Adonis Baths=<gallery mode="packed" heights="220">
+File:PT Adonis Baths.png|[[The Adonis Baths/L1|Level One]]
+</gallery>
+|The Thinker (Level)=<gallery mode="packed" heights="220">
+File:TheThinker L1.png|[[The Thinker (Level)/L0|Level Zero (original)]]
+File:TheThinker L1 extra.png|[[The Thinker (Level)/L0 extra|Level Zero]]
+File:TheThinker L2.png|[[The Thinker (Level)/L1|Level One (original)]]
+File:TheThinker L2 extra.png|[[The Thinker (Level)/L1 extra|Level One]]
+File:TheThinker L3.png|[[The Thinker (Level)/L2|Level Two]]
+</gallery>
+|Welcome to Rapture=<gallery mode="packed" heights="220">
+File:Welcome to Rapture Map.png|[[Welcome to Rapture/Map|Map]]
+File:Welcome diary.png|[[Welcome to Rapture/ADMap|Audio Diaries]]
+File:Welcome plasmid.png|[[Welcome to Rapture/PaTMap|Plasmids and Tonics]]
+</gallery>
+}}</includeonly><noinclude>Temporary helper: puts the level maps into the location articles. Delete it afterwards.</noinclude>

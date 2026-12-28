@@ -11,6 +11,9 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
 | `templates/Quote.wikitext` | [Template:Quote](https://bioshock.miraheze.org/wiki/Template:Quote) |
 | `templates/Caption.wikitext` | [Template:Caption](https://bioshock.miraheze.org/wiki/Template:Caption) |
+| `templates/Level maps.wikitext` | Template:Level maps, temporary: see "Replacing extension code" |
+| `templates/HelpCaption.wikitext` | Template:HelpCaption, temporary: see "Replacing extension code" |
+| `articles/` | The articles with the same names, rewritten once. The wiki has the current versions |
 | `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
 | `home/styles.css` | [Template:Homepage/styles.css](https://bioshock.miraheze.org/wiki/Template:Homepage/styles.css) |
 | `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
@@ -88,6 +91,82 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
 `Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+## Replacing extension code
+
+The articles came from Fandom with code for extensions that this wiki doesn't use. They are changed to what MediaWiki can do by itself, with jswikibot. Run the replacements again after another import. Regular expressions, flags `gm`, on articles only:
+
+1. Search:
+
+   ```
+   <imagemap>\s*((?:File|Image):[^\n<]*?)\|?\s*(\n[\s\S]*?)?<\/imagemap>
+   ```
+
+   Replace with:
+
+   ```
+   [[$1]]
+   ```
+
+2. Search:
+
+   ```
+   (\{\{\s*[Cc]aption\s*\|)\s*<poem>\s*([\s\S]*?)\s*<\/poem>
+   ```
+
+   Replace with:
+
+   ```
+   $1$2
+   ```
+
+3. Search:
+
+   ```
+   <poem([^>]*)>(?=[\s\S]*?(\n))\n?([\s\S]*?)\n?<\/poem>
+   ```
+
+   Replace with:
+
+   ```
+   <div class="bw-lines"$1>$2$3$2</div>
+   ```
+
+4. Search:
+
+   ```
+   (<div align="?center"?[^>]*>'''''This map is interactive[\s\S]*?<\/div>\s*)?<tabview[^>]*>[\s\S]*?<\/tabview>
+   ```
+
+   Replace with:
+
+   ```
+   {{subst:Level maps}}
+   ```
+
+5. Search:
+
+   ```
+   \{\{HelpCaption\|
+   ```
+
+   Replace with:
+
+   ```
+   {{subst:HelpCaption|
+   ```
+
+6. Search:
+
+   ```
+   <section (begin|end)=[^>]*\/>\n?
+   ```
+
+   Replace with nothing.
+
+Numbers 4 and 5 need the two temporary templates, which copy the maps and help captions into the articles when they are saved. They only know the articles that were on the wiki on 2026-12-28. `<tabber>` has no search and replace: the 12 articles with tabs, and three others, are in `articles/`.
+
+`.bw-lines` is the class for text that keeps its own line breaks.
 
 ## Homepage
 

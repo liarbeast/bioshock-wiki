@@ -1,0 +1,117 @@
+{{Games|BioI|CitC|BaSE1}}
+==''BioShock Infinite''==
+[[File:ShockJockeyIcon.png|left|120px]]
+[[File:Shockjockeyarcade.png|thumb|200px|''An advertisement for Shock Jockey in Soldier's Field.'']]
+{{Quote|Harness the power of electricity and keep your enemies on their toes with SHOCK JOCKEY!|[[Fink Manufacturing]] advertisement}}
+
+'''Shock Jockey''' is one of the [[Vigor]]s featured in ''[[BioShock Infinite]]'', created and sold by [[Fink Manufacturing]]. It grants [[Booker DeWitt]] the power to manipulate electricity in the form of charged crystals. Casting the Vigor will shock a single target, temporarily stunning them and doubling their damage intake, while charging the Vigor will instead throw a cluster of purple crystals across the target area for double the [[Salts]] cost, shocking anyone who comes in their vicinity. Enemies in contact with water take critical damage from the electricity. Shock Jockey can also be used to activate certain machines and unlock previously inaccessible areas. Enemies killed while electrified will turn to ash, leaving behind a lootable [[lockbox]]. Shock Jockey is less potent on [[Motorized Patriot]]s and [[Handyman (Enemy)|Handymen]], and completely ineffective against the [[Lady Comstock#The Siren|Siren]].
+
+[[File:BioShock Infinite Shock Jockey|thumb|right|250px|''Shock Jockey Video.'']]
+{{Main|BioShock Infinite}}
+Shock Jockey is the fifth Vigor the player obtains, and is the main objective of the [[Hall of Heroes]] level, where Booker and [[Elizabeth]] set out to retrieve a sample from [[Cornelius Slate]] in order to power the gondola to ''[[The First Lady]]'' in [[Soldier's Field]].
+{{Clr}}
+
+{{Vigorinfo
+|icon         =[[File:ShockJockeyIcon.png|250px]]
+|name         =Shock Jockey
+|cast         =Shocks the target, temporarily stunning them and causing them to take double damage from all attacks. Enemies in contact with water take heavy damage over a small period of time. Can be used to activate machinery.
+|charged      =Lays down a cluster of 5 electric traps across a small area. If an enemy gets too close, the nearest trap will self-destruct and electrify the target.
+|cost         =16% of base Salts (Cast), 32% of base Salts (Trap)
+|manifestation=Several crystals emerge from Booker's hand as an electrical current runs through them. 
+|upgrade1     = '''Shock Chain Aid''' - Adds ability to chain lightning strikes from one enemy to others. Cost: $1265
+|upgrade2     = '''Shock Duration Aid''' - Increases stun duration. Cost: $575
+}}
+
+===Vigor Combos===
+====Official====
+*Electrifying an enemy under the effects of [[Possession]] will turn them into a walking Tesla coil, causing them to shock and damage all enemies in their immediate vicinity.
+*Shocking a [[Murder of Crows]] will infuse the crows with electricity, causing them to shock and damage all enemies around them. 
+*Electrifying an enemy under the effects of [[Undertow]] or casting Undertow at a shocked enemy will deal critical damage to the target, killing most non-Heavy Hitter foes in a single combo. Additionally, enemies can be pulled into Shock Jockey traps with the Vigor for similar effects. If the victim survives the ordeal, they'll remain briefly vulnerable to damage and can be more easily finished off.
+
+====Unofficial====
+*Using [[Charge]] on a shocked enemy will deal them double damage, killing most standard foes instantly if the charge was held for long enough.
+*Shocked enemies will take double damage from [[Devil's Kiss]], which can be used to eliminate priority targets and clear an area of toughened foes if the player purchased the Shock Chain Aid upgrade.
+
+===Combat Strategy===
+*Shock Jockey is most effective when used in conjunction with weapons that deal damage in bursts, such as the [[Hand Cannon]], [[Volley Gun]]s, [[Shotgun (Columbia)|Shotguns]] and [[Sniper Rifle]], as they are capable of downing most electrified enemies in a single shot.
+*Shock Jockey's damage increase stacks multiplicatively with the increased damage from critical hits. As the two are themselves damage multipliers, a single headshot or other critically damaging attack can cause massive damage even to Heavy Hitters.
+*If there are any bodies of water around, try to lure enemies into them before shocking them for massive damage. Alternatively, lay a Shock Jockey trap cluster on top of the water beforehand.
+*Shock Jockey can be instantly reapplied to enemies who break from the stun, letting the player take down priority targets without them being able to fight back.
+*The exceptions to the above are the Motorized Patriot, Handyman and Siren: Motorized Patriots remain stunned for only three quarters of the duration, Handymen are only briefly staggered and the Siren is immune to the Vigor's effects. Though it is still possible to keep a Motorized Patriot or a Handyman under a permanent stun lock, it will end up costing the player much more than would be necessary to kill them.
+*Shock Chain Aid is an extremely useful upgrade, as it will literally multiply the Vigor's effects upon every cast. When coupled with area attacks it can be used to clear entire areas at a time, and when used in tandem with Undertow and Undertow Aid their combo becomes by far the most effective in the game, killing multiple enemies near-instantly at very little cost.
+*Shock Duration Boost is both cheap and effective, and is especially useful when taking on Heavy Hitters, as they will be stunned for double the time.
+*Though the [[Motorized Patriot]] is resistant to the stunning effect, as stated above, the electrical damage from this Vigor bypasses its armor, making it possible to kill one with two or three standard, unupgraded direct shots.
+*You can electrify [[Water Puddle|water puddles]] (or other bodies of water) with the Vigor, electrifying enemies.
+
+===Recommended [[Gear]]===
+*[[Blood to Salt]] will refill the player's Salts upon killing an enemy. If both the Shock Chain Aid and Undertow Aid upgrades have been purchased and both Vigors are used in tandem, this will almost invariably grant the player more Salts than the combined cost of the two.
+*[[Executioner|Executioner's]] bonuses work in perfect conjunction with Shock Jockey, greatly increasing the player's effectiveness in melee.
+*[[Ghost Posse]]/[[Ghost Soldier]] can be used to summon weapon allies upon killing enemies caught in Shock Jockey traps. Though the traps won't kill the enemies outright (save if it were placed on water), trapped enemies can be quickly finished off while they're vulnerable.
+*[[Head Master]] allows the player to pick off shocked enemies more quickly, as they will be relatively immobile while electrified.
+*[[Nitro Vest]] will increase the radius of explosive weapons, allowing the player to catch multiple shocked enemies at a time with a single explosive round if Shock Chain Aid has been purchased.
+*[[Overkill]] shocks enemies around a target killed with excessive damage, essentially functioning as a free Shock Chain Aid upgrade. It can also be used to extend the range of the Vigor even after said upgrade has been purchased.
+*[[Quick Handed]] will minimize reloading times when attacking shocked enemies, allowing the player to make the most of the Vigor's effects.
+*[[Rising Bloodlust]] is particularly effective when killing shocked enemies with weapons that deal continuous damage, as every subsequent target will die in less time than the previous victim.
+*[[Shock Jacket]] provides the very same electrifying effects as Shock Jockey.
+*[[Storm]] will prolong the effects of Shock Jockey after killing a shocked enemy, increasing the Vigor's effectiveness per cast.
+*[[Tunnel Vision]] is especially effective against shocked targets, as the player will be at leisure to aim at them while they are unable to retaliate.
+*[[Urgent Care]] will allow the player to at least partially recharge their [[Shield]]s while nearby enemies are stunned.
+
+===Animation===
+[[File:Vigor shock jockey.gif|frame|left|''First time drinking Shock Jockey animation.'']]
+{{Clr}}
+
+===Gallery===
+
+====Pre-Release Images and Concept Art====
+<gallery>
+1000.png|''The original appearance of Shock Jockey.''
+DemoShockCombo.PNG|''Shock Jockey combo with rain cloud in early footage''
+qo2tLem3dpA.jpg|''Shock Jockey and Murder of Crows concept art.''
+shock jockey.jpg|''The Shock Jockey logo on a t-shirt from Forbidden Planet.''
+Shock Jockey Advertisement.png|''An in-game advertisement for Shock Jockey.''
+Shock jockey ir.png|''Icon from ''[[BioShock Infinite: Industrial Revolution|Industrial Revolution]].
+</gallery>
+
+====Gameplay====
+<gallery>
+ShockJockey Vigorfair.png|''Shock Jockey being demonstrated at the Fairgrounds.''
+ShockJockey Idle.png|''Shock Jockey Idle.''
+ShockJockey Cast.png|''Shock Jockey Casting.''
+ShockJockey Charging.png|''Shock Jockey Charging.''
+ShockJockey Projectile.png|''Shock Jockey Trap Projectile.''
+ShockJockey Trap.png|''Shock Jockey Traps.''
+ShockJockey MurderCrow Combo.png|''Crow infused with Shock Jockey.''
+BIPossShockcombo.png|''Shock Jockey & Possession combo.''
+ShockJockey Victim.png|''Soldier killed by Shock Jockey.''
+FinkGenerator ShockJockey.png|''Gondola generator powered with Shock Jockey.''
+ShockJockey Generator.png|''Shock Jockey generator in Factory.''
+</gallery>
+
+===Behind the Scenes===
+*This ability is the successor to the [[Electro Bolt]] [[Plasmid]] from ''[[BioShock]]'' and ''[[BioShock 2]]'', and is almost identical to it in functionality. In early trailers and screenshots, it was also identical in appearance, with the crystals growing from the skin only being added later. 
+*Shock Jockey is a play on the radio term [[wikipedia:Shock jock|shock jock]], used to describe disc jockeys whose mannerisms come off as offensive to their listeners. Its bottle, on the other hand, features a jockey riding a lightning bolt.
+*The icon appears to be the Hand of Zeus holding a bolt of thunder. Zeus is also mentioned by the [[Veni! Vidi! Vigor!]] vending machine.
+*Shock Jockey is also named Volt Swarm in the game's files.
+*The [[Soldier's Field Welcome Center|Welcome Center]] at the [[Soldier's Field]] boardwalk features a shutter gate powered by a Shock Jockey machine. When Booker walks close to it, the machine shorts out and the gate shuts. Once Booker has obtained the aforementioned Vigor in the Hall of Heroes, he can return to the Welcome Center, where he can use the ability on the machine to power it back up. However, when done, the gate still doesn't open.
+*[[Automated Stallion]]s are powered by Shock Jockey.
+*In the [[Downloadable Content|downloadable content]] ''[[Clash in the Clouds]]'', Shock Jockey can be purchased from the vending machines in the [[The Columbian Archeological Society|Columbian Archeological Society]] for 500 [[Silver Eagle]]s.
+
+{{Clr}}
+==''Burial at Sea'' - Episode 1==
+[[File:Shockjockeyposterrapture_bsi.png|thumb|200px|''Shock Jockey advertisement in [[Rapture]].'']]
+{{Main|Burial at Sea - Episode 1}}
+Shock Jockey makes a return as a drinkable [[Plasmid]] in the ''[[BioShock Infinite]]'' [[Downloadable Content|downloadable content]] ''[[Burial at Sea - Episode 1]]''. Since Shock Jockey functions the same as the [[Electro Bolt]] Plasmid, it can also be cast on short-circuited switches to unlock doors just like in ''[[BioShock]]'' and ''[[BioShock 2]]''. This version uses more [[EVE]] than its Columbian counterpart uses Salts. Also, unlike the Columbian version of Shock Jockey, enemies killed with the Rapture variant do not turn to ash.
+{{Clr}}{{Vigorinfo
+|icon = [[File:ShockJockeyIcon.png|250px]]
+|name = Shock Jockey
+|cast = Shocks the target, temporarily stunning them and causing them to take double damage from all attacks. Enemies in contact with water take heavy damage over a small period of time. Can be used to activate machinery.
+|charged = Lays down a cluster of 5 electric traps across a small area. If an enemy gets too close, the nearest trap will self-destruct and electrify the target.
+|cost = 1/3 of base [[EVE]] (Cast), 2/3 of base EVE (Trap)
+|manifestation = Several crystals emerge from Booker's hand as an electrical current runs through them.
+|upgrade1 = '''Shock Jockey Bounce''' - Causes missed attacks to ricochet in the direction fired and possibly hit a target. Cost: $140
+|upgrade2 = '''Shock Chain Aid''' - Adds ability to chain lightning strikes from one enemy to others. Cost : $100}}{{Clr}}
+
+{{Plasmids}}
+[[Category:BioShock Infinite Vigors]]
+[[Category:Burial at Sea - Episode 1 Plasmids]]

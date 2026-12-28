@@ -227,6 +227,11 @@ blockquote cite {
 	font-family: var( --font-family-base );
 }
 
+/* Text that keeps its own line breaks, such as letters, lyrics and credits */
+.bw-lines p {
+	white-space: pre-line;
+}
+
 /* Selected text: dark on gold in both modes, also in the editors */
 ::selection,
 .ve-ce-attachedRootNode::selection,

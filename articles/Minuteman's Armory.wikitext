@@ -1,0 +1,285 @@
+{{Games|BioI|CitC|BaSE2}}
+==''BioShock Infinite''==
+''[[File:BSI16.png|thumb|176px|Minuteman's Armory Vending Machine]]''
+The '''Minuteman's Armory''' is one of [[columbia|Columbia's]] [[Vending Machines (Columbia)|vending machines]] in ''[[BioShock Infinite]]'' which only sells weapon upgrades at for an expensive cost in [[Silver Eagle]]s. Each weapon features four upgrades (except for the [[Crank Gun]], which has none), including two damage boosts. The machines are refilled with new upgrades as [[Booker DeWitt]] progresses through [[Columbia]].
+
+===List of Prices===
+The following are all weapon upgrades sold at the Minuteman's Armory, their prices and first appearance in ''BioShock Infinite''.
+
+{|class="sortable pricelist"
+<!--Pistol-->
+|- valign=center
+!class="header"|[[File:BSI Weapons 3.png|thumb|50px|left]] [[Pistol (Columbia)|Pistol]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Clip Increase|275|Increases clip size by 50%|[[Battleship Bay]]}}
+{{PriceList|type=upgrade|Damage Boost 1|199|Increases damage by 25%|[[Hall of Heroes]]}}
+{{PriceList|type=upgrade|Ammo Increase|404|Increases reserve ammo by 50%|[[Finkton Docks]]}}
+{{PriceList|type=upgrade|Damage Boost 2|199|Increases damage by 25%|[[Factory]]}}
+<!--Machine Gun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 13.png|thumb|50px|left]] [[Machine Gun (Columbia)|Machine Gun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|236|Increases damage by 25%|[[Soldier's Field]]}}
+{{PriceList|type=upgrade|Accuracy Boost|512|Reduces weapon spread by 75%|Hall of Heroes}}
+{{PriceList|type=upgrade|Clip Increase|391|Increases clip size by 100%|Finkton Docks}}
+{{PriceList|type=upgrade|Damage Boost 2|239|Increases damage by 25%|Factory}}
+<!--Shotgun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 5.png|thumb|50px|left]] [[Shotgun (Columbia)|Shotgun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|255|Increases damage by 25%|Finkton Docks}}
+{{PriceList|type=upgrade|Reload Increase|456|Decreases reload time by 50%|Finkton Docks}}
+{{PriceList|type=upgrade|Damage Boost 2|255|Increases damage by 25%|[[Emporia]]}}
+{{PriceList|type=upgrade|Spread Boost|360|Increases cone width by 20%|[[Downtown Emporia]]}}
+<!--Carbine-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 11.png|thumb|50px|left]] [[Carbine]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|357|Increases damage by 25%|Hall of Heroes}}
+{{PriceList|type=upgrade|Clip Increase|484|Increases clip size by 50%|Finkton Docks}}
+{{PriceList|type=upgrade|Recoil Decrease|333|Decreases recoil by 60%|Factory}}
+{{PriceList|type=upgrade|Damage Boost 2|357|Increases damage by 25%|Emporia}}
+<!--Heater-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 10.png|thumb|50px|left]] [[Shotgun (Columbia)#Heater|Heater]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Reload Increase|752|Increases cone width by 20%|Emporia}}
+{{PriceList|type=upgrade|Damage Boost 2|554|Increases damage by 25%|Downtown Emporia}}
+{{PriceList|type=upgrade|Spread Boost|467|Increases damage by 25%|Downtown Emporia}}
+<!--RPG-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 4.png|thumb|50px|left]] [[RPG]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|385|Increases damage by 25%|Hall of Heroes}}
+{{PriceList|type=upgrade|Clip Increase|816|Increases clip size by 50%|Hall of Heroes}}
+{{PriceList|type=upgrade|Damage Boost 2|404|Increases damage by 25%|Emporia}}
+{{PriceList|type=upgrade|RPG speed Boost|333|Increases RPG projectile speed by 100%|Downtown Emporia}}
+<!--Sniper Rifle-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 6.png|thumb|50px|left]] [[Sniper Rifle]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|349|Increases damage by 25%|Hall of Heroes}}
+{{PriceList|type=upgrade|Fire Rate Boost|654|Increases fire rate by 100%|Finkton Docks}}
+{{PriceList|type=upgrade|Recoil decrease|288|Reduces recoil by 50%|Finkton Docks}}
+{{PriceList|type=upgrade|Damage Boost 2|349|Increases damage by 25%|Factory}}
+<!--Volley Gun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 2.png|thumb|50px|left]] [[Volley Gun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|522|Increases damage by 25%|Finkton Docks}}
+{{PriceList|type=upgrade|Radius Increase|536|Increases explosion radius by 50%|Downtown Emporia}}
+{{PriceList|type=upgrade|Damage Boost 2|522|Increases damage by 25%|Downtown Emporia}}
+{{PriceList|type=upgrade|Clip Increase|740|Increases clip size by 100%|Downtown Emporia}}
+<!--Hand Cannon-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 12.png|thumb|50px|left]] [[Hand Cannon]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|448|Increases damage by 25%|Factory}}
+{{PriceList|type=upgrade|Reload Increase|656|Increases reload speed by 50%|Factory}}
+{{PriceList|type=upgrade|Damage Boost 2|448|Increases damage by 25%|Emporia}}
+{{PriceList|type=upgrade|Recoil Decrease|350|Decreases recoil by 20%|Downtown Emporia}}
+<!--Repeater-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 8.png|thumb|50px|left]] [[Machine Gun (Columbia)#Repeater|Repeater]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Recoil Decrease|711|Decreases recoil by 50%|Emporia}}
+{{PriceList|type=upgrade|Damage Boost 2|416|Increases damage by 25%|Downtown Emporia}}
+{{PriceList|type=upgrade|Clip Increase|449|Increases clip size by 100%|Downtown Emporia}}
+<!--Burstgun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 7.png|thumb|50px|left]] [[Carbine#Burstgun|Burstgun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Damage Boost 1|423|Increases damage by 25%|Factory}}
+{{PriceList|type=upgrade|Recoil Decrease|822|Decreases recoil by 50%|Downtown Emporia}}
+{{PriceList|type=upgrade|Damage Boost 2|423|Increases damage by 25%|Downtown Emporia}}
+{{PriceList|type=upgrade|Ammo Increase|672|Increases reserve ammo by 50%|Downtown Emporia}}
+<!--Hail Fire-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 9.png|thumb|50px|left]] [[Volley Gun#Hail Fire|Hail Fire]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Radius Increase|415|Increases clip size by 60%|Downtown Emporia}}
+{{PriceList|type=upgrade|Damage Boost 2|688|Increases damage by 25%|Downtown Emporia}}
+{{PriceList|type=upgrade|Clip Size|399|Increases explosion radius by 100%|Downtown Emporia}}
+|}
+
+====REMEMBER!====
+Though the Minuteman's Armory can have multiple upgrades purchased from it at once, not all upgrades can be purchased in one game (for a total of $21984), and some may not be suited toward the player's playing style. Consider saving your Silver Eagles for other weapon upgrades, or for [[Vigor]] upgrades.
+
+===Quotes===
+*''Ammunition, weaponsmithing, all kinds of deadliness.''
+*''It's your home. If you don't protect it now, who will?''
+*''Would you rather be deadly? Or dead?''
+*''Got empty pockets? Best keep on walking.''
+*''What are you going hunting for with that? Caterpillar?''
+*''Desperate times, desperate measures. Protect your women and your treasures.''
+*''You call that a gun? Heh. That ain't no gun.''
+
+===Gallery===
+<gallery>
+BI MinutemanArmory VendingUI.png|''The vending screen of Minuteman's Armory.''
+BI Destroyed Minuteman Shantytown.png|''The Minuteman's Armory destroyed by paupers in Shantytown.''
+</gallery>
+
+===Behind the Scenes===
+*The name of this vending machine (and the animatronic atop it) is a reference to the Minutemen from the American Revolution.
+[[File:MinutemanArmoryPttPConcept.jpg|thumb|150px|''The "Power to the People" Concept.'']]
+*This machine could be considered as the Columbia counterpart to the [[Power to the People]] vending machines of [[Rapture]], as they both provide weapon upgrades for the player.
+**In addition, early concept art reveals that the machine was originally called "Power to the People," by Chris Chaproniere.<ref>[https://www.artstation.com/artwork/G8ooV Chris Chaproniere's ArtStation Profile]</ref>
+*This vending machine looks like the [[Dollar Bill]], with a change of uniform and vending machine colors.
+*Like all vending machines in the game, the Minuteman's Armory can be [[Possession|Possessed]] to give up a certain amount of Silver Eagles.
+*When all upgrades available have been purchased, the machine turns off.
+*Fully upgraded, the Pistol will become gold-plated regardless of whether the [[BioShock Infinite Season Pass|Season Pass]] has been purchased or not.
+
+===References===
+<references/>
+
+{{Clr}}
+==''Clash in the Clouds''==
+'''Minuteman's Armory''' vending machines can be found at [[the Columbian Archeological Society]] in ''[[BioShock Infinite|BioShock Infinite's]]'' [[Downloadable Content|downloadable content]], ''[[Clash in the Clouds]]'', between waves and in the hub area. They can only be used once at least one wave has been completed. They sell all weapon upgrades available in ''BioShock Infinite'' with the exception of special upgrades granted by other DLC.
+
+===List of Prices===
+The following are all weapon upgrades sold at the Minuteman's Armory.
+
+{|class="sortable pricelist"
+<!--Pistol-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 3.png|thumb|50px|left]] [[Pistol (Columbia)|Pistol]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Clip Increase|15|Increases clip size by 50%}}
+{{PriceList|type=upgrade|Damage Boost 1|100|Increases damage by 25%}}
+{{PriceList|type=upgrade|Ammo Increase|45|Increases reserve ammo by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|200|Increases damage by 25%}}
+<!--Machine Gun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 13.png|thumb|50px|left]] [[Machine Gun (Columbia)|Machine Gun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|400|Increases damage by 25%}}
+{{PriceList|type=upgrade|Clip Increase|450|Increases clip size by 100%}}
+{{PriceList|type=upgrade|Accuracy Boost|600|Reduces weapon spread by 75%}}
+{{PriceList|type=upgrade|Damage Boost 2|1300|Increases damage by 25%}}
+<!--Shotgun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 5.png|thumb|50px|left]] [[Shotgun (Columbia)|Shotgun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|200|Increases damage by 25%}}
+{{PriceList|type=upgrade|Reload Increase|300|Decreases reload time by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|450|Increases damage by 25%}}
+{{PriceList|type=upgrade|Spread Boost|800|Increases cone width by 20%}}
+<!--Carbine-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 11.png|thumb|50px|left]] [[Carbine]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|800|Increases damage by 25%}}
+{{PriceList|type=upgrade|Recoil Decrease|1300|Decreases recoil by 60%}}
+{{PriceList|type=upgrade|Clip Increase|484|Increases clip size by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|357|Increases damage by 25%}}
+<!--Heater-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 10.png|thumb|50px|left]] [[Shotgun (Columbia)#Heater|Heater]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|554|Increases damage by 25%}}
+{{PriceList|type=upgrade|Reload Increase|752|Increases cone width by 20%}}
+{{PriceList|type=upgrade|Damage Boost 2|554|Increases damage by 25%}}
+{{PriceList|type=upgrade|Spread Boost|467|Increases damage by 25%}}
+<!--RPG-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 4.png|thumb|50px|left]] [[RPG]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|385|Increases damage by 25%}}
+{{PriceList|type=upgrade|Clip Increase|816|Increases clip size by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|404|Increases damage by 25%}}
+{{PriceList|type=upgrade|RPG speed Boost|333|Increases RPG projectile speed by 100%}}
+<!--Sniper Rifle-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 6.png|thumb|50px|left]] [[Sniper Rifle]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|800|Increases damage by 25%}}
+{{PriceList|type=upgrade|Recoil decrease|1300|Reduces recoil by 50%}}
+{{PriceList|type=upgrade|Fire Rate Boost|2100|Increases fire rate by 100%}}
+{{PriceList|type=upgrade|Damage Boost 2|2200|Increases damage by 25%}}
+<!--Volley Gun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 2.png|thumb|50px|left]] [[Volley Gun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|522|Increases damage by 25%}}
+{{PriceList|type=upgrade|Radius Increase|536|Increases explosion radius by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|522|Increases damage by 25%}}
+{{PriceList|type=upgrade|Clip Increase|740|Increases clip size by 100%}}
+<!--Hand Cannon-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 12.png|thumb|50px|left]] [[Hand Cannon]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|400|Increases damage by 25%}}
+{{PriceList|type=upgrade|Reload Decrease|500|Increases reload speed by 50%}}
+{{PriceList|type=upgrade|Recoil Decrease|650|Decreases recoil by 20%}}
+{{PriceList|type=upgrade|Damage Boost 2|1100|Increases damage by 25%}}
+<!--Repeater-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 8.png|thumb|50px|left]] [[Machine Gun (Columbia)#Repeater|Repeater]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|400|Increases damage by 25%}}
+{{PriceList|type=upgrade|Recoil Decrease|500|Decreases recoil by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|416|Increases damage by 25%}}
+{{PriceList|type=upgrade|Clip Increase|449|Increases clip size by 100%}}
+<!--Burstgun-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 7.png|thumb|50px|left]] [[Carbine#Burstgun|Burstgun]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|423|Increases damage by 25%}}
+{{PriceList|type=upgrade|Recoil Decrease|822|Decreases recoil by 50%}}
+{{PriceList|type=upgrade|Damage Boost 2|423|Increases damage by 25%}}
+{{PriceList|type=upgrade|Ammo Increase|672|Increases reserve ammo by 50%}}
+<!--Hail Fire-->
+|-valign=center
+!class="header"|[[File:BSI Weapons 9.png|thumb|50px|left]] [[Volley Gun#Hail Fire|Hail Fire]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Damage Boost 1|688|Increases damage by 25%}}
+{{PriceList|type=upgrade|Radius Increase|415|Increases clip size by 60%}}
+{{PriceList|type=upgrade|Damage Boost 2|688|Increases damage by 25%}}
+{{PriceList|type=upgrade|Clip Size|399|Increases explosion radius by 100%}}
+|}
+
+{{Clr}}
+==''Burial at Sea'' - Episode 2==
+The '''Minuteman's Armory''' appears in the [[Factory]] among other unusable [[Vending Machines (Columbia)|vending machines]].
+
+{{Vendingmachine}}
+[[Category:BioShock Infinite]]
+[[Category:Columbia Businesses]]
+[[Category:Vending Machines]]

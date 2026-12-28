@@ -1,0 +1,205 @@
+{{Games|BioI|CitC|BaSE1|BaSE2}}[[File:Randomtear.jpg|thumb|250px|''A Common Tear.'']]
+
+{{Quote|…there's a world of difference between what we see, and what is.|Elizabeth, explaining her knowledge of Tears to Booker|BioShock Infinite}}
+
+A '''Tear''' is a rip in dimensional time and space, revealing an alternate universe, which does not exist in the current world of [[Columbia]].<ref>[http://www.joystiq.com/2011/05/23/bioshock-infinite-preview-tears-in-the-sky-line/ BioShock Infinite preview: Tears in the Sky-line] on Joystiq.com</ref> Every inhabitant of Columbia is able to see Tears, but [[Elizabeth]] and the Lutece twins are the only ones able to create and interact with them. When tapping into these Tears, she is able to transport objects from the other side to the current world.
+
+Throughout his adventure in Columbia, [[Booker DeWitt]] may encounter multiple Tears to help him fight back against the city's inhabitants. Elizabeth is able to transport these to Columbia's world at Booker's request.
+
+==History==
+In 1890, quantum-physicist [[Rosalind Lutece]] discovered a method of suspending an atom indefinitely, naming it the Lutece Field.<ref>Rosalind Lutece's [[Voxophone]]: [[A City, Suspended]]</ref> Father [[Zachary Hale Comstock|Zachary Comstock]] was inspired by his "vision" of the Archangel Columbia commanding him to build a city of perfection in the name of God. Utilizing Lutece's mechanism, he set out to build the City of Columbia for his Project Icarus.
+
+The US Government, after Comstock demonstrated what could be done, saw Columbia as an opportunity to spread the ideals of American society and success. They drafted Rosalind and her technology to make the floating city a reality.
+
+By 1893, when Columbia finished construction, Rosalind discovered that an atom she was observing in her Lutece Field was being observed from an alternate universe. In that dimension was an alternate reality twin brother, [[Robert Lutece|Robert]]. They managed to communicate, through the atom being observed, by turning the Lutece Field on and off as [[Wikipedia:Morse Code|Morse Code]].<ref>Rosalind Lutece's Voxophone: [[Whispers Through the Walls]]</ref> The two managed to design a [[Lutece Device|device]] capable of reaching other dimensions in the fabric of space and time and opening portals between them. These opened portals, or windows, to other dimensions are what were to be called Tears.
+
+After the creation of the device, Zachary Comstock utilized the machine to maintain his status as a religious leader and prophet of the city. By using the device, he could see every possible future and outcome of Columbia and its people. However, overexposure to the device by frequently observing the multiverse caused Comstock's physical form to dissipate and blur, thus resulting in him aging rapidly. Despite being around twenty years old, Comstock had the physical attributes and appearance of a middle-aged man. Comstock soon discovered he had become sterile, and saw in a Tear that Columbia would fall without a proper heir.
+
+Rosalind proposed to Comstock that they simply travel to a dimension in which an alternate healthy version of himself had conceived a child. Robert revealed that the Comstock in his universe remained Booker DeWitt, who was also fit, due to not taking the life-changing baptism Comstock had. Comstock entered that universe with Robert and, by using him as an agent, offered to erase DeWitt's debts in exchange for his newborn daughter, Anna. DeWitt obliged but soon regretted his decision and went after them to get his daughter back. DeWitt found Comstock, Anna, and Robert about to enter the Tear and a struggle ensued. Comstock gained the upper hand, though, and pulled Anna through, with the Tear closing on Anna's finger and severing it.
+
+Robert and Anna were then brought through to Comstock and Rosalind's universe and Anna was renamed Elizabeth, becoming Comstock's heir. Shortly after bringing Elizabeth through, it was discovered that she had the ability to open Tears to other dimensions just as the machine had done. Because Elizabeth's body was separate in two realities at once, her physical form was spread out across the dimensional space. With Elizabeth's power and the machine's usage, the overall fabric of space and time became shredded. All around Columbia, Tear anomalies began to appear &mdash; connections to other realities. Citizens of Columbia could see through these Tears, and some used them to plagiarize works and inventions that were seen in said Tears. This knowledge greatly furthered the progress of Columbia's technologies and their resulting wonders.
+
+==''BioShock Infinite''==
+[[File:Tearforfear.jpg|thumb]]
+{{Main|BioShock Infinite}}
+At several points in the game, Elizabeth and Booker choose, for various reasons, to step through Tears, rather than bring the contents of a Tear to them. These Tears take them into alternate universes in which critical events occurred differently. Elizabeth has limited control over what kind of world these Tears lead to (she always thought of them as a form of wish fulfillment), but is unable to open a Tear leading back to a previous universe, making Tear travel a one-way journey. These Tears are occasionally unstable, leaving people who were nearby in either universe in a state of flux, which is especially traumatic if they are dead in the previous reality.
+
+Rosalind Lutece devised a way of making and opening Tears through technological means, and opened one to bring her "brother" (her alternate self) Robert to her world. During an attempt on their lives, Rosalind and Robert Lutece were scattered across the multiverse, and became able to create and open Tears without using their device. The Tear experience (at least the first trip) can be traumatic for the one crossing over and can cause amnesia, and often result in new memories being formed from old ones. The Tear created by the prototype device that allowed Robert to enter Columbia seems to work slightly different than other Tears seen in the game. Not only does it appear somewhat different, it allows people to enter another reality without suffering the negative effects associated with a "normal" Tear. However, if the Tear closes and the person has stayed in the alternate reality, then the negative effects will occur as normal as seen with Robert Lutece when he didn't get sick until after the Tear had closed. For Comstock his prolonged exposure to the Lutece device cost him his fertility, health and sanity, but no one else exposed to Tears is known to have suffered from similar problems. The [[Boy of Silence|Boys of Silence]] have a limited use of Tears, and can use them to phase minions in and out of space-time to fight enemies.
+
+==''Burial at Sea - Episode 1''==
+{{Main|Burial at Sea - Episode 1}}
+Tears began to appear in [[Rapture]] after Elizabeth entered the city. The Tears did not go unnoticed by Rapture's populace; however, many believed they were simply a hallucination brought on by the 'Plasmid Blues', or one of the many strange sights to be had in the city of tomorrow. In an alternate universe, [[Jeremiah Fink]] used the Tears to plagiarize Rapture's technology. Tears that opened up to the Columbia timeline began appearing in Rapture by the mid-1950s. This caught the attention of biologist [[Yi Suchong|Dr. Yi Suchong]], who was initially shocked when he saw Fink plagiarizing his own work. In a form of payback, Suchong stole Fink's idea for [[Vigor]]s and marketed them to Fontaine as "drinkable plasmids". Some of these [[Plasmid]]s were stored at Fontaine's department store, including [[Shock Jockey]] and [[Old Man Winter]]. It is likely that most of them were never manufactured in bulk (some of them were planned to be released by 1959, when the civil war broke out). Suchong also managed to gain glimpses of Columbia, and hypothesized that the source of the "phenomena" was a strange young woman who appeared and disappeared from the Tears.
+
+The Tears functioned with almost the same mechanics, save for several new functions. They could bring objects from Columbia into Rapture, such as Freight Hooks, weapons, turrets, and even Motorized Patriots. The Tears also opened up to other time periods, possibly outside of both Rapture and Columbia &mdash; Samurai from Feudal Japan could be brought into 1950s Rapture.
+
+==''Burial at Sea - Episode 2''==
+{{Main|Burial at Sea - Episode 2}}
+Soon after the ending of the previous episode, Elizabeth is killed by the same Big Daddy that killed Comstock. Due to this she has lost her Tear-abilities. However, Dr. Yi Suchong built his own Lutece Device and reopened the Tear Elizabeth used to travel to Rapture, in the [[Silver Fin Restaurant]]. In order to help [[Atlas]] escape the department store, as an attempt to rescue [[Sally]], Elizabeth must travel back to Columbia via the Tear in the Silver Fin to obtain the [[Lutece Particle]]. But the Lutece Device has been vandalized and must be fixed before she can return. When she entered Columbia, she finds herself on ''[[The First Lady]]'' and easily gets the particle, but when she tries to go back to Rapture, Suchong blocks the Tear and blackmails her to get him a [[Hair Sample]], in exchange she can return.
+
+==Types of Tears==
+In battles, the player will be presented with choices of what type of Tear Elizabeth should open. Once one of them is activated, the others will become temporarily unavailable. Some Tears appear individually and are only limited by Elizabeth's inability to open Tears for a set period of time.
+
+===Supplies===
+Opening a Tear of this type will bring in items that can be used as supplies or even a [[Vending Machines (Columbia)|vending machine]].
+
+====Salts====
+{{Main|Salts}}
+This variation will bring forth a barrel full of [[Salts]] to refill the player's [[Vigor]] bar.
+
+====Medical Kits====
+{{Main|Medical Kit}}
+This variation will bring forth a crate full of medical supplies or a broken Medical Kit vending machine to fill the player's health to full.
+
+===Cover===
+Opening a Tear of this type will bring an object primarily used as cover by the player.
+
+===Freight Hook===
+These Tears will summon a [[Freight Hook]], which Booker can latch onto with his [[Sky-Hook]]. In the ''[[BioShock Infinite]]'' [[Downloadable Content|downloadable content]] ''[[Burial at Sea - Episode 1]]'', Art Deco lighting sconces that function just like freight hooks may be summoned.
+
+===Weapons===
+Opening a Tear of this type will bring in barrels or crates of weapons, or munitions to the player. The type of munitions provided varies. These Tears, coupled with destroying a Motorized Patriot, are the only ways to get ammunition for the [[Crank Gun|Peppermill]].
+
+====Gun Automaton====
+{{Main|Gun Automaton}}
+This variation will bring in a friendly Machine Gun Automaton that does not require [[Possession]] to fight for the player.
+
+====Rocket Automaton====
+{{Main|Rocket Automaton}}
+This variation can be used to warp in a friendly Rocket Automation that does not require Possession to fight on behalf of the player.
+
+====Mosquito====
+{{Main|Mosquito}}
+This variation will bring in a friendly flying turret, known as a Mosquito. Like the other machines, it doesn't need Possession.
+
+====Motorized Patriot====
+{{Main|Motorized Patriot}}
+This variation summons a friendly Motorized Patriot to fight for the player until its destruction, or at least until Elizabeth is ordered to open another Tear.
+
+===Environmental Manipulators===
+Some Tears bring environmental hazards into the environment, allowing Booker to make use of certain [[Vigor]]s to use them to great effect.
+
+====Oil Slick====
+{{Main|Oil Slick}}
+Brings in a puddle of flammable oil into the environment, which can be ignited with [[Devil's Kiss]].
+
+====Water Puddle====
+{{Main|Water Puddle}}
+Brings in a pool of water from a busted fire hydrant. Electrifying it with [[Shock Jockey]] will cause it to electrify enemies in contact with the pool to be shocked for massive damage.
+
+====Tesla Coil====
+{{Main|Tesla Coil}}
+Warps in a powerful Tesla Coil, which will shock any enemies nearby. Any enemies under the effects of [[Undertow]] will be dealt extra damage.
+
+===Decoy===
+This Tear will bring in a stationary version of Booker that distracts enemies from the player's location while they attempt to attack it.
+
+===Food===
+In [[Shantytown]], a Tear will bring in a supply of food sacks to draw away people banging away on a vending machine, allowing the player to scoop up some [[Silver Eagle]]s without creating a conflict.
+
+===Samurai===
+{{Main|Samurai}}
+Only appearing in ''[[Burial at Sea - Episode 1]]'', a Samurai is a helpful ally, and it functions and attacks the same way as [[Thuggish Splicer]]s. This ally is useful to distract enemies and can take many hits before falling.
+
+===Old Man Winter===
+Only appearing in ''Burial at Sea - Episode 1'', this Tear is required to gain access to [[Old Man Winter]] and progress through the story.
+
+===[[EVE Dispenser]]===
+Only appearing in ''Burial at Sea'', a [[Pneumo Tube]] can be brought in to Rapture, giving the player a phial of [[EVE]].
+
+==Gallery==
+===Pre-Game Images===
+<gallery>
+Tear Failed.jpg|''Elizabeth opens a Tear to an alternate 1983.''
+BS Infinite Revenge.jpg|''Elizabeth and Booker are shocked as the Tear reveals a different place in time.''
+E32011Tear1.png|''Tear showing a Sky-Line cargo crate.''
+E32011Tear2.png|''Tear showing a Columbia Mail wagon.''
+E32011Tear3.png|''Tear showing a pile of munitions.''
+E32011Tear4.png|''Tear showing a wagon.''
+BS Infinite Open Tear.jpg|''Elizabeth, asking Booker if she should bring the cargo from the Tear.''
+E32011TearOpen1.png|''The cargo, as brought into the world through the Tear.''
+BioI Paul Presley Trolly Model.jpg|''The trolley model used for the cargo Tear.''
+E32011TearOpen2.png|''Tear bringing a pure white horse into the world.''
+E32011TearOpen3.png|''Tear brought a brown horse with white patches into the world.''
+E32011TearOpen4.png|''Tear shows a horse similar to the first, but now with show horse equipment. This horse does not appear in the final version of the game.''
+E32011TearCover.png|''An early design for directions to open a Tear, as seen in the E3 2011 Gameplay Trailer. Cover variant.''
+E32011TearWeapons.png|''Weapons variant.''
+</gallery>
+
+===In-Game Events===
+<gallery>
+Lucete Statue Switch-1.png|''A statue of Robert Lutece changing via a Tear into Rosalind Lutece.''
+BI Monument LizParis.png|''Elizabeth opens Tear to Paris, as a fire truck approaches.''
+Elizabethtear.png|''Elizabeth opening a Tear in an elevator to an apartment's windowed wall.''
+BI Tear ChenLin Gone.png|''Tear leading to an alternate universe of Columbia #1.''
+ElizabethTears.png|''Tear leading to an alternate universe of Columbia #2.''
+BI RedTear Magical Melodies.png|''A "Time Tear" in [[Magical Melodies]].''
+BI BallonsWorld Tear.png|''Balloons summoned through a Tear.''
+BI MusicMarch Tear.png|''Music Bands summoned through a Tear.''
+BI TrainRunning Tear.png|''Passing train summoned through a Tear.''
+BI Archway Tear.png|''Archway summoned through a Tear.''
+BI Liz Tear Skyline.png|''A Sky-Line summoned through a Tear.''
+TearZeppelin.png|''A Zeppelin summoned through a Tear.''
+BI Shanty Tear Foods.png|''A food sacks summoned through a Tear.''
+BI Tear Lock.png|''Lock summoned through a Tear.''
+BI Tear Tornado.png|''Tear to a Midwestern field ravaged by a gale.''
+BI ComstockHouse Tear to Future.png|''Tears outside of Comstock House.''
+OLDMW.png|''A bottle of Old Man Winter in a Tear.''
+2013-11-14 00120.jpg|''A Tear in the [[Lutece Labs]] leading to Rapture.''
+Suchong's device.png|''A Tear in Suchong's lab leading to Columbia.''
+</gallery>
+
+===Supplies===
+<gallery>
+BI Tear Discount VendingM.png|''A discount [[Dollar Bill]] vendor brought in through a Tear.''
+CIC Tear Medkit VendingM.png|''A broken medkit machine summoned through a Tear.''
+CIC Medical Kit Tear.png|''A crate of medical kits found within a Tear.''
+Salt Crate.png|''A barrel of Salts from a Tear.''
+CIC Vox Cache Tear Salt1.png|''A display of Salts in [[The OPS Zeal]] within a Tear. #1''
+CIC Vox Cache Tear Salt2.png|''A display of Salts in The OPS Zeal within a Tear. #2''
+BaS1 Tear Eve Dispensor.png|''EVE Pneumo Tube summoned through a Tear.''
+</gallery>
+
+===Weapons===
+<gallery>
+CIC EveryFounderVox WeaponCrate.png|''Weapon crates summoned through a Tear.''
+BI Tear PepperRPG Fireplace.png|''Tear fireplace contained weapon #1.''
+BI Tear SniperBustCarbine Fireplace.png|''Tear fireplace contained weapon #2.''
+CIC Tear Patriot.png|''A Motorized Patriot summoned from a Tear (Note the green lights and American flags).''
+BioShockInfinite 2015-06-08 13-48-19-388.png|''A Mosquito summoned through a Tear.''
+Gunautomationrapture bi.png|''A Machine Gun Automaton summoned through a Tear.''
+Rocket Turret.png|''A Rocket Automaton summoned through a Tear.''
+BI Cover with Turret tear.png|''The Tear summoning both turret and cover.''
+BaS1 Samurai Tear1.png|''Samurai summoned through a Tear.''
+</gallery>
+
+===Environmental Manipulators===
+<gallery>
+Tearreality.png|''First Freight Hook within a Tear.''
+BI Triple FreightHook.png|''The Tear summoning 3 freight hooks at once.''
+BI Small FreightHook.png|''Small freight hook summoned through a Tear.''
+CIC Big FreightHook.png|''Big freight hook with balcony summoned through a Tear.''
+CIC Tear Cover3.png|''A Cover summoned through a Tear #1.''
+BI Tear Cover variant.png|''A Cover summoned through a Tear #2.''
+CIC Tear Cover2.png|''A Cover summoned through a Tear #3.''
+CIC Tear Cover1.png|''A Cover summoned through a Tear #4.''
+CIC Tesla Coil Tear.png|''A Tesla Coil summoned through a Tear.''
+BioShock Infinite PuddlePower.png|''A water puddle summoned through a Tear.''
+BioShock Infinite ExxonValdez.png|''An oil spill summoned through a Tear.''
+BSI28.png|''A Decoy of Booker.''
+</gallery>
+
+==Behind the Scenes==
+*According to an article from Gamasutra, the massive Tear that opens after Elizabeth's horse revival attempt was originally going to open to a primeval forest, not the 1980s. [[Ken Levine]] felt that world didn't have much of an impact to sell the concept for the Tear, so it was substituted with the 1980s world which reused building models from a canceled Irrational Games project.<ref>[http://gamasutra.com/view/news/36247/Interview_BioShock_Infinites_Strong_Moments_Best_Accidents.php BioShock Infinite's strong Moments, Best Accidents] on Gamasutra</ref>
+*In the factory tailor shop next to the [[Good Time Club]], there is a glowing red "Time Tear" that neither [[Booker DeWitt|Booker]] or [[Elizabeth]] could explain. The song coming from the Tear is "[[Wikipedia:Fortunate Son|Fortunate Son]]" by [[Wikipedia:Creedence Clearwater Revival|Creedence Clearwater Revival]], a song popular during the Vietnam War. This song is later reprised by an unnamed civilian during the Vox revolution.
+*There is another "Time Tear" that is open in the late [[Albert Fink]]'s studio, playing the song "[[Wikipedia:Girls Just Want to Have Fun|Girls Just Want To Have Fun]]" by [[Wikipedia:Cyndi Lauper|Cyndi Lauper]]. Albert had plagiarized the song and turned it into a steam organ ditty, which the player may have previously heard in [[Battleship Bay]].
+*[[Boy of Silence|Boys of Silence]] are the only people besides Elizabeth, the [[Siren]] and the Lutece Twins capable of manipulating Tears, and it is implied they were granted their abilities through painful and mind-warping experimentation.
+*When Elizabeth opens the Tear to [[Paris]] in the 1980s (from the painting of the [[Wikipedia:Eiffel Tower|Eiffel Tower]]), in the cutscene used for the demo/trailer of the game the advertisement for the film shown in the cinema reads "Revenge of the Jedi", while the final version of the game has the more appropriate "La Revanche du Jedi". ''Revenge of the Jedi'' was actually the working title of ''[[Wikipedia:Return of the Jedi|Return of the Jedi]]'' during its production. But it was changed, since the Jedi are not typically seen as vengeful. In 2005, ''[[Wikipedia:Revenge of the Sith|Revenge of the Sith]]'' was released.
+**The song "[[Wikipedia:Everybody Wants to Rule the World|Everybody Wants to Rule the World]]" by [[Wikipedia:Tears for Fears|Tears for Fears]] can be heard playing in the background while the Tear is open.
+*Tears in ''Burial at Sea'' can bring objects from the Columbia timeline into Rapture, such as freight hooks, automatons, guns, and a Motorized Patriot. This is due to the fact that Columbia and Rapture are connected by being the constants in each universe: "There's always a man, there's always a lighthouse, there's always a city".
+
+==References==
+<references/>
+[[Category:BioShock Infinite]]
+[[Category:Clash in the Clouds DLC]]
+[[Category:Burial at Sea DLC]]
+[[Category:BioShock Setting]]

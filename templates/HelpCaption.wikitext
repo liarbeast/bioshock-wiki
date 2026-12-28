@@ -1,0 +1,207 @@
+<includeonly>{{safesubst:#switch:{{safesubst:lc:{{{header|help2}}}}}
+|help2===Help Caption==
+|help3====Help Caption===
+|help4=====Help Caption====
+|bio====''BioShock'' Help Caption===
+|bio2====''BioShock 2'' Help Caption===
+|biohelp4=====''BioShock'' Help Caption====
+|bio2help4=====''BioShock 2'' Help Caption====
+|#default={{{header}}}
+}}
+{{safesubst:#switch:{{{title}}}
+|.50 Caliber Rounds={{Caption|.50 Caliber Rounds are the base ammunition for the Machine Gun.
+
+These bullets will do the job you want, if the job is spraying death at your enemies.}}
+|Anti-Personnel Rounds={{Caption|Anti-Personnel Rounds are an alternate ammunition for the Machine Gun.
+
+These bullets are specially designed to neutralize non-armored targets -- like Splicers.}}
+|Armor-Piercing Rounds={{Caption|Armor-Piercing Rounds are are an alternate ammunition for the Machine Gun.
+
+These bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.
+
+Due to their high penetration, they are capable of shooting through multiple, fleshy targets.}}
+|Alpha Series={{Caption|It took some time to get the Big Daddy formula right. The Alpha Series is evidence of years of false starts. Former test subjects for experimental Plasmids, these poor "volunteers" were then brainwashed and sealed into metal armor. Attempts to pair bond them with Little Sisters failed, leaving them as feral, barely-human wrecks. 
+
+Fiercely territorial, the Alpha Series now wander the halls of Fontaine Futuristics and Persephone Penal Colony, attacking anything that might intrude from the outside -- namely, you. They are prone to uncontrolled Plasmid outbursts, and tend to favor heavy munitions in fending off their foes.}}
+|PainDrain Aspirin={{Caption|"Watch today's little problems simply drain away!" -- advertising poster, PainDrain Aspirin
+
+A dose of aspirin will restore a moderate amount of EVE. Like all food and drink, it is consumed immediately when picked up.}}
+|Diaries={{Caption|Diaries are messages recorded by the people of Rapture, either as notes for themselves or as messages for other residents.
+
+Press and hold _ to play the last diary you picked up. You can access a full list of diary messages from the _ menu, from which you can play back diaries that you've previously acquired.}}
+|Bandages={{Caption|Gauze bandages in Rapture are treated with a variety of gene-altering substances which instantly repair your body at the cellular level. Applying a roll of bandages to your wounds will provide a modest boost in Health. They are used immediately when picked up.}}
+|Big Sisters={{Caption|A Big Sister combines the strength of a Big Daddy with the ADAM-draining abilities of a Little Sister. They are armored, deadly, and can survive out in the ocean, but are also able to drain ADAM from corpses to power Plasmid abilities. When a Little Sister is abducted by a Splicer, the Big Sisters are the last line of defense, emerging from the shadows to hunt down the attacker. The Little Sister is then returned to the system to start her work anew, or the ADAM itself is recovered from the offending Splicer.
+
+Along with dashing and slashing attacks, Big Sisters may wield genetic abilities like Incinerate and Telekinesis. Big Sisters are incredibly agile and can jump up to perch on walls like a Spider Splicer, catching their target unawares.}}
+|Brute splicer={{Caption|The top of the Splicer food chain, the Brute Splicer has grown his body to an enormous size. Valuing raw muscle mass over all else, the Brute Splicer bears down on his victims with a sudden shoulder charge, then finishes them off with a hail of vicious hammer blows.
+
+You may think you're safe at a distance, but watch out for his temper: he likes to throw things, too.}}
+|Circus of Values={{Caption|The Circus of Values Vending Machine offers a variety of items for sale, often including ammunition, first aid kits and EVE hypos. Each machine will offer a different selection of items.
+
+Most Vending Machines have items at the bottom that will only become available if you successfully hack the machine. A succesful hack will also reduce the prices of all available goods. Hacking is often the only way to get rarer types of ammo and supplies from a Circus of Values machine.
+
+Getting a BLUE BONUS section while hacking a Circus of Values will cause a free item to drop {{sic|from from|Transcribed as in the help caption}} the slot below. Be sure to pick it up before you move on.}}
+|ADAM Corpses={{Caption|ADAM Corpses are the "angels" where Little Sisters gather their ADAM. Bring a Little Sister to an ADAM Corpse to have her gather ADAM for you - but be careful, as this will draw attention from Splicers.
+
+ADAM Corpses are visible on your MAP. While you have a Little Sister with you, these bodies will also glow. To have a Little Sister guide you to an ADAM Corpse, press and hold _. Just follow the glowing trail!
+
+If you have a Little Sister with you, you can set her down on an ADAM Corpse to Gather ADAM by pressing _. This will attract Splicers, so be ready for a fight!}}
+|Corpses={{Caption|Corpses, whether created by your own hand or some other accident of Rapture, often have useful items on them, such as ammo, First Aid Kits, EVE Hypos and other supplies. 
+
+Press _ to search a corpse. Then press _ again to take the contents.
+
+Most enemies carry at least a little ammo and cash, so be sure to search your fallen foes before moving on.
+
+If you have already searched and emptied a corpse, the name of the corpse will be gray and there will be no prompt to search it.}}
+|Spider Splicer={{Caption|Spider Splicers have injected a Gene Tonic cocktail that distends their limbs and loosens their joints, allowing them to wriggle through the vents and crawlspaces of Rapture. After sneaking up on their prey, they descend from above and drop in for the kill. When a Spider Splicer attacks, keep an eye on the walls and ceilings, and watch out for the flying hooks they wing at their targets from afar!
+
+"Splicer" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.}}
+|Money={{Caption|Money is used primarily to purchase items at Vending Machines, but it can also be used to Buyout a hack or get health from Health Stations.}}
+|Drill Dash={{Caption|Tap _ and _ to execute a Drill Dash.}}
+|Drill Fuel={{Caption|Drill Fuel is the only ammunition type for the Drill.
+
+Drill Fuel enables the Drill to spin up for its more powerful attacks.}}
+|EVE={{Caption|EVE is the genetic substance that powers Plasmids. All Plasmids require EVE to use and cannot be used if you run out.
+
+Your current supply of EVE is represented by the blue EVE Bar in the top left corner of the screen. It will gradually deplete as you use Plasmids. If you run out completely, your Plasmid hand will not appear on screen.
+
+EVE can be restored by applying blue EVE Hypos, which can be found or purchased all over Rapture. The number of EVE hypos you have remaining is displayed along with the EVE Bar at the top of the screen. You can carry 5 by default.
+
+EVE Hypos are used automatically when your EVE Bar is depleted.}}
+|Tool Dispensers={{Caption|Dispensers were installed in certain areas of [[Rapture]] to aid in common tasks. They will produce one kind of tool -- use them to resupply if necessary.}}
+|Ammo Bandito={{Caption|An Ammo Bandito Vending Machine offers a variety of ammunition for sale.
+
+Most Ammo Vending Machines have a limited selection of rare ammo types. A successful hack will reduce the prices of all available ammunition, and may lead to a few new items being revealed.
+
+Getting a BLUE BONUS section while hacking an Ammo Bandito will cause a free item to drop from the slot below. Be sure to pick it up before you move on.}}
+|Mag-Locked Door={{Caption|Some doors are locked magnetically. Nearby resistor relays regulate the flow of power to the electromagnets. Dislodging the resistors using Gravity Well will disable the mag-lock, opening the door.}}
+|First Aid Kit={{Caption|A First Aid Kit instantly restores health when used, filling your red Health Bar.
+
+The number of First Aid Kits you have remaining is displayed along with the red bar at the top of the screen. You can carry 5 by default. Press _ to use a First Aid Kit at any time.}}
+|Using the Gene Bank={{Caption|You can only equip a set number of Plasmids and Tonics at any given time. Vistiting a Gene Bank allows you customize your currently equipped Plasmids and Tonics, swapping out your current set for others. Any PLASMID or GENE TONIC you've collected thus far will always be available at the Gene Bank. You can also use the Gene Bank simply to review your collection of Plasmids and Tonics.
+
+Plasmids and Tonics are equipped in different Slots. To review your Plasmids and Tonics or to swap one in or out, first select the set you're interested in.
+
+Next, select the Plasmid or Tonic that you'd like to swap out. Finally, review your list of collected Plasmids or Tonics for that track, and select the one you'd like to equip. You can always reinstall the one you just removed, if you still like that one best.
+
+You can equip more Plasmids and Tonics at once by purchasing Slot Upgrades at a Gatherer's Garden.}}
+|Frag Grenade={{Caption|Frag Grenades are the base ammunition for the Launcher.
+
+These basic frag grenades are massively damaging, and have a significant blast radius.}}
+|Proximity Mine={{Caption|Proximity Mines are an alternate ammunition for the Launcher.
+
+These are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.}}
+|Heat-seeking Rocket={{Caption|Heat-seeking Rockets are an alternate ammunition for the Launcher.
+
+These homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!}}
+|Hack Dart={{Caption|Hack Darts are the basic ammo for the Hack Tool and Allow you to hack machines at a distance.
+
+Firing one at an unhacked machine will begin the Hacking Game. If you succeed, the machine will become Hacked.
+
+Misfired Hack Darts can be recovered from walls and other objects.}}
+|Auto-Hack Dart={{Caption|Auto-Hack Darts are are an alternate ammunition for the Hack Tool.
+
+Bypasses a machine's defenses to automatically succeed at hacking.}}
+|Mini-Turrets={{Caption|Mini-Turrets are are an alternate ammunition for the Hack Tool.
+
+These thrown pods will deploy a small turret that will automatically fire at your enemies.
+
+Mini-Turrets have a limited lifespan and will automatically detonate after a set time.}}
+|Health and Damage={{Caption|There are many ways to come to harm in the city of Rapture. Splicer attacks, long falls and elemental hazards such as fires will all lead to depleted health.
+
+Your health reserves are represented by the red bar in the upper left hand corner of the screen. As you take damage, the red area will gradually shrink. If it is fully depleted, you will die.
+
+You can prevent this by using First Aid Kits, which can be found scattered around the city or purchased from a Vending Machine. The number next to your Health Bar represents the number of First Aid Kits you are currently carrying. You can carry a maximum of 5 by default. Press _ to use a First Aid Kit at any time.
+
+You can also restore health at a Health Station, though this costs Money.}}
+|Health Stations={{Caption|Health Stations cost a fair amount of money but completely refill your health bar when used.
+
+Your enemies can also employ these Health Stations. If you see a Splicer fleeing when badly wounded, he or she is probably running to heal at a nearby Health Station.
+
+Successfully hacking a Health Station lowers the price of healing, and will cause that particular station to kill any Splicers who try to use it.
+
+Destroying a Health Station will cause a First Aid Kit to spill out, but the station itself will become unusable.
+
+Getting a BLUE BONUS section while hacking will cause a free First Aid Kit to drop from the machine. Be sure to pick it up before you move on.}}
+|Houdini Splicer={{Caption|Now you see it, now you don't! The Houdini Splicer can disappear in the blink of an eye, teleport to a better vantage point, then hurl a volley of fireballs at his disoriented target. When confronted by a Houdini Splicer, your best bet is to immobilize the bugger with a quick shock from Electro Bolt, or a freezing Winter Blast.
+
+The act of teleportation is accomplished when the Houdini Splicer disintegrates into a mist of molecules invisible to the naked eye. This atomized matter is whisked to a new location, then reconstituted bodily in the Houdini's original form. Watch for the telltale cloud of coalescing viscera to signal where the Houdini will reappear.
+
+"Splicer" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.}}
+|Laser Cell={{Caption|Laser Cells are the basic ammunition for the Ion Laser.
+
+These cells do a moderate amount of damage, with a continuous beam of cruel light.}}
+|Heat Cell={{Caption|Heat Cells are are an alternate ammunition for the Ion Laser.
+
+These cells tend to light enemies on fire, and with extended use will ignite most of the environment.}}
+|Burst Cell={{Caption|Burst Cells are are an alternate ammunition for the Ion Laser.
+
+Once charged up and released, these cells release a dense wave of energy, knocking enemies head over heels.}}
+|Ion Laser={{Caption|Press _ to fire.
+
+Press _ for a quick melee attack.
+
+Fires a constant beam of laser light, good for cutting down individual targets. 
+
+Base ammo: Laser Cell -- Medium damage output.
+
+Alternate ammo: Heat Cell -- Train on enemies or flammable objects to set them on fire.
+
+Alternate ammo: Burst Cell -- Hold _ to fully charge, then release to unleash an extreme burst of damage. Shots released before being fully charged are ineffective.}}
+|Leadhead Splicer={{Caption|Despite the ravages of ADAM withdrawal, Leadhead Splicers have retained enough fine motor control to aim and fire pistols, shotguns and machine guns. A Leadhead Splicer puts survival first, and will run for cover during a firefight. Their deadly accuracy makes even a single Leadhead Splicer a formidable threat.
+
+"Splicer" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.}}
+|Reward from the Little Sisters={{Caption|These pink teddy bears contain gifts for saving Little Sisters, placed on the girls' behalf. They can always be found beside the nearest Gatherer's Garden machine.
+
+They may have Tonics, ADAM or other useful supplies inside, so be sure to pick them up if someone tells you the Little Sisters have dropped one off.}}
+|Rivet={{Caption|Rivets are the base ammunition type for the Rivet Gun.
+
+These Rivets do a moderate amount of piercing damage.}}
+|Heavy Rivet={{Caption|Heavy Rivets are an alternate ammunition type for the Rivet Gun.
+
+Heavy Rivets do a moderate amount of armor-piercing damage. They are especially deadly with Headshots.}}
+|Trap Rivet={{Caption|Trap Rivets are an alternate ammunition type for the Rivet Gun.
+
+When fired, Trap Rivets will embed in objects and shoot a secondary rivet when an enemy nears. Use these to set traps for your foes. Unused Trap Rivets can be picked up and reused.}}
+|Safes={{Caption|Safes are securely-locked containers. The only way to open them is to hack them (or buy out the hack), but they always contain valuable items.
+
+Safes typically present the most difficult hacks in the world of Rapture.
+
+Getting a BLUE BONUS section while hacking a Safe will cause gain you a bit of extra Cash when you complete the hack.}}
+|Security System Overview={{Caption|When a Security Camera emits a bright cone of white light, it has caught a glimpse of you and is trying to focus on you. If you stay in its field of view for a few seconds it will see you clearly and sound an alarm. If you duck out of sight before the light turns red, the camera will soon return to its unalerted state.
+
+While the alarm is on, Security Bots will seek you out and try to kill you. Alarms typically last for a while, but can be manually turned off at a Security Shutdown Panel. If you shut off the system at a Shutdown Panel the bots go dormant and can then be hacked. When the alarm ends, any active Security Bots fly away.
+
+You can also end an Alarm by successfully hacking the device that triggered it. In this case, however, the active bots will fly home, instead of going dormant.
+
+Cameras can be destroyed with your weapons. Armor-Piercing or Electrical attacks are most effective. The Security Command Plasmid can also be used to distract or retarget enemy Security.
+
+You can also Hack Security Bots, Cameras and Turrets, so think twice about destroying them!}}
+|00 Buck={{Caption|00 Buck is the base ammunition type for the Shotgun.
+
+This basic buckshot for the Shotgun provides a devastating blast at short range.}}
+|Phosphorus Buck={{Caption|Phosphorus Buck is an alternate ammunition type for the Shotgun.
+
+This powerful buckshot sticks to enemies, causing them to panic, and will explode after a short time.}}
+|Solid Slug={{Caption|Solid Slug is an alternate ammunition type for the Shotgun.
+
+A single, solid shell, this ammunition is particularly effective against targets vulnerable to anti-personnel damage and can penetrate multiple targets.}}
+|Spear={{Caption|Spears are the base ammunition for the Speargun.
+
+These spears fly true even at long ranges. They can be recovered from your fallen enemies.}}
+|Rocket Spear={{Caption|Rocket Spears are an alternate ammunition for the Speargun.
+
+A spear equipped with a timed explosive device that will detonate after a short time. The rocket trail will also set nearby objects on fire.}}
+|Trap Spear={{Caption|Trap Spears are an alternate ammunition for the Speargun.
+
+These ingenious spears shoot out an electrified tripwire when fired into a wall.}}
+|Thuggish Splicer={{Caption|Thuggish Splicers rely on brute force, bashing their enemies with any implement that comes to hand (a wrench or lead pipe being popular choices). Thuggish Splicers are perhaps the most far-gone, having lost the ability to manipulate a gun's trigger. Thuggish Splicers throw themselves at their target without regard for their own safety, making them a deadly and relentless foe.
+
+"Splicer" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.}}
+|Vacuum Bots={{Caption|Vacuum Bots were created by the engineers at McClendon Robotics to keep Rapture clean. After the city fell into disrepair, the bots continued to run amok, sucking up items left and right before shorting out. Destroy Vacuum Bots to find valuable loot.}}
+|Vita-Chamber={{Caption|If you are killed by the hostile denizens of Rapture, you will be revived live and whole at the last Vita-Chamber you passed. Some of your health will be restored, and you will always have at least a small amount of EVE.
+
+Vita-Chambers work automatically -- there is no need to use or activate them.
+
+If you are revived while you have a Little Sister with you, she will be found waiting for you outside the Vita-Chamber. Remember to pick her up before moving on!}}
+}}</includeonly><noinclude>Temporary helper: puts the help captions into the articles. Delete it afterwards.</noinclude>
