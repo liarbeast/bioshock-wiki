@@ -9,35 +9,12 @@ local MIN_RATIO = 1.2 -- width divided by height
 -- and an introduction that is worth showing
 local MIN_TEXT = 60
 local MAX_TEXT = 170
--- Longer articles go first; shorter ones only fill an empty spot
-local MIN_SIZE = 3000 -- bytes of wikitext
+-- Longer articles go first; a shorter one only fills an empty spot
+local MIN_SIZE = 1500 -- bytes of wikitext
 
--- Looking up pages is slow, so MediaWiki allows a limited number per page
-local MAX_TRIES = 90
-local MAX_PICTURES = 4
-
--- "1-50, 80-90" becomes a list of ranges
-local function parseRanges( text )
-	local ranges, total = {}, 0
-	for first, last in string.gmatch( text or '', '(%d+)%s*%-%s*(%d+)' ) do
-		first, last = tonumber( first ), tonumber( last )
-		if last >= first then
-			table.insert( ranges, { first = first, size = last - first + 1 } )
-			total = total + last - first + 1
-		end
-	end
-	return ranges, total
-end
-
-local function randomId( ranges, total )
-	local n = math.random( total ) - 1
-	for _, range in ipairs( ranges ) do
-		if n < range.size then
-			return range.first + n
-		end
-		n = n - range.size
-	end
-end
+-- MediaWiki allows 99 slow lookups per page, and each picture is one
+local MAX_TRIES = 12 -- articles per topic
+local MAX_PICTURES = 4 -- per article
 
 -- The first paragraph that has the subject in bold, as plain text
 local function getIntro( content )
@@ -108,28 +85,91 @@ local function getPicture( content )
 	end
 end
 
-local function getArticle( id, needsSpare )
-	local title = mw.title.new( id )
-	if not title or title.namespace ~= 0 or title.isRedirect then
+local function splitList( text )
+	local list = {}
+	for item in mw.text.gsplit( text or '', ',', true ) do
+		item = mw.text.trim( item )
+		if item ~= '' then
+			table.insert( list, item )
+		end
+	end
+	return list
+end
+
+local function shuffle( list )
+	for i = #list, 2, -1 do
+		local j = math.random( i )
+		list[ i ], list[ j ] = list[ j ], list[ i ]
+	end
+	return list
+end
+
+-- Follows a redirect, because lists often link to one
+local function getPage( name )
+	local title = mw.title.new( name )
+	if not title or title.namespace ~= 0 or title.isExternal then
 		return nil
 	end
 	local content = title:getContent()
-	if not content or content:find( '{{%s*[Dd]isambig' ) then
-		return nil
+	local target = content and content:match( '^%s*#[Rr][Ee][Dd][Ii][Rr][Ee][Cc][Tt]%s*:?%s*%[%[([^%]|#]+)' )
+	if target then
+		title = mw.title.new( target )
+		content = title and title.namespace == 0 and title:getContent()
 	end
-	local isLong = #content >= MIN_SIZE
-	if not isLong and not needsSpare then
+	if content then
+		return title, content
+	end
+end
+
+-- The articles that the overview pages of a topic link to, such as
+-- "BioShock Characters" and "BioShock Infinite Characters"
+local function getNames( topic, games )
+	local names, seen = {}, {}
+	for _, game in ipairs( games ) do
+		local _, content = getPage( game .. ' ' .. topic )
+		for name in ( content or '' ):gmatch( '%[%[([^%[%]|#{}]+)' ) do
+			name = mw.text.trim( name )
+			if not seen[ name ] then
+				seen[ name ] = true
+				table.insert( names, name )
+			end
+		end
+	end
+	return names
+end
+
+local function getArticle( name, topic )
+	local title, content = getPage( name )
+	-- The article has to be in a category of the topic itself, and overview
+	-- pages don't count
+	if not title or title.text:find( topic .. '$' ) or not content:find( '%[%[%s*[Cc]ategory:[^%]|]*' .. topic .. '%s*[%]|]' ) then
 		return nil
 	end
 	local intro = getIntro( content )
 	if not intro or mw.ustring.len( intro ) < MIN_TEXT then
 		return nil
 	end
-	local picture = getPicture( content )
-	if not picture then
-		return nil
+	return { title = title.prefixedText, text = shorten( intro ), content = content, isLong = #content >= MIN_SIZE }
+end
+
+local function pickArticle( topic, games, used )
+	local spare
+	local tries = 0
+	for _, name in ipairs( shuffle( getNames( topic, games ) ) ) do
+		local article = getArticle( name, topic )
+		if article and not used[ article.title ] and ( article.isLong or not spare ) then
+			article.picture = getPicture( article.content )
+			if article.picture and article.isLong then
+				return article
+			end
+			spare = spare or ( article.picture and article )
+			tries = tries + 1
+			if tries == MAX_TRIES then
+				break
+			end
+		end
 	end
-	return { title = title.prefixedText, text = shorten( intro ), picture = picture, isLong = isLong }
+	return spare
 end
 
 local function tile( article )
@@ -140,39 +180,25 @@ local function tile( article )
 end
 
 function p.main( frame )
-	local ranges, total = parseRanges( frame.args.pages )
+	local topics = splitList( frame.args.topics )
+	local games = splitList( frame.args.games )
 	local wanted = tonumber( frame.args.count ) or 2
-	local tiles, spares, used = {}, {}, {}
-	if total == 0 then
-		return ''
-	end
+	local tiles, used = {}, {}
 
 	-- A new pick every day, at midnight UTC. Asking for the date also tells
 	-- MediaWiki when to refresh the page.
 	math.randomseed( tonumber( os.date( '!%Y%j' ) ) + ( tonumber( frame.args.seed ) or 0 ) )
 
-	for _ = 1, MAX_TRIES do
-		local id = randomId( ranges, total )
-		if not used[ id ] then
-			used[ id ] = true
-			-- pcall: past MediaWiki's limit, stop quietly instead of showing an error
-			local ok, article = pcall( getArticle, id, #spares < wanted )
-			if not ok then
+	-- Each article comes from a different topic
+	for _, topic in ipairs( shuffle( topics ) ) do
+		local article = pickArticle( topic, games, used )
+		if article then
+			used[ article.title ] = true
+			table.insert( tiles, tile( article ) )
+			if #tiles == wanted then
 				break
 			end
-			if article and not article.isLong then
-				table.insert( spares, tile( article ) )
-			elseif article then
-				table.insert( tiles, tile( article ) )
-				if #tiles == wanted then
-					break
-				end
-			end
 		end
-	end
-
-	while #tiles < wanted and #spares > 0 do
-		table.insert( tiles, table.remove( spares, 1 ) )
 	end
 
 	return '<div class="bw-grid">\n' .. table.concat( tiles, '\n' ) .. '\n</div>'
