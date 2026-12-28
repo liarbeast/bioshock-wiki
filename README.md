@@ -15,6 +15,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Navheading.wikitext` | [Template:Navheading](https://bioshock.miraheze.org/wiki/Template:Navheading) |
 | `templates/Vigors.wikitext` | [Template:Vigors](https://bioshock.miraheze.org/wiki/Template:Vigors) |
 | `templates/Pcs.wikitext` | [Template:Pcs](https://bioshock.miraheze.org/wiki/Template:Pcs) |
+| `templates/PersonInfobox.wikitext` | [Template:PersonInfobox](https://bioshock.miraheze.org/wiki/Template:PersonInfobox) |
 | `templates/Enemies.wikitext` | [Template:Enemies](https://bioshock.miraheze.org/wiki/Template:Enemies) |
 | `templates/Documentation.wikitext` | [Template:Documentation](https://bioshock.miraheze.org/wiki/Template:Documentation), the box below every template |
 | `templates/Documentationpage.wikitext` | [Template:Documentationpage](https://bioshock.miraheze.org/wiki/Template:Documentationpage), the notice above every documentation page |

@@ -381,7 +381,8 @@ div.cm-editor .cm-selectionBackground {
 /* Section titles: centred, between art deco lines. Each side is three thin lines,
    the middle one longest, which start at the title. Groups that fold open
    and side-by-side tables keep only the centred title: Citizen's arrow or the
-   table layout is in the way there. */
+   table layout is in the way there. A title with italics or a link in it needs
+   a <span> around all of its text in the template, or its words drift apart. */
 .portable-infobox .pi-header {
 	padding-block: 18px 10px;
 	font-family: var( --bw-font-heading );
@@ -392,20 +393,25 @@ div.cm-editor .cm-selectionBackground {
 	background: none;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ),
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header ),
 .bw-divider {
 	display: flex;
 	align-items: center;
 	gap: 12px;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::before,
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+/* A little closer to the title, so that longer titles fit on one line */
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header ) {
+	gap: 8px;
+}
+
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::before,
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
 .bw-divider::before,
 .bw-divider::after {
 	content: '';
 	flex: 1;
-	min-width: 16px;
+	min-width: 14px;
 	height: 7px;
 	background:
 		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 0 / 45% 1px no-repeat,
@@ -413,7 +419,7 @@ div.cm-editor .cm-selectionBackground {
 		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+.portable-infobox .pi-header:not( caption, .pi-collapse > .pi-header )::after,
 .bw-divider::after {
 	transform: scaleX( -1 );
 }
