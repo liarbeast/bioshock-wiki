@@ -1,0 +1,4 @@
+<div class="bw-notice bw-notice--warning" role="note"><div class="bw-notice__text">Spoiler warning: significant plot details follow.</div></div><includeonly>[[Category:Spoilers]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Notice templates|{{PAGENAME}}]]
+</noinclude>

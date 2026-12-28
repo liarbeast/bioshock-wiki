@@ -1,0 +1,6 @@
+<blockquote {{#if:{{{3|}}}|title="Source: {{{3}}}"|}}>
+“''{{{1}}}''”
+<cite>{{{2}}}{{#if:{{{3|}}}|<sup class="noprint">[[{{{3|}}}|[src]]]</sup>|{{#if:{{{nocat|{{NAMESPACE}}}}}||<includeonly>[[Category:Quotes without a source]]</includeonly>}}}}</cite>
+</blockquote><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]</noinclude>

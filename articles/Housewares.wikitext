@@ -1,0 +1,206 @@
+{{Games|BaSE1|BaSE2}}
+==''Burial at Sea'' - Episode 1==
+{{Level Infobox
+|image=File:BioShockInfinite 2015-06-07 14-42-19-083.png
+|level name=Housewares
+|previous=[[Fontaine's Department Store|Fontaine's Department Store]]
+|weapons=[[Radar Range]]
+|plasmids=[[Bucking Bronco]]
+|gears=2
+|diaries=5
+|splicers=[[Thuggish Splicer]]<br>[[Leadhead Splicer]]
+|heavy hitters=[[Frosty Splicer]]<br>[[Bouncer]]
+|support=[[Turret]] (Machine gun, rocket)
+}}
+{{Quote|You'll find your little bird in the Housewares department.|Sander Cohen|Radio Messages: Fontaine's Department Store/Housewares#3. Sander Cohen - Everyone has Needs}}
+'''Housewares''' is one of three buildings that make up [[Fontaine's Department Store (Business)|Fontaine's Department Store]]. 
+{{Main|Burial at Sea - Episode 1}}
+[[Booker DeWitt]] and [[Elizabeth]] travel to this building to find [[Sally]], who was sent here by [[Sander Cohen|Cohen]] after Fontaine's was converted into a prison. Booker seeks to save her from the dangers of the store, and Elizabeth has a vested interest in seeing the detective and the orphan reunited.
+
+===Tram Station===
+The conveyance tram arrives at the Housewares Department tram station. Here, there is the first of the [[Little Sister Vent]]s Booker and Elizabeth need to find, and is found with a [[Early Splicers|Splicer]] attempting to access it. He will soon turn and charge Booker as the detective exits the tram.
+
+Beyond the vent, the room contains four small exhibits for products; A living room (with television), a Fontaine Vac, a nursery setting, and [[Arcadia]] Grain Company's [[White Oats]], where someone was chained to the table with his face in the cereal bowl. A [[Shotgun (Columbia)|Shotgun]] can be found beside the doors to the Electronics Lobby. There are two telephone booth areas, one of which shows a somewhat dramatic scene.
+
+===[[Electronics]]===
+[[File:Electronics1.png|thumb|left|250px|''The Electronics Entrance.'']]
+The Electronics department served as a central hub for the Housewares Department, and lead to the many other departments in the building. Since Fontaine's conversion, only a few sections are still easily accessible. The department is split over two levels, the main room, and a surrounding upper balcony. The upper balcony features a [[Gene Bank]], a [[Circus of Values]] and an [[El Ammo Bandito]] [[Vending Machines (Rapture)|vending machine]]. There are doors to the Bistro and the Appliances & Toys departments.
+
+The main room consists of a large central elevator shaft surrounded by exhibits of televisions and another of the Little Sister Vents which must be closed. The vent is initially surrounded by Splicers, trying to coax Sally out with a teddy bear.
+
+To the right of the room, a neon sign has fallen, electrifying a large pool of water. It can be frozen using the Old Man Winter Plasmid and crossed to find a lootable corpse and [[Bucking Bronco]].
+
+There is a fallen lift carriage at the bottom of the lift shaft. In it can be found the [[Oven of the Future]] [[Audio Diary]] by [[Bert Unger]], which gives the [[Code|key-code]] to access the [[Radar Range]].
+
+For tactical advantage, several [[Freight Hook|ornamental lighting sconces]] are positioned around the room.
+
+===[[The Bistro at Fontaine's]]===
+[[File:Bistro.png|thumb|250px|''The upper Bistro.'']]
+The split level Bistro is just off the upper area of the main Electronics lobby. The duo enter on the upper level. It has a self-service buffet/salad bar, and booth seating looking out into the deep waters and rocky walls of the trench where the building now lies. A deranged [[Scripted Events (Burial at Sea)#Friendly Waitress Splicer|Splicer waitress]] can be found wandering from booth to booth making friendly chit-chat with the numerous corpses slumped at the tables.
+
+The lower level consists of some additional seating, a larger open area, and the Bistro's kitchen. Here is another of the vents Booker must close, a [[Tear]] for a crate of [[Medical Kit|med-kits]], and a Tear for a Columbia [[Gun Automaton]] that overlooks the kitchen area. In the kitchen is the locked freezer containing the [[Radar Range]], and, on the counter, the audio diary [[The Kiss]] by [[Shirley Womack]].
+
+===[[Customer Service]]===
+[[File:2013-11-21_00016.jpg|thumb|left|250px|''A panorama of the Electronics, Customer Service and Toys departments.'']]
+Taking the door marked 'Appliances & Toys' from the Electronics lobby will lead Booker and Elizabeth down a small hall and then through an air lock to a large lobby. Directly ahead is the Customer Service area, which serviced customers before, during, and after purchases and also provided information for the many shops in the department. Customer Service consists of a front desk and a small back room where you can find a [[safe]], another vent, and [[Yi Suchong|Yi Suchong's]] audio diary [[Observation 17|Observation #17]].
+
+To the left and right can be found the Appliances and Toys departments respectively, as well as the book and bridal stores. The room has Tears that can bring in med-kits or a Decoy and an ornamental lighting sconces to help Booker fight enemies.
+
+===[[Bridal]]===
+The Bridal shop once provided all the services needed for weddings including formal attire. Since the sinking, it now houses a [[Scripted Events (BioShock Infinite)#Wedding Bells Splicer|Splicer hallucinating]] "the first dance" at her wedding. She has moved some of the mannequins around her to represent the guests while she has a conversation with "the groom." On the counter, one can find the [[Gear]] [[Surprise Element]], and under it the audio diary [[A Little Help]].
+
+===[[Bookstore]]===
+In better times, the two-story bookstore sold all sorts of books to customers. Subjects ranged from the light-hearted topics such as art, music, and cooking to more serious themes of self-optimization, empiricism, and even parasitism. One of the most notable pieces of literature is Fontaine's book ''[[Don't Let the Bastards See You Sweat]]''. Now, the prime focus is the store's Little Sister Vent.
+
+===[[Appliances]]===
+This sector of the store features a variety of electrical appliances. The security gate to the department is closed, so Booker and Elizabeth have to cut through the Bookstore. Afterward, they reach the Little Sister Vent. The showcase contains a large number of Splicers.
+
+As Elizabeth picks to lock to the Staff Only section of the store, the place is assaulted by a wave of angry Splicers. Fortunately, a number of Tears and a set of [[Pneumo Lines]] are set up to aid Booker in fighting the rabble.
+
+===[[Toys]]===
+Toys is a department containing toys manufactured by Fontaine. The entrance has been barricaded by the Splicers. The area contains the exhaust venting for the floor's central heating system. This is where Booker corners Sally and has to face her [[Bouncer|monstrous protector]].
+
+===New Discoveries===
+====New Weaponry====
+*[[Radar Range]] - [[The Bistro at Fontaine's]]
+====New Plasmids====
+*[[Bucking Bronco]] - [[Electronics]]
+====New Gears====
+*[[Surprise Element]] - [[Bridal]]
+*[[Roar to Life]] - [[Appliances]]
+====New Enemies====
+*[[Bouncer]]
+====Coded Doors====
+*The Bistro at Fontaine's, 3958
+====[[Audio Diary|Audio Diaries]]====
+{{For|Radio Messages in Housewares|Radio Messages: Fontaine's Department Store/Housewares}}
+#[[Bert Unger]] - [[Oven of the Future]]
+#[[Shirley Womack]] - [[The Kiss]]
+#[[Yi Suchong]] - [[Observation 17|Observation #17]]
+#[[Edith Crenshaw]] - [[A Little Help]]
+#[[Yi Suchong]] - [[Observation 22|Observation #22]]
+
+===Gallery===
+<gallery>
+BaS Vent Models Lost With All Hands.jpg|''Vent models displayed in an early version of the Housewares Tram Station, featuring a corpse and writing on the wall not present in-game.''
+TRAMMM.png|''The Housewares Tram Station.''
+</gallery>
+
+{{Clr}}
+==''Burial at Sea'' - Episode 2==
+{{level Infobox
+|image=File:BioShockInfinite 2015-06-07 14-42-19-083.png
+|level name=Housewares
+|previous=[[Paris]]
+|next=[[Factory]]<br><sup>first passage</sup><br>[[The Room]]<br><sup>second passage<br></sup>
+|weapons=[[Air Grabber]]<br>[[Hand Cannon]]<br>[[Shotgun (Columbia)|Shotgun]]<br>[[Crossbow#Burial at Sea - Episode 2|Crossbow]]<br>[[Radar Range]]
+|plasmids=[[Peeping Tom]]<br>[[Old Man Winter|Old Man Winter]]<br>[[Possession]]
+|diaries=14
+|need to know=4
+|splicers=[[Thuggish Splicer]]<br>[[Leadhead Splicer]]
+|heavy hitters=[[Frosty Splicer]]<br>[[Bouncer]]<br><sup>first passage</sup><br>[[Houdini Splicer]]<br><sup>second passage</sup>
+|support=[[Turret]] (Machine gun)
+}}
+{{Quote|If it escaped your notice, Andrew Ryan sunk us 5,000 fathoms below his shining city.|Atlas|Burial at Sea - Episode 2}}
+'''Housewares''' is one of three buildings that make up [[Fontaine's Department Store (Business)|Fontaine's Department Store]]. 
+{{Main|Burial at Sea - Episode 2}}
+The majority of ''Burial at Sea - Episode 2'' takes place within the Housewares building. Elizabeth must work out a way to raise the building from the trench it currently resides in if she ever hopes to rescue Sally.
+
+===[[Ryan the Lion Preparatory Academy]]===
+[[File:BioShockInfinite_2014-03-26_23-38-38-783.png|thumb|right|250px|''Entrance of the Academy.'']]
+The Ryan the Lion Preparatory Academy was a preschool and daycare which taught Rapture's children the virtues of [[Andrew Ryan]]'s [[The Great Chain (Economic Ideal)|philosophy]]. It also taught them about "Parasitism", and how to deal with it. The children watched educational videos showing [[Ryan the Lion]] going up against his opponent [[Peter the Parasite]].
+
+===[[Cupid's Arrow]]===
+Located across from Ryan the Lion Preparatory Academy, Cupid's Arrow was an erotic film and bookstore. Here, Rapture's citizens would indulge their sexual fantasies by perusing the erotic material or watching a live performance at the peep show. Cupid's is the location of the [[Peeping Tom]] Plasmid.
+
+===Exit Plaza===
+Like the Electronics atrium, this was another hub that connected several businesses together. The plaza itself spanned five floors, but Elizabeth can only access the bottom floor. The bottom floor itself was split into two areas, one housed the entrance to Ryan the Lion Preparatory Academy and Cupids Arrow, while the second area featured a large window for family photos, a help desk, and an elevator to the other floors of the plaza. When Elizabeth uses the elevator, it will take her straight up to the Bathysphere DeLuxe above the plaza.
+
+===[[Bathyspheres DeLuxe]]===
+[[File:Private_Bathyspheres.jpg|thumb|250px|''Private Bathyspheres on display at Fontaine's.'']]
+Bathyspheres DeLuxe was a large department within the Housewares tower. It was a massive showroom for the [[Rapture Metro#Austen Bathysphere Co.|Austen Bathysphere Company]] and contained several different businesses and sub-stores within the vicinity. At the time of the department store's conversion, the new 1959 models of [[Bathysphere]]s were on display. The Deluxe has become a major center for [[Atlas]] and his legion of followers.
+
+====[[Silver Fin Restaurant]]====
+The Silver Fin is a restaurant within Fontaine's that catered to its customers. At some point, it was taken over by Dr. Yi Suchong, when Ryan had him investigate a Tear. When Elizabeth arrives, the restaurant is abandoned, and a [[Lutece Device]]-type machine has been set up on the restaurant floor.
+
+====[[Test-Drive]]====
+[[File:BaS2 TestDrive Stockpile.png|thumb|left|250px|''Valuables inside Test-Drive.'']]
+An area in Bathyspheres DeLuxe that allowed customers to test drive the new bathysphere models before making a purchase. There is a small display devoted to [[Old Man Winter]], as the new bathyspheres were known to overheat. By the time Elizabeth arrives, the area is being used as a stronghold for [[Atlas]] and his men.
+
+====[[Service Bay]]====
+The service bay is where all of the bathyspheres in Fontaine's go for maintenance. Additionally, Rapturians could bring their personal bathyspheres in for checkups and customization. Elizabeth travels here for the [[CO₂ Scrubber]].
+
+====[[Manta Ray Lounge]]====
+The Manta Ray Lounge is a large dance club and bar. It contains [[Frank Fontaine|Frank Fontaine's]] secret panic room and the elevator to the Executive Suite. The lounge was used as a food and supply storage area by Atlas and his supporters until it was attacked by Splicers.
+
+===Executive Suite===
+[[File:Officedepartmentmodel.jpg|thumb|250px|''A model of the department store in Fontaine's office.'']]
+Located at the very top of Housewares, the large office space was used by Fontaine whenever he visited the department store. The building's four load-bearing columns meet directly above this room, and the Lutece Particle must be placed here to make the building float back up to the city.
+{{Clrl}}
+
+===New Discoveries===
+====New Weaponry====
+*[[Air Grabber]]
+*[[Crossbow]]
+*[[Hand Cannon]]
+*[[Shotgun (Columbia)|Shotgun]]
+*[[Radar Range]]
+====New Plasmids and Mods====
+*[[Peeping Tom]] - [[Cupid's Arrow]]
+**Peeping Vision Mod - [[Bathyspheres DeLuxe]], [[Service Bay]]
+**Peeping Cloak Mod - [[Bathyspheres DeLuxe]], [[Manta Ray Lounge]]
+*[[Possession]] - [[Bathyspheres DeLuxe]]
+**Possess KO Mod - [[Bathyspheres DeLuxe]], Bathysphere Sales Office
+**Possess Turret Mod - [[Bathyspheres DeLuxe]], [[Service Bay]]
+*[[Old Man Winter]] - [[Bathyspheres DeLuxe]], [[Test-Drive]]
+**Winter Forget Mod - [[Bathyspheres DeLuxe]], Information Kiosk
+**Winter Mod - [[Bathyspheres DeLuxe]], [[Silver Fin Restaurant]]
+====New Enemies====
+*[[Early Splicers]]
+*[[Frosty Splicer]]
+*[[Houdini Splicer]]
+*[[Ryan Security]]
+*[[Turret|Machine Gun Turret]]
+*[[Bouncer]]
+====Coded Doors====
+*Silver Fin Restaurant - 1216
+*Service Bay - 7951
+====[[Audio Diary|Audio Diaries]]====
+{{For|Radio Messages in Housewares|Radio Messages: Factory/Housewares}}
+#[[Antonio Rodriguez]] - [[Laissez-Faire]]
+#[[Carol Lynn]] - [[The Blue Dress]]
+#[[Samantha Kemp]] - [[This Atlas Guy]]
+#[[Morris Lauderman]] - [[Pennies on the Dollar]]
+#[[Yi Suchong]] - [[Imprinting Roadblocks]]
+#[[Felix Molloy]] - [[For All Occasions]]
+#[[Kay Flannigan]] - [[Old Man Winter Giveaway]]
+#[[Emmett Wyman]] - [[Prison Intel, Dispatch 8|Prison Intel, Dispatch #8]]
+#[[Florence Baxter]] - [[Hooligans]]
+#[[Sal Cantone]] - [[So Long, Suckers!]]
+#[[Andrew Ryan]] - [[Building the Impossible!]]
+#[[Johnny Demarco]] - [[C'est La Vie]]
+#[[Samantha Kemp]] - [[Atlas Provides]]
+#[[Frank Fontaine]] - [[You Stupid Bastard]]
+====[[Need to Know Theater|Need to Know Theaters]]====
+#[[Free Men & Free Markets]] - Outside of [[Ryan the Lion Preparatory Academy]]
+#[[Sex Without Compromise]] - Outside of [[Cupid's Arrow]]
+#[[Regardèrent et Furent Observés]] - [[Manta Ray Lounge]]
+#[[Message Received, Ryan!]] - [[Test-Drive]]
+
+===Gallery===
+<gallery>
+BioShockInfinite 2014-03-27 12-54-32-445.png|''Schematic of the top level of Housewares.''
+BaS2Information.png
+Rapturegateway.png
+</gallery>
+{{LevelsSubsections
+|level = Housewares1
+}}
+{{LevelsSubsections
+|level = Housewares2
+}}
+{{Levels}}
+[[Category:Spoilers]]
+[[Category:Housewares]]
+[[Category:Burial at Sea - Episode 1 Locations]]
+[[Category:Burial at Sea - Episode 2 Locations]]

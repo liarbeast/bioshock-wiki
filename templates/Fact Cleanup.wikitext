@@ -1,0 +1,7 @@
+{{Mbox
+|header  = This article needs sources.
+|content = You can help by [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Cite adding references]. See the [[{{TALKPAGENAME}}|talk page]] for details.
+}}<includeonly>[[Category:Articles needing citations]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Article management templates|{{PAGENAME}}]]
+</noinclude>

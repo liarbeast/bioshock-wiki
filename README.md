@@ -5,6 +5,24 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | File | Wiki page |
 | --- | --- |
 | `css/Citizen.css` | [MediaWiki:Citizen.css](https://bioshock.miraheze.org/wiki/MediaWiki:Citizen.css) |
+| `templates/Spoilers.wikitext` | [Template:Spoilers](https://bioshock.miraheze.org/wiki/Template:Spoilers) |
+| `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
+| `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
+| `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
+| `templates/Quote.wikitext` | [Template:Quote](https://bioshock.miraheze.org/wiki/Template:Quote) |
+| `templates/Caption.wikitext` | [Template:Caption](https://bioshock.miraheze.org/wiki/Template:Caption) |
+| `templates/Level maps.wikitext` | Template:Level maps, temporary: see "Replacing extension code" |
+| `templates/HelpCaption.wikitext` | Template:HelpCaption, temporary: see "Replacing extension code" |
+| `articles/` | The articles with the same names, rewritten once. The wiki has the current versions |
+| `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
+| `home/styles.css` | [Template:Homepage/styles.css](https://bioshock.miraheze.org/wiki/Template:Homepage/styles.css) |
+| `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
+| `modules/Homepage featured.lua` | [Module:Homepage featured](https://bioshock.miraheze.org/wiki/Module:Homepage_featured) |
+
+## Where CSS goes
+
+- **Used on more than one page:** `css/Citizen.css`. It loads everywhere.
+- **Used by one page or template only:** its own stylesheet, a `styles.css` subpage in the Template namespace, loaded with `<templatestyles src="Name/styles.css" />` (the TemplateStyles extension). It only loads where it is used. TemplateStyles refuses very new CSS and accepts variables only for colours, so scooped corners and anything else that needs our other variables come from `Citizen.css`.
 
 ## Making changes
 
@@ -13,7 +31,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 3. Commit the file and push it to `main`, or open a pull request.
 4. Copy the whole file to its wiki page and save it. This needs interface administrator rights.
 
-The pages are `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
+The pages are `home.html` (the homepage), `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
 
 The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
 
@@ -62,8 +80,101 @@ Selected text is dark on the button gold in both modes.
 
 ## Popups
 
-Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
+Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. They are all drawn by one rule, "Scooped corners" in `Citizen.css`. To give something else the same corners, add it to the list there. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
 
 ## Infoboxes
 
 Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
+
+## Notices and spoiler warnings
+
+Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
+
+`Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+## Replacing extension code
+
+The articles came from Fandom with code for extensions that this wiki doesn't use. They are changed to what MediaWiki can do by itself, with jswikibot. Run the replacements again after another import. Regular expressions, flags `gm`, on articles only:
+
+1. Search:
+
+   ```
+   <imagemap>\s*((?:File|Image):[^\n<]*?)\|?\s*(\n[\s\S]*?)?<\/imagemap>
+   ```
+
+   Replace with:
+
+   ```
+   [[$1]]
+   ```
+
+2. Search:
+
+   ```
+   (\{\{\s*[Cc]aption\s*\|)\s*<poem>\s*([\s\S]*?)\s*<\/poem>
+   ```
+
+   Replace with:
+
+   ```
+   $1$2
+   ```
+
+3. Search:
+
+   ```
+   <poem([^>]*)>(?=[\s\S]*?(\n))\n?([\s\S]*?)\n?<\/poem>
+   ```
+
+   Replace with:
+
+   ```
+   <div class="bw-lines"$1>$2$3$2</div>
+   ```
+
+4. Search:
+
+   ```
+   (<div align="?center"?[^>]*>'''''This map is interactive[\s\S]*?<\/div>\s*)?<tabview[^>]*>[\s\S]*?<\/tabview>
+   ```
+
+   Replace with:
+
+   ```
+   {{subst:Level maps}}
+   ```
+
+5. Search:
+
+   ```
+   \{\{HelpCaption\|
+   ```
+
+   Replace with:
+
+   ```
+   {{subst:HelpCaption|
+   ```
+
+6. Search:
+
+   ```
+   <section (begin|end)=[^>]*\/>\n?
+   ```
+
+   Replace with nothing.
+
+Numbers 4 and 5 need the two temporary templates, which copy the maps and help captions into the articles when they are saved. They only know the articles that were on the wiki on 2026-12-28. `<tabber>` has no search and replace: the 12 articles with tabs, and three others, are in `articles/`.
+
+`.bw-lines` is the class for text that keeps its own line breaks.
+
+## Homepage
+
+`home/Homepage.wikitext` is modelled on Tolkien Gateway's homepage. It is made of building blocks from `Citizen.css` that work on any page:
+
+- `.bw-panel`: a block with the infobox's colour, border and corners. `.bw-panel--row` puts text on the left and buttons (`.bw-buttons`) on the right.
+- `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text.
+- `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
+- `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
+
+The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.

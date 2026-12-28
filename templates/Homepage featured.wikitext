@@ -1,0 +1,12 @@
+{{#invoke:Homepage featured|main
+|count=2
+|topics=Characters, Locations, Enemies, Weapons, Items, Plasmids
+|games=BioShock, BioShock 2, BioShock 2 Multiplayer, BioShock Infinite, Burial at Sea, Burial at Sea - Episode 1, Burial at Sea - Episode 2, There's Something in the Sea, BioShock: Rapture
+}}<noinclude>
+Shows random articles on the homepage, with a picture and the first lines of text from the article itself. There is a new pick every day. [[Module:Homepage featured]] does the work.
+
+* '''count''' is the number of articles. Each one comes from a different topic.
+* '''topics''' and '''games''' together name the overview pages it picks from, such as [[BioShock Characters]] and [[BioShock Infinite Weapons]]. An article can appear if one of those pages links to it and it is in a category of the same topic.
+
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

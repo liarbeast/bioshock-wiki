@@ -10,6 +10,7 @@ on:
       - 'claude/**'
     paths:
       - 'css/**'
+      - 'home/**'
       - '.github/workflows/check-css.yml'
 
 permissions:
@@ -22,3 +23,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npx --yes csstree-validator css/Citizen.css
+      - run: npx --yes csstree-validator home/styles.css

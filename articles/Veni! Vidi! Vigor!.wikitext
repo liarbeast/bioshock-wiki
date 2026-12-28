@@ -1,0 +1,185 @@
+{{Games|BioI|CitC|BaSE2}}
+==''BioShock Infinite''==
+[[File:BSI18.png|thumb|150px|Veni! Vidi! Vigor! machine]]
+[[File:Veni! Vidi! Vigor! sign.png|left|thumb|Behold! The Magnificent Mechanical Merchant]]
+'''Veni! Vidi! Vigor!''' is one of the many [[Vending Machines (Columbia)|vending machines]] that can be found throughout the city of [[Columbia]] in ''[[BioShock Infinite]]''. Those machines sell exclusively [[Vigor]]s and their upgrades at usually expensive prices in [[Silver Eagle]]s. Like all Columbian devices, Veni! Vidi! Vigor! vending machines can be possessed with [[Possession]] and will give out a small cash bounty.
+{{Clr}}
+
+===List of Prices===
+Here are all items sold at Veni! Vidi! Vigor! vending machines and when they start being sold during the game. The sum of all upgrades is $14481.
+
+{|class="sortable pricelist"
+<!--Possession-->
+|-valign=center
+!class="header"|[[File:PossessionIcon.png|50px]] [[Possession]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Possession Aid|50|Adds ability to possess humans who suicide when the effect expires|[[Town Center]]}}
+{{PriceList|type=upgrade|Possession for Less|1653|Decreases the Salts necessary to use Possession|[[Hall of Heroes]]}}
+<!--Devil's Kiss-->
+|-valign=center
+!class="header"|[[File:DevilsKissIcon.png|50px]] [[Devil's Kiss]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Devil's Kiss Aid|1241|Adds mini clusters for greater area of effect range and damage|[[Monument Island Gateway]]}}
+{{PriceList|type=upgrade|Devil's Kiss Boost|666|Increases damage|[[Finkton Docks]]}}
+<!--Murder of Crows-->
+|-valign=center
+!class="header"|[[File:MurderOfCrowsIcon.png|50px]] [[Murder of Crows]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Murder of Crows|150|Unlocks Murder of Crows if not found|Monument Island Gateway}}
+{{PriceList|type=upgrade|Crows Trap Aid|1485|Causes the corpses of Murder of Crows victims to become crow traps|Monument Island Gateway}}
+{{PriceList|type=upgrade|Crows Boost|545|Increases stun duration|[[Factory]]}}
+<!--Bucking Bronco-->
+|-valign=center
+!class="header"|[[File:BuckingBroncoIcon.png|50px]] [[Bucking Bronco]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Bucking Bronco|175|Unlocks Bucking Bronco if not found|Finkton Docks}}
+{{PriceList|type=upgrade|Bronco Aid|777|Adds ability to chain floating effect from one enemy to others|Finkton Docks}}
+{{PriceList|type=upgrade|Bronco Boost|421|Increases duration of the enemy’s float time (2x)|Factory}}
+<!--Shock Jockey-->
+|-valign=center
+!class="header"|[[File:ShockJockeyIcon.png|50px]] [[Shock Jockey]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Shock Chain Aid|1265|Adds ability to chain lightning strikes from one enemy to others|Factory}}
+{{PriceList|type=upgrade|Shock Duration Aid|575|Increases stun duration|[[Downtown Emporia]]}}
+<!--Charge-->
+|-valign=center
+!class="header"|[[File:ChargeIcon.png|50px]] [[Charge]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Charge|250|Unlocks Charge if not found|[[Emporia]]}}
+{{PriceList|type=upgrade|Charge Aid|1614|Adds brief invulnerability on attack and recharges shield|Factory}}
+{{PriceList|type=upgrade|Charge Boost|555|Adds explosive damage|Downtown Emporia}}
+<!--Undertow-->
+|-valign=center
+!class="header"|[[File:UndertowIcon.png|50px]] [[Undertow]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Undertow|150|Unlocks Undertow if not found|Emporia}}
+{{PriceList|type=upgrade|Undertow Mod|306|Increases number of enemies you can pull at one time|Emporia}}
+{{PriceList|type=upgrade|Undertow Boost|1143|Increases effective range (2x)|Downtown Emporia}}
+<!--Return to Sender-->
+|-valign=center
+!class="header"|[[File:ReturnToSenderIcon.png|50px]] [[Return to Sender]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+!class="header" style="padding:1px 3px"|{{sk|-1}}First Available In
+{{PriceList|type=upgrade|Return to Sender|200|Unlocks Return to Sender if not found|[[Hand of the Prophet]]}}
+{{PriceList|type=upgrade|Send for Less|898|Increases shield duration (press) and decreases Salts cost (hold)|Downtown Emporia}}
+{{PriceList|type=upgrade|Sender Aid|1287|Adds ability to absorb and collect incoming ammunition|Downtown Emporia}}
+|}
+
+===Quotes===
+*''Vigor, a tonic / Fink's formula of wonder / Primal mysteries.''
+*''Cupid guards secrets / That Possession delivers / To lovers enflamed!''
+*''Fire flies from hand / Devil's Kiss burns the wicked / And innocent alike!''
+*''Oh, deadly stampede! / Captured by man, used to tame / The Bucking Bronco.''
+*''Electricity / Arcs and sparks in a bottle / Zeus sits in envy!''
+*''Ancient mariner / Let the vigor Undertow / Disperse the hated albatross!''
+
+===Gallery===
+<gallery>
+BI VeniVidiVigor VendingUI.png|''The vending screen of Veni! Vidi! Vigor!.''
+</gallery>
+
+===Behind the Scenes===
+*The name ''Veni! Vidi! Vigor!'' is a reference to a quote made by Julius Caesar in 47 B.C. The original quote was "Veni, Vidi, Vici", which means "I came, I saw, I conquered."
+*The animatronic atop the machine appears to be a magician holding a wand. It also has glowing blue lights for eyes, in contrast to the others, which have yellow.
+*The speeches spoken by this vending machine are always in the style of poetry.
+*Charge, Murder of Crows and Return to Sender are the only Vigors that the vending machine doesn't advertise.
+*Veni! Vidi! Vigor! vending machines share certain characteristics with the [[Gatherer's Garden]] and [[Gene Bank]] vending machines found in [[Rapture]], in that they provide upgrades for the special powers that the player acquires over the course of the game.
+*When all upgrades available have been purchased, the machine turns off.
+*The cost for the Devil´s Kiss Boost, 666, is a reference to the [[wikipedia:Number of the Beast|Number of the Beast]] in the Christian Book of Revelation.
+
+{{Clr}}
+==''Clash in the Clouds''==
+'''Veni! Vidi! Vigor!''' vending machines can be found at [[the Columbian Archeological Society]] in ''[[BioShock Infinite|BioShock Infinite's]]'' [[Downloadable Content|downloadable content]], ''[[Clash in the Clouds]]'', between waves and in the hub area. They can only be used once at least one wave has been completed. They sell all Vigors and their upgrades present in the main game right from the start, including the four samples given for free at the beginning of the DLC.
+
+===List of Prices===
+Here are all items sold at Veni! Vidi! Vigor! in ''Clash in the Clouds''.
+
+{|class="sortable pricelist"
+<!--Possession-->
+|-valign=center
+!class="header"|[[File:PossessionIcon.png|50px]] [[Possession]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Possession|150|Unlocks Possession if not picked up}}
+{{PriceList|type=upgrade|Possession Aid|100|Adds ability to possess humans who suicide when the effect expires}}
+{{PriceList|type=upgrade|Possession for Less|2000|Decreases the Salts necessary to use Possession}}
+<!--Devil's Kiss-->
+|-valign=center
+!class="header"|[[File:DevilsKissIcon.png|50px]] [[Devil's Kiss]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Devil's Kiss|250|Unlocks Devil's Kiss if not picked up}}
+{{PriceList|type=upgrade|Devil's Kiss Aid|3000|Adds mini clusters for greater area of effect range and damage}}
+{{PriceList|type=upgrade|Devil's Kiss Boost|2000|Increases damage}}
+<!--Murder of Crows-->
+|-valign=center
+!class="header"|[[File:MurderOfCrowsIcon.png|50px]] [[Murder of Crows]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Murder of Crows|250|Unlocks Murder of Crows}}
+{{PriceList|type=upgrade|Crows Trap Aid|3000|Causes the corpses of Murder of Crows victims to become crow traps}}
+{{PriceList|type=upgrade|Crows Boost|2000|Increases stun duration}}
+<!--Bucking Bronco-->
+|-valign=center
+!class="header"|[[File:BuckingBroncoIcon.png|50px]] [[Bucking Bronco]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Bucking Bronco|500|Unlocks Bucking Bronco if not picked up}}
+{{PriceList|type=upgrade|Bronco Aid|500|Adds ability to chain floating effect from one enemy to otherss}}
+{{PriceList|type=upgrade|Bronco Boost|2000|Increases duration of the enemy’s float time (2x)}}
+<!--Shock Jockey-->
+|-valign=center
+!class="header"|[[File:ShockJockeyIcon.png|50px]] [[Shock Jockey]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Shock Jockey|500|Unlocks Shock Jockey}}
+{{PriceList|type=upgrade|Shock Chain Aid|2000|Adds ability to chain lightning strikes from one enemy to others}}
+{{PriceList|type=upgrade|Shock Duration Aid|1000|Increases stun duration}}
+<!--Charge-->
+|-valign=center
+!class="header"|[[File:ChargeIcon.png|50px]] [[Charge]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Charge|500|Unlocks Charge}}
+{{PriceList|type=upgrade|Charge Aid|4000|Adds brief invulnerability on attack and recharges shield}}
+{{PriceList|type=upgrade|Charge Boost|2000|Adds explosive damage}}
+<!--Undertow-->
+|-valign=center
+!class="header"|[[File:UndertowIcon.png|50px]] [[Undertow]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Undertow|1000|Unlocks Undertow if not picked up}}
+{{PriceList|type=upgrade|Undertow Mod|1000|Increases number of enemies you can pull at one time}}
+{{PriceList|type=upgrade|Undertow Boost|1500|Increases effective range (2x)}}
+<!--Return to Sender-->
+|-valign=center
+!class="header"|[[File:ReturnToSenderIcon.png|50px]] [[Return to Sender]]
+!class="header" style="padding:1px 3px"|{{sk|-1}}Price
+!class="header" style="padding:1px 3px"|{{sk|-1}}Description
+{{PriceList|type=upgrade|Unlock Return to Sender|1000|Unlocks Return to Sender}}
+{{PriceList|type=upgrade|Send for Less|4000|Increases shield duration (press) and decreases Salts cost (hold)}}
+{{PriceList|type=upgrade|Sender Aid|2000|Adds ability to absorb and collect incoming ammunition}}
+|}
+
+{{Clr}}
+==''Burial at Sea'' - Episode 2==
+A '''Veni! Vidi! Vigor!''' vending machine can be found at the [[Factory]] in [[BioShock Infinite|BioShock Infinite's]] [[Downloadable Content|downloadable content]], ''[[Burial at Sea - Episode 2]]'', although it appears as out of order. [[Vigor]] upgrades can only be found in the DLC as pickable items instead of being sold, thus making the machine purposeless.
+{{Vendingmachine}}
+[[Category:Vending Machines]]
+[[Category:Columbia Businesses]]
+[[Category:BioShock Infinite]]

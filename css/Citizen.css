@@ -75,6 +75,11 @@
 	--color-base--hover: oklch( 16% 0.03 var( --bw-text-hue ) );
 	--color-subtle: oklch( 42% 0.045 var( --bw-text-hue ) );
 	--color-placeholder: oklch( 48% 0.04 var( --bw-text-hue ) );
+	/* Warnings: text and icon, background and border. These are the skin's own
+	   settings, so every warning on the wiki is this orange, not only our bars. */
+	--color-warning: oklch( 50% 0.12 65 );
+	--background-color-warning-subtle: oklch( 95% 0.03 75 );
+	--border-color-warning: oklch( 84% 0.07 75 );
 	/* Behind open menus on small screens */
 	--background-color-backdrop-light: color-mix( in oklch, var( --color-surface-0 ) calc( var( --backdrop-opacity ) * 100% ), transparent );
 }
@@ -101,6 +106,9 @@
 	--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
 	--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
 	--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+	--color-warning: oklch( 71% 0.164 75 );
+	--background-color-warning-subtle: oklch( 16% 0.032 46 );
+	--border-color-warning: oklch( 25% 0.06 46 );
 	--bw-header-opacity: 0.8;
 	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 	--bw-header-scrolled: 0.625;
@@ -131,6 +139,9 @@
 		--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
 		--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
 		--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+		--color-warning: oklch( 71% 0.164 75 );
+		--background-color-warning-subtle: oklch( 16% 0.032 46 );
+		--border-color-warning: oklch( 25% 0.06 46 );
 		--bw-header-opacity: 0.8;
 		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 		--bw-header-scrolled: 0.625;
@@ -216,6 +227,11 @@ blockquote cite {
 	font-family: var( --font-family-base );
 }
 
+/* Text that keeps its own line breaks, such as letters, lyrics and credits */
+.bw-lines p {
+	white-space: pre-line;
+}
+
 /* Selected text: dark on gold in both modes, also in the editors */
 ::selection,
 .ve-ce-attachedRootNode::selection,
@@ -296,10 +312,7 @@ div.cm-editor .cm-selectionBackground {
 .mw-cookiewarning-container,
 .cdx-dialog,
 .oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame {
-	--bw-corner: var( --bw-scoop );
 	background-color: var( --color-surface-0 );
-	border-radius: var( --bw-corner );
-	corner-shape: scoop;
 	box-shadow: none;
 }
 
@@ -307,10 +320,7 @@ div.cm-editor .cm-selectionBackground {
 .cdx-menu,
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup {
-	--bw-corner: var( --bw-scoop-small );
 	background-color: var( --color-surface-0 );
-	border-radius: var( --bw-corner );
-	corner-shape: scoop;
 }
 
 /* Infoboxes. The colours are repeated here because the PortableInfobox
@@ -322,11 +332,8 @@ div.cm-editor .cm-selectionBackground {
 	--pi-border-color: var( --border-color-base );
 	--pi-item-spacing: 12px 16px;
 	--pi-width: 300px;
-	--bw-corner: var( --bw-scoop );
 	overflow: hidden;
 	border: 1px solid var( --border-color-base );
-	border-radius: var( --bw-corner );
-	corner-shape: scoop;
 }
 
 /* Extra room at the top and bottom, to stay clear of the scoops */
@@ -361,14 +368,17 @@ div.cm-editor .cm-selectionBackground {
 	background: none;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ) {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ),
+.bw-divider {
 	display: flex;
 	align-items: center;
 	gap: 12px;
 }
 
 .portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::before,
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+.bw-divider::before,
+.bw-divider::after {
 	content: '';
 	flex: 1;
 	min-width: 16px;
@@ -379,8 +389,176 @@ div.cm-editor .cm-selectionBackground {
 		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+.bw-divider::after {
 	transform: scaleX( -1 );
+}
+
+/* Panels: the infobox's colour and border, for notices and for the blocks on the
+   homepage */
+.bw-notice,
+.bw-panel {
+	--bw-line-background: var( --color-surface-1 );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+}
+
+.bw-panel {
+	padding: var( --space-lg );
+}
+
+/* The first line starts at the top, the last one ends at the bottom */
+.bw-panel :first-child:is( h2, h3, p, .mw-heading ),
+.bw-tile :first-child:is( h2, h3, p, .mw-heading ) {
+	margin-top: 0;
+	padding-top: 0;
+}
+
+.bw-tile p {
+	margin-block: 0;
+}
+
+/* Text right below a title */
+.bw-panel :is( h2, h3, .mw-heading ) + p {
+	margin-top: 0;
+}
+
+.bw-panel :last-child:is( p ) {
+	margin-bottom: 0;
+}
+
+/* Text on the left and buttons on the right, below each other on small screens */
+.bw-panel--row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-md );
+	align-items: center;
+	justify-content: space-between;
+}
+
+.bw-panel--row > :first-child {
+	flex: 1 1 20rem;
+}
+
+.bw-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-sm );
+}
+
+/* Side by side, in equal columns that wrap on small screens. .page-info is the
+   edit date and copyright at the bottom of every page. */
+.bw-grid,
+.page-info {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( min( 100%, 18rem ), 1fr ) );
+	gap: var( --space-md );
+}
+
+.bw-grid {
+	margin-block: var( --space-md );
+}
+
+.bw-grid--small {
+	grid-template-columns: repeat( auto-fit, minmax( 9rem, 1fr ) );
+	gap: var( --space-sm );
+}
+
+/* Tiles: a link on top of a picture. The picture is darkened with the page's
+   background colour, so the text stays readable. */
+.bw-tile {
+	position: relative;
+	display: flex;
+	align-items: center;
+	min-height: 3.5rem;
+	padding: var( --space-xs ) var( --space-md );
+	overflow: hidden;
+	font-weight: var( --font-weight-medium );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+	isolation: isolate;
+}
+
+.bw-tile img {
+	position: absolute;
+	inset: 0;
+	z-index: -2;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 250ms ease;
+}
+
+.bw-tile:hover img {
+	transform: var( --transform-image-hover );
+}
+
+.bw-tile::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: linear-gradient( to right, var( --color-surface-0 ), transparent );
+}
+
+.bw-tile a {
+	color: var( --color-emphasized );
+}
+
+/* The whole tile is the link */
+.bw-tile a::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+}
+
+/* Large tiles, for articles: the text is at the bottom */
+.bw-tile--large {
+	align-items: end;
+	min-height: 18rem;
+	padding: var( --space-md ) var( --space-lg );
+	font-weight: var( --font-weight-normal );
+}
+
+.bw-tile--large::before {
+	background: linear-gradient( to top, var( --color-surface-0 ) 10%, color-mix( in srgb, var( --color-surface-0 ) 65%, transparent ) 45%, transparent 80% );
+}
+
+/* Notices in articles: a slim bar with an icon, after the Star Citizen Wiki.
+   Used by Template:Mbox. The icons are Wikimedia's Codex icons. */
+.bw-notice {
+	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M11 15H9v-2h2zm0-4H9V5h2z'/%3E%3Cpath d='M10 1a9 9 0 110 18 9 9 0 010-18m0 2a7 7 0 100 14 7 7 0 000-14'/%3E%3C/svg%3E" );
+	display: flex;
+	gap: var( --space-xs );
+	margin-block: var( --space-md );
+	padding: var( --space-sm ) var( --space-md );
+	font-size: var( --font-size-small );
+	line-height: var( --line-height-small );
+}
+
+.bw-notice::before {
+	content: '';
+	flex: none;
+	width: 1em;
+	height: 1em;
+	margin-block: calc( ( var( --line-height-small ) - 1em ) / 2 );
+	background-color: currentcolor;
+	-webkit-mask: var( --bw-notice-icon ) center / contain no-repeat;
+	mask: var( --bw-notice-icon ) center / contain no-repeat;
+}
+
+.bw-notice__text {
+	flex: 1;
+	min-width: 0;
+}
+
+/* Warnings, such as Template:Spoilers: the warning colours, with a triangle */
+.bw-notice.bw-notice--warning {
+	--bw-line-color: var( --border-color-warning );
+	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M19.765 16.059 18 19H2L.235 16.059l8-15h3.53zM9 14v2h2v-2zm0-8v6h2V6z'/%3E%3C/svg%3E" );
+	color: var( --color-warning );
+	background-color: var( --background-color-warning-subtle );
+	border-color: var( --border-color-warning );
 }
 
 /* Galleries: the frame around each picture has the infobox's colour and border */
@@ -389,42 +567,64 @@ li.gallerybox div.thumb {
 	border-color: var( --border-color-base );
 }
 
-/* Browsers without corner-shape: cut the corners out with a mask instead,
-   and redraw the border along each curve. */
-@supports not ( corner-shape: scoop ) {
-	.citizen-menu__card,
-	.citizen-command-palette,
-	.citizen-share-dialog,
-	.mw-notification,
-	.mw-cookiewarning-container,
-	.cdx-dialog,
-	.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame,
-	.cdx-menu,
-	.oo-ui-menuSelectWidget,
-	.oo-ui-popupWidget-popup,
-	.portable-infobox {
-		/* The border colour, mixed with the background so that it isn't see-through.
-		   Otherwise it gets darker where the straight and curved lines meet. */
-		--bw-line: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) );
-		border-color: var( --bw-line );
-		border-radius: 0;
-		background-image:
-			radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
-			radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
-		background-origin: border-box;
-		-webkit-mask:
-			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
-		mask:
-			radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-			radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-			radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+/* Scooped corners. This is the only place that draws them: to give something
+   else the same corners, add it to this list. The sizes are --bw-scoop and
+   --bw-scoop-small, at the top of this file. Settings for one element:
+   --bw-line-background is its background and --bw-line-color its border colour,
+   if they differ from the popups'. */
+.citizen-menu__card,
+.citizen-command-palette,
+.citizen-share-dialog,
+.mw-notification,
+.mw-cookiewarning-container,
+.cdx-dialog,
+.oo-ui-windowManager-modal:not( .oo-ui-windowManager-size-full ) > .oo-ui-dialog > .oo-ui-window-frame,
+.cdx-menu,
+.oo-ui-menuSelectWidget,
+.oo-ui-popupWidget-popup,
+.portable-infobox,
+.bw-notice,
+.bw-panel,
+.bw-tile {
+	--bw-corner: var( --bw-scoop );
+	border-radius: var( --bw-corner );
+	corner-shape: scoop;
+
+	/* Browsers without corner-shape: cut the corners out with a mask instead,
+	   and redraw the border along each curve. */
+	@supports not ( corner-shape: scoop ) {
+		& {
+			/* The border colour, mixed with the background so that it isn't see-through.
+			   Otherwise it gets darker where the straight and curved lines meet. */
+			--bw-line: var( --bw-line-color, color-mix( in srgb, var( --bw-line-ink ) 10%, var( --bw-line-background, var( --color-surface-0 ) ) ) );
+			border-color: var( --bw-line );
+			border-radius: 0;
+			background-image:
+				radial-gradient( circle at 0 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
+				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
+			background-origin: border-box;
+			-webkit-mask:
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+			mask:
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+		}
 	}
+}
+
+/* The smaller size */
+.cdx-menu,
+.oo-ui-menuSelectWidget,
+.oo-ui-popupWidget-popup,
+.bw-grid--small .bw-tile {
+	--bw-corner: var( --bw-scoop-small );
 }
 
 /* Footer: no background of its own, with a line above it */

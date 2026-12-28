@@ -1,0 +1,171 @@
+{{games|Bio2|PT|MD}}
+{{for|the maps from ''BioShock''|BioShock Maps}}
+This article lists all maps from ''[[BioShock 2]]'', and its [[Downloadable Content|DLC's]] ''[[The Protector Trials]]'' and ''[[Minerva's Den (DLC)|Minerva's Den]]''. The page however, misses a few maps, visit [[BioShock Wiki:Map Project]] to add and improve maps.
+==Ingame maps==
+===[[Adonis Luxury Resort]]===
+<gallery mode="packed" heights="220">
+File:Adonis L0 extra.png|[[Adonis Luxury Resort/L0|Level Zero]]
+File:Adonis L1.png|[[Adonis Luxury Resort/L1|Level One]]
+</gallery>
+
+===[[Atlantic Express (Level)|Atlantic Express]]===
+<gallery mode="packed" heights="220">
+File:AtlanticExpressL1.png|[[Atlantic Express (Level)/L1|Level One]]
+File:AtlanticExpress L2.png|[[Atlantic Express (Level)/L2|Level Two]]
+File:AtlanticExpressL3.png|[[Atlantic Express (Level)/L3|Level Three]]
+File:AtlanticExpress L4.png|[[Atlantic Express (Level)/L4|Level Four]]
+</gallery>
+
+===[[Ryan Amusements (Level)|Ryan Amusements]]===
+<gallery mode="packed" heights="220">
+File:RyanAmusements L1.png|[[Ryan Amusements (Level)/L1|Level One]]
+File:RyanAmusements L2.png|[[Ryan Amusements (Level)/L2|Level Two]]
+File:RyanAmusements L3.png|[[Ryan Amusements (Level)/L3|Level Three]]
+</gallery>
+
+===[[Pauper's Drop (Level)|Pauper's Drop]]===
+<gallery mode="packed" heights="220">
+File:Pauper'sDrop L1.png|[[Pauper's Drop (Level)/L1|Level One]]
+File:Pauper'sDrop L2.png|[[Pauper's Drop (Level)/L2|Level Two]]
+File:Pauper'sDrop L3.png|[[Pauper's Drop (Level)/L3|Level Three]]
+File:Pauper'sDrop L4.png|[[Pauper's Drop (Level)/L4|Level Four]]
+File:Pauper'sDrop L5.png|[[Pauper's Drop (Level)/L5|Level Five]]
+</gallery>
+
+===[[Siren Alley]]===
+<gallery mode="packed" heights="220">
+File:SirenAlley L0.png|[[Siren Alley/L0|Level Zero]]
+File:SirenAlley L1.png|[[Siren Alley/L1|Level One]]
+File:SirenAlley L2.png|[[Siren Alley/L2|Level Two]]
+File:SirenAlley L3.png|[[Siren Alley/L3|Level Three]]
+</gallery>
+
+===[[Dionysus Park]]===
+<gallery mode="packed" heights="220">
+File:DionysusPark L1.png|[[Dionysus Park/L1|Level One]]
+File:DionysusPark L2.png|[[Dionysus Park/L2|Level Two]]
+File:DionysusPark L3.png|[[Dionysus Park/L3|Level Three]]
+</gallery>
+
+===[[Fontaine Futuristics (Level)|Fontaine Futuristics]]===
+<gallery mode="packed" heights="220">
+File:FontaineFuturistics L1.png|[[Fontaine Futuristics (Level)/L1|Level One]]
+File:FontaineFuturistics_L2.png|[[Fontaine Futuristics (Level)/L2|Level Two]]
+File:FontaineFuturistics_L3.png|[[Fontaine Futuristics (Level)/L3|Level Three]]
+File:FontaineFuturistics L4.png|[[Fontaine Futuristics (Level)/L4|Level Four]]
+File:FontaineFuturistics L5.png|[[Fontaine Futuristics (Level)/L5|Level Five]]
+</gallery>
+
+===[[Outer Persephone]]===
+<gallery mode="packed" heights="220">
+File:OuterPersephone.png|[[Outer Persephone/L1|Level One]]
+</gallery>
+
+===[[Inner Persephone]]===
+<gallery mode="packed" heights="220">
+File:Inner Persephone Lvl1.png|[[Inner Persephone/L1|Level One]]
+File:Inner Persephone Lvl2.png|[[Inner Persephone/L2|Level Two]]
+File:Inner Persephone Lvl3.png|[[Inner Persephone/L3|Level Three]]
+File:Inner Persephone Lvl4.png|[[Inner Persephone/L4|Level Four]]
+File:Inner Persephone Lvl5.png|[[Inner Persephone/L5|Level Five]]
+</gallery>
+
+===[[The Adonis Baths]]===
+<gallery mode="packed" heights="220">
+File:PT Adonis Baths.png|[[The Adonis Baths/L1|Level One]]
+</gallery>
+
+===[[Atlantic Express Train Upkeep]]===
+<gallery mode="packed" heights="220">
+File:PT Train Upkeep L1.png|[[Atlantic Express Train Upkeep/L1|Level One]]
+File:PT Train Upkeep L2.png|[[Atlantic Express Train Upkeep/L2|Level Two]]
+</gallery>
+
+===[[Pauper's Drop Market]]===
+<gallery mode="packed" heights="220">
+File:PT Paupers Drop Market L1.png|[[Pauper's Drop Market/L1|Level One]]
+File:PT Paupers Drop Market L2.png|[[Pauper's Drop Market/L2|Level Two]]
+</gallery>
+
+===[[Simon Wales' Church]]===
+<gallery mode="packed" heights="220">
+File:PT Simon Wales Church L1.png|[[Simon Wales' Church/L1|Level One]]
+File:PT Simon Wales Church L2.png|[[Simon Wales' Church/L2|Level Two]]
+</gallery>
+
+===[[Persephone Cell Block F]]===
+<gallery mode="packed" heights="220">
+File:PT Persephone Cellblock F.png|[[Persephone Cell Block F/L1|Level One]]
+</gallery>
+
+===[[Minerva's Den (Level)|Minerva's Den]]===
+<gallery mode="packed" heights="220">
+File:MinervasDen_L0.png|[[Minerva's Den (Level)/L0|Level Zero]]
+File:MinervasDen_L1.png|[[Minerva's Den (Level)/L1|Level One]]
+File:MinervasDen_L2.png|[[Minerva's Den (Level)/L2|Level Two]]
+</gallery>
+
+===[[Operations]]===
+<gallery mode="packed" heights="220">
+File:Operations L1.png|[[Operations/L1|Level One]]
+File:Operations L2.png|[[Operations/L2|Level Two]]
+File:Operations L3.png|[[Operations/L3|Level Three]]
+File:Operations L4.png|[[Operations/L4|Level Four]]
+</gallery>
+
+===[[The Thinker (Level)|The Thinker]]===
+<gallery mode="packed" heights="220">
+File:TheThinker L1.png|[[The Thinker (Level)/L0|Level Zero]]
+File:TheThinker L2.png|[[The Thinker (Level)/L1|Level One]]
+File:TheThinker L3.png|[[The Thinker (Level)/L2|Level Two]]
+</gallery>
+{{MapKeyBio2}}
+==Plasmids, Gene Tonics and Audio Diary maps==
+===[[Adonis Luxury Resort]]===
+<gallery mode="packed" heights="220">
+File:Adonis_L0_extra.png|[[Adonis Luxury Resort/L0 extra|Level Zero]]
+</gallery>
+
+===[[Dionysus Park]]===
+<gallery mode="packed" heights="220">
+File:DionysusPark L1.png|[[Dionysus Park/L1|Level One]]
+File:DionysusPark L2.png|[[Dionysus Park/L2|Level Two]]
+File:DionysusPark L3.png|[[Dionysus Park/L3|Level Three]]
+</gallery>
+
+===[[Fontaine Futuristics (Level)|Fontaine Futuristics]]===
+<gallery mode="packed" heights="220">
+File:FontaineFuturistics L1 extra.png|[[Fontaine Futuristics (Level)/L1 extra|Level One]]
+File:FontaineFuturistics_L2_extra.png|[[Fontaine Futuristics (Level)/L2 extra|Level Two]]
+File:FontaineFuturistics_L3_extra.png|[[Fontaine Futuristics (Level)/L3 extra|Level Three]]
+File:FontaineFuturistics L4 extra.png|[[Fontaine Futuristics (Level)/L4 extra|Level Four]]
+File:FontaineFuturistics_L5_extra.png|[[Fontaine Futuristics (Level)/L5 extra|Level Five]]
+</gallery>
+
+===[[Outer Persephone]]===
+<gallery mode="packed" heights="220">
+File:OuterPersephone_extra.png|[[Outer Persephone/L1 extra|Level One]]
+</gallery>
+
+===[[Minerva's Den (Level)|Minerva's Den]]===
+<gallery mode="packed" heights="220">
+File:MinervasDen_L0_extra.png|[[Minerva's Den (Level)/L0 extra|Level Zero]]
+File:MinervasDen_L1_extra.png|[[Minerva's Den (Level)/L1 extra|Level One]]
+File:MinervasDen_L2_extra.png|[[Minerva's Den (Level)/L2 extra|Level Two]]
+</gallery>
+
+===[[Operations]]===
+<gallery mode="packed" heights="220">
+File:Operations L1 extra.png|[[Operations/L1 extra|Level One]]
+File:Operations L2 extra.png|[[Operations/L2 extra|Level Two]]
+File:Operations L3 extra.png|[[Operations/L3 extra|Level Three]]
+File:Operations L4 extra.png|[[Operations/L4 extra|Level Four]]
+</gallery>
+
+===[[The Thinker (Level)|The Thinker]]===
+<gallery mode="packed" heights="220">
+File:TheThinker L1 extra.png|[[The Thinker (Level)/L0 extra|Level Zero]]
+File:TheThinker L2 extra.png|[[The Thinker (Level)/L1 extra|Level One]]
+</gallery>
+{{MapKeyBio2}}
+[[Category:BioShock 2 Level Maps]]

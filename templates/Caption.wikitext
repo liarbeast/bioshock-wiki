@@ -1,0 +1,6 @@
+<blockquote>
+{{{1|Insert the text of the caption here, without quotation marks.}}}
+{{#if:{{{2|}}}|<cite>{{{2}}}{{#if:{{{3|}}}|, {{{3}}}}}</cite>}}
+</blockquote><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]</noinclude>

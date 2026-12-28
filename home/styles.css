@@ -1,0 +1,11 @@
+/* Only for the homepage. Building blocks that other pages can use too, such as
+   tiles and panels, are in MediaWiki:Citizen.css. */
+
+/* The title and the line below it, at the top. The space is the skin's
+   --space-xl, written out because TemplateStyles only accepts variables for
+   colours. */
+.bw-welcome {
+	padding-top: 1.5rem;
+	padding-bottom: 1.5rem;
+	text-align: center;
+}
