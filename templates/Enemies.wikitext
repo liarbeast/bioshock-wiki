@@ -1,0 +1,27 @@
+{{Navheading
+|Enemies
+|Enemies in [[Rapture]]
+|{{Navboxrow
+|position   = top
+|title      = [[BioShock Enemies|Enemies]] in ''[[BioShock]]''
+|row1header = [[Splicer]]s
+|row1       = [[Thuggish Splicer]] · [[Leadhead Splicer]] · [[Nitro Splicer]] · [[Houdini Splicer]] · [[Spider Splicer]]
+|row2header = [[Big Daddy|Protectors]]
+|row2       = [[Bouncer]] · [[Rosie]]
+|row3header = [[Security Devices]]
+|row3       = [[Security Bot]] · [[Security Camera]] · [[Turret]]
+}}
+{{Navboxrow
+|position   = bottom
+|title      = [[BioShock 2 Enemies|Enemies]] in ''[[BioShock 2]]''
+|row1header = [[Splicer]]s
+|row1       = [[Thuggish Splicer#BioShock 2|Thuggish Splicer]] · [[Leadhead Splicer#BioShock 2|Leadhead Splicer]] · [[Brute Splicer]] · [[Houdini Splicer#BioShock 2|Houdini Splicer]] · [[Spider Splicer#BioShock 2|Spider Splicer]]
+|row2header = [[Big Daddy|Protectors]]
+|row2       = [[Big Sister]] · [[Bouncer#BioShock 2|Bouncer]] · [[Rosie#BioShock 2|Rosie]] · [[Rumbler]] · [[Alpha Series (Big Daddy)|Alpha Series]] · {{Nowrap|[[Lancer]] (''[[Minerva's Den (DLC)|Minerva's Den]]'')}}
+|row3header = [[Security Devices]]
+|row3       = [[Security Bot]] · [[Security Camera]] · [[Turret]] · [[Mini-Turret]]
+}}
+}}<noinclude>
+{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>

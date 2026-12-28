@@ -561,6 +561,73 @@ div.cm-editor .cm-selectionBackground {
 	border-color: var( --border-color-warning );
 }
 
+/* Navigation boxes at the end of articles, after Tolkien Gateway: slim bars that
+   fold open. Used by Template:Navheading, with its rows from Template:Navboxrow.
+   The see-through tints get weaker from the title to the smallest label, and let
+   the lines of the scooped corners show through. */
+.mw-parser-output .navbox {
+	--bw-line-background: var( --color-surface-1 );
+	clear: both;
+	width: 100%;
+	margin-block: var( --space-xs );
+	overflow: hidden;
+	font-size: var( --font-size-small );
+	line-height: var( --line-height-small );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+	border-spacing: 0;
+}
+
+.mw-parser-output :not( .navbox ) + .navbox {
+	margin-top: var( --space-lg );
+}
+
+.navbox :is( th, td ) {
+	padding: var( --space-xs ) var( --space-sm );
+}
+
+.navbox tr + tr > * {
+	border-top: 1px solid var( --border-color-base );
+}
+
+/* Labels. Those with a rowspan are the main ones, the others are inside a group. */
+.navbox th {
+	font-weight: var( --font-weight-medium );
+	text-align: end;
+	background-color: color-mix( in srgb, var( --color-subtle ) 4%, transparent );
+}
+
+.navbox th[ rowspan ] {
+	width: min( 10rem, 28vw );
+	background-color: color-mix( in srgb, var( --color-subtle ) 8%, transparent );
+}
+
+/* Title, with room for the Expand button on both sides, so that it stays centred */
+.navbox tr:first-child > th {
+	position: relative;
+	padding-inline: 6rem;
+	text-align: center;
+	background-color: color-mix( in srgb, var( --color-subtle ) 12%, transparent );
+}
+
+/* The second one is the same button before the wiki's script has loaded */
+.navbox .mw-collapsible-toggle,
+.navbox:not( .mw-made-collapsible ) tr:first-child > th::before {
+	position: absolute;
+	inset-inline-end: var( --space-sm );
+	font-weight: var( --font-weight-normal );
+}
+
+/* One centred line of links, without labels */
+.navbox td[ colspan='3' ] {
+	text-align: center;
+}
+
+/* Titles and labels are links too: only the lists are gold */
+.navbox th a:not( .new ) {
+	color: inherit;
+}
+
 /* Galleries: the frame around each picture has the infobox's colour and border */
 li.gallerybox div.thumb {
 	background-color: var( --color-surface-1 );
@@ -583,6 +650,7 @@ li.gallerybox div.thumb {
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup,
 .portable-infobox,
+.navbox,
 .bw-notice,
 .bw-panel,
 .bw-tile {

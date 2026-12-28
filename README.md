@@ -11,6 +11,10 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
 | `templates/Quote.wikitext` | [Template:Quote](https://bioshock.miraheze.org/wiki/Template:Quote) |
 | `templates/Caption.wikitext` | [Template:Caption](https://bioshock.miraheze.org/wiki/Template:Caption) |
+| `templates/Navheading.wikitext` | [Template:Navheading](https://bioshock.miraheze.org/wiki/Template:Navheading) |
+| `templates/Vigors.wikitext` | [Template:Vigors](https://bioshock.miraheze.org/wiki/Template:Vigors) |
+| `templates/Pcs.wikitext` | [Template:Pcs](https://bioshock.miraheze.org/wiki/Template:Pcs) |
+| `templates/Enemies.wikitext` | [Template:Enemies](https://bioshock.miraheze.org/wiki/Template:Enemies) |
 | `templates/Level maps.wikitext` | Template:Level maps, temporary: see "Replacing extension code" |
 | `templates/HelpCaption.wikitext` | Template:HelpCaption, temporary: see "Replacing extension code" |
 | `articles/` | The articles with the same names, rewritten once. The wiki has the current versions |
@@ -91,6 +95,10 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
 `Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+## Navigation boxes
+
+The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored.
 
 ## Replacing extension code
 

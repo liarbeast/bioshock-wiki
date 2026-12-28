@@ -1,0 +1,4 @@
+<table class="mw-collapsible mw-{{{type|collapsed}}} navbox"><tr><th colspan="3">{{{2}}}</th></tr>{{#if:{{{text|}}}|<tr><td colspan="3">{{{text}}}</td></tr>}}{{{3|}}}</table><noinclude>
+{{Documentation}}
+[[Category:Meta templates|{{PAGENAME}}]][[Category:Navboxes| ]]
+</noinclude>

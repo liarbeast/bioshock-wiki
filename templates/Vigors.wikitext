@@ -1,0 +1,8 @@
+{{Navheading
+|Vigors
+|[[Vigor]]s
+|text = [[Bucking Bronco]] · [[Charge]] · [[Devil's Kiss]] · [[Murder of Crows]] · [[Possession]] · [[Return to Sender]] · [[Shock Jockey]] · [[Undertow]]
+}}<noinclude>
+{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>
