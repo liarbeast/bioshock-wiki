@@ -13,13 +13,47 @@
 ( function () {
 	'use strict';
 
-	const source = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@main/';
+	const repository = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@';
 	const summary = 'Update from [https://github.com/liarbeast/bioshock-wiki GitHub]';
 
-	// The browser would otherwise reuse a file it downloaded up to a week ago
+	let version;
+
+	async function versionExists( number ) {
+		const response = await fetch( `${ repository }wiki-${ number }/wiki-files.json`, { cache: 'no-store' } );
+		if ( !response.ok && response.status !== 404 ) {
+			throw new Error( `GitHub's files could not be read (${ response.status }).` );
+		}
+		return response.ok;
+	}
+
+	// Every change to main gets a tag: wiki-1, wiki-2 and so on. The newest is found
+	// by doubling the number until it doesn't exist, then halving the gap. Reading
+	// main itself is not an option, because jsDelivr keeps old copies of it for hours.
+	async function findNewestVersion() {
+		let newest = 0;
+		let missing = 1;
+		while ( await versionExists( missing ) ) {
+			newest = missing;
+			missing *= 2;
+		}
+		while ( missing - newest > 1 ) {
+			const middle = Math.floor( ( newest + missing ) / 2 );
+			if ( await versionExists( middle ) ) {
+				newest = middle;
+			} else {
+				missing = middle;
+			}
+		}
+		if ( !newest ) {
+			throw new Error( 'No version was found on GitHub.' );
+		}
+		return newest;
+	}
+
+	// The browser would otherwise reuse an answer it got earlier
 	async function download( file ) {
 		const path = file.split( '/' ).map( encodeURIComponent ).join( '/' );
-		const response = await fetch( source + path, { cache: 'no-store' } );
+		const response = await fetch( `${ repository }wiki-${ version }/${ path }`, { cache: 'no-store' } );
 		if ( !response.ok ) {
 			throw new Error( `GitHub's copy of ${ file } could not be read (${ response.status }).` );
 		}
@@ -95,6 +129,7 @@
 
 	// Whole files first. A page that is also a file gets its other changes next time
 	async function findAllChanges( api ) {
+		version = await findNewestVersion();
 		const [ files, articles ] = await Promise.all( [ findChanges( api ), findArticleChanges( api ) ] );
 		const titles = new Set( files.map( ( change ) => change.title ) );
 		return [ ...files, ...articles.filter( ( change ) => !titles.has( change.title ) ) ];
@@ -228,7 +263,7 @@
 
 		UpdateDialog.prototype.showChanges = function ( changes ) {
 			if ( !changes.length ) {
-				this.panel.$element.text( 'The wiki is up to date. If you just changed something on GitHub, try again in a few minutes.' );
+				this.panel.$element.text( `The wiki is up to date with version ${ version } on GitHub. If you just changed something there, try again in a minute.` );
 				return;
 			}
 			rows = changes.map( ( change ) => {
@@ -256,7 +291,7 @@
 				return { change, checkbox, field, $row };
 			} );
 			this.panel.$element.empty().append(
-				$( '<p>' ).text( 'These pages differ from GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page\'s history.' ),
+				$( '<p>' ).text( `These pages differ from version ${ version } on GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page's history.` ),
 				rows.map( ( row ) => row.$row )
 			);
 			this.actions.setMode( 'choose' );

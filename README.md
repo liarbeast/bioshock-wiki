@@ -89,7 +89,7 @@ Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers, so t
 
 - **Setting it up:** paste the whole file into your own `Special:MyPage/common.js` on the wiki and save. Do this again only when `js/update-button.js` itself changes.
 - **Adding a page:** put the file in the repository and add a line with the file and its wiki page to `wiki-files.json`. The two temporary templates and `articles/` are left out on purpose, because they are used once.
-- **Public repository:** the wiki only lets scripts read GitHub through jsDelivr, which serves public repositories. jsDelivr keeps old copies for hours, so `.github/workflows/refresh-jsdelivr.yml` refreshes them after every change to `main`.
+- **Public repository:** the wiki only lets scripts read GitHub through jsDelivr, which serves public repositories. jsDelivr keeps old copies of `main` for hours, so `.github/workflows/number-version.yml` gives every change to `main` its own tag (`wiki-1`, `wiki-2` and so on), and the button reads the newest one. Don't delete these tags.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
 
