@@ -1,0 +1,6 @@
+{{Mbox
+|header  = This is the documentation of [[Template:{{BASEPAGENAME}}]].
+|content = It is shown at the bottom of that page.
+}}<includeonly>[[Category:Template documentation|{{PAGENAME}}]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Template documentation| ]]</noinclude>
