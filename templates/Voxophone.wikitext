@@ -41,7 +41,8 @@
 === Code Book Location ===
 [[{{{booklocationimg}}}|200px|{{#if:{{{booklocationimgdesc|}}}|{{{booklocationimgdesc}}}|Code Book ''{{{name}}}''}}]] {{#if:{{{booklocationimg2|}}}|[[{{{booklocationimg2}}}|200px|{{#if:{{{booklocationimgdesc2|}}}|{{{booklocationimgdesc2}}}|Code Book ''{{{name}}}''}}]]}}
 {{#if:{{{locationimg|}}}|
-=== Voxophone Location ===}}
+=== Voxophone Location ===
+}}
 }}
 {{#if:{{{locationimg|}}}|[[{{{locationimg}}}|200px|{{#if:{{{locationimgdesc|}}}|{{{locationimgdesc}}}|{{{name}}}}}]]}} {{#if:{{{locationimg2|}}}|[[{{{locationimg2}}}|200px|{{#if:{{{locationimgdesc2|}}}|{{{locationimgdesc2}}}|{{{name}}}}}]]}} {{#if:{{{locationimg3|}}}|[[{{{locationimg3}}}|200px|{{#if:{{{locationimgdesc3|}}}|{{{locationimgdesc3}}}|{{{name}}}}}]]}}<includeonly>[[Category:{{{level}}} Voxophones]]</includeonly><noinclude>
 {{Documentation}}
