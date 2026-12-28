@@ -385,10 +385,58 @@ div.cm-editor .cm-selectionBackground {
 	transform: scaleX( -1 );
 }
 
+/* Panels: the infobox's colour and border, for notices and for the blocks on the
+   homepage */
+.bw-notice,
+.bw-panel {
+	--bw-line-background: var( --color-surface-1 );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+}
+
+.bw-panel {
+	padding: var( --space-lg );
+}
+
+/* The first heading or picture starts at the top, the last line ends at the bottom */
+.bw-panel > :first-child,
+.bw-panel > .mw-heading:first-child > * {
+	margin-top: 0;
+	padding-top: 0;
+}
+
+.bw-panel > :last-child {
+	margin-bottom: 0;
+}
+
+/* Side by side, in equal columns that wrap on small screens */
+.bw-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( min( 100%, 18rem ), 1fr ) );
+	gap: var( --space-md );
+	margin-block: var( --space-md );
+}
+
+/* The same for a row of buttons */
+.bw-grid.bw-grid--buttons {
+	grid-template-columns: repeat( auto-fit, minmax( 9rem, 1fr ) );
+	gap: var( --space-sm );
+}
+
+.bw-grid--buttons .cdx-button {
+	width: 100%;
+}
+
+/* A few buttons in a row, at their own width */
+.bw-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-sm );
+}
+
 /* Notices in articles: a slim bar with an icon, after the Star Citizen Wiki.
    Used by Template:Mbox. The icons are Wikimedia's Codex icons. */
 .bw-notice {
-	--bw-line-background: var( --color-surface-1 );
 	--bw-notice-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M11 15H9v-2h2zm0-4H9V5h2z'/%3E%3Cpath d='M10 1a9 9 0 110 18 9 9 0 010-18m0 2a7 7 0 100 14 7 7 0 000-14'/%3E%3C/svg%3E" );
 	display: flex;
 	gap: var( --space-xs );
@@ -396,8 +444,6 @@ div.cm-editor .cm-selectionBackground {
 	padding: var( --space-sm ) var( --space-md );
 	font-size: var( --font-size-small );
 	line-height: var( --line-height-small );
-	background-color: var( --color-surface-1 );
-	border: 1px solid var( --border-color-base );
 }
 
 .bw-notice::before {
@@ -447,7 +493,8 @@ li.gallerybox div.thumb {
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup,
 .portable-infobox,
-.bw-notice {
+.bw-notice,
+.bw-panel {
 	--bw-corner: var( --bw-scoop );
 	border-radius: var( --bw-corner );
 	corner-shape: scoop;

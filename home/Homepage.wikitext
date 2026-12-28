@@ -1,0 +1,23 @@
+__NOTOC__ __NOEDITSECTION__
+= BioShock Wiki =
+<div class="bw-grid bw-grid--buttons">
+<div>[[:Category:Characters|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Characters</span>]]</div>
+<div>[[:Category:Locations|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Locations</span>]]</div>
+<div>[[:Category:Enemies|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Enemies</span>]]</div>
+<div>[[:Category:Weapons|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Weapons</span>]]</div>
+<div>[[:Category:Items|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Items</span>]]</div>
+<div>[[Plasmid|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Plasmids</span>]]</div>
+</div>
+
+== Featured articles ==
+{{Homepage featured}}
+
+<div class="bw-panel">
+== We need your help ==
+Most of our articles were last updated in 2020. Would you kindly fix a mistake, add a source or fill in what's missing?
+
+<div class="bw-buttons">
+<div>[[Special:CreateAccount|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large cdx-button--action-progressive cdx-button--weight-primary">Create an account</span>]]</div>
+<div>[[Special:Random|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large">Improve a random article</span>]]</div>
+</div>
+</div>

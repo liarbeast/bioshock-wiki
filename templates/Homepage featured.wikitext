@@ -1,0 +1,50 @@
+<!-- The two featured articles on the homepage. A new pair appears every week, and after the last pair it starts again with the first.
+To change a pair: replace the name and the text. To add a picture, put this on a new line above the name: [[File:Name of the picture.jpg|640px]]
+To add a pair: copy a block, give it the next number, and raise the "4" in the first line by one. -->{{#switch: {{#expr: {{CURRENTWEEK}} mod 4 }}
+| 0 =
+<div class="bw-grid">
+<div class="bw-panel">
+=== [[Rapture]] ===
+The city at the bottom of the Atlantic, built by Andrew Ryan for people who wanted to live without governments, gods or limits.
+</div>
+<div class="bw-panel">
+=== [[Columbia]] ===
+The city in the clouds, sent across the world as a showpiece of American ideals before it broke away from the country that built it.
+</div>
+</div>
+| 1 =
+<div class="bw-grid">
+<div class="bw-panel">
+=== [[Andrew Ryan]] ===
+The businessman who founded Rapture, convinced that everyone is entitled to the sweat of their own brow.
+</div>
+<div class="bw-panel">
+=== [[Elizabeth]] ===
+The young woman kept in a tower on Monument Island, who can open tears to other places and times.
+</div>
+</div>
+| 2 =
+<div class="bw-grid">
+<div class="bw-panel">
+=== [[Big Daddy]] ===
+The heavy guardian in a diving suit that walks Rapture's halls and protects the Little Sisters at any cost.
+</div>
+<div class="bw-panel">
+=== [[Songbird]] ===
+The huge winged creature that guards Elizabeth's tower in Columbia, and her only company for years.
+</div>
+</div>
+| 3 =
+<div class="bw-grid">
+<div class="bw-panel">
+=== [[Little Sister]] ===
+The girls who wander through Rapture to gather ADAM, always with a protector close by.
+</div>
+<div class="bw-panel">
+=== [[Booker DeWitt]] ===
+The former Pinkerton agent sent to Columbia with one job: bring back the girl and wipe away the debt.
+</div>
+</div>
+}}<noinclude>
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

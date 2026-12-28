@@ -9,6 +9,8 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
+| `home/Homepage.wikitext` | The wiki's homepage |
+| `templates/Homepage featured.wikitext` | Template:Homepage featured |
 
 ## Making changes
 
@@ -17,7 +19,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 3. Commit the file and push it to `main`, or open a pull request.
 4. Copy the whole file to its wiki page and save it. This needs interface administrator rights.
 
-The pages are `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
+The pages are `home.html` (the homepage), `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
 
 The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
 
@@ -77,3 +79,9 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
 `Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+## Homepage
+
+`home/Homepage.wikitext` uses the skin's own buttons and three small building blocks from `Citizen.css`, which work on any page: `.bw-panel` (a block with the infobox's colour, border and corners), `.bw-grid` (equal columns that wrap on small screens, or a row of equal buttons with `.bw-grid--buttons`) and `.bw-buttons` (buttons at their own width).
+
+The two featured articles come from `templates/Homepage featured.wikitext`, which holds a list of pairs and shows the next pair every week.
