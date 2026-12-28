@@ -88,7 +88,7 @@ Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers, so t
 
 `js/update-button.js` adds **Update from GitHub** to your user menu. It compares the files on `main` with the wiki, lists the pages that differ, and saves the ticked ones under your account. Nothing changes until you press **Update**, and old versions stay in each page's history. Styling and scripts need interface administrator rights.
 
-- **Setting it up:** paste the whole file into your own `Special:MyPage/common.js` on the wiki and save. Do this again only when `js/update-button.js` itself changes.
+- **Setting it up:** paste the whole file into your own `Special:MyPage/common.js` on the wiki and save. If that page already holds other lines, such as the one that loads jswikibot, keep them above the button's code. When `js/update-button.js` itself changes, replace only the button's code, from `/* "Update from GitHub" button` to the end.
 - **Adding a page:** put the file in the repository and add a line with the file and its wiki page to `wiki-files.json`. The two temporary templates and `articles/` are used once. Take their lines out once they are on the wiki, or the button will offer to undo later edits to those articles.
 - **Public repository:** the wiki only lets scripts read GitHub through jsDelivr, which serves public repositories. jsDelivr keeps old copies of `main` for hours, so `.github/workflows/number-version.yml` gives every change to `main` its own tag (`wiki-1`, `wiki-2` and so on), and the button reads the newest one. Don't delete these tags.
 
@@ -216,13 +216,13 @@ The articles came from Fandom with code for extensions that this wiki doesn't us
 5. Search:
 
    ```
-   \{\{HelpCaption\|
+   \{\{HelpCaption(?=\s*[|}])
    ```
 
    Replace with:
 
    ```
-   {{subst:HelpCaption|
+   {{subst:HelpCaption
    ```
 
 6. Search:
