@@ -147,9 +147,9 @@ function p.main( frame )
 		return ''
 	end
 
-	-- A new pick every hour. Asking for the hour also tells MediaWiki to
-	-- refresh the page that often.
-	math.randomseed( tonumber( os.date( '!%j' ) ) * 24 + tonumber( os.date( '!%H' ) ) + ( tonumber( frame.args.seed ) or 0 ) )
+	-- A new pick every day, at midnight UTC. Asking for the date also tells
+	-- MediaWiki when to refresh the page.
+	math.randomseed( tonumber( os.date( '!%Y%j' ) ) + ( tonumber( frame.args.seed ) or 0 ) )
 
 	for _ = 1, MAX_TRIES do
 		local id = randomId( ranges, total )

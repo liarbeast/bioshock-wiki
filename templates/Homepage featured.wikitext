@@ -1,5 +1,5 @@
 {{#invoke:Homepage featured|main|count=2|pages=67477-70378}}<noinclude>
-Shows random articles on the homepage, with a picture and the first lines of text from the article itself. There is a new pick every hour. [[Module:Homepage featured]] does the work.
+Shows random articles on the homepage, with a picture and the first lines of text from the article itself. There is a new pick every day. [[Module:Homepage featured]] does the work.
 
 * '''count''' is the number of articles.
 * '''pages''' is where it picks from: the page IDs of the articles. An article's ID is on its "Page information" page. If many articles are added later, add their IDs as a second range, such as <code>67477-70378, 110600-112500</code>.
