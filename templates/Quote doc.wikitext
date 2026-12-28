@@ -1,0 +1,49 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Shows a quote with its speaker, usually at the top of an article or section.",
+	"params": {
+		"1": {
+			"label": "Quote",
+			"description": "What is said, without quotation marks.",
+			"type": "content",
+			"required": true
+		},
+		"2": {
+			"label": "Speaker",
+			"description": "Who says it.",
+			"type": "content",
+			"example": "[[Andrew Ryan]]",
+			"required": true
+		},
+		"3": {
+			"label": "Source",
+			"description": "The page the quote comes from. Without a source, the article is added to a list of quotes that need one.",
+			"type": "wiki-page-name",
+			"example": "BioShock",
+			"suggested": true
+		},
+		"nocat": {
+			"label": "Skip the list",
+			"description": "Fill in true if the source is given in another way, such as a footnote.",
+			"type": "line",
+			"suggestedvalues": [
+				"true"
+			]
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2",
+		"3",
+		"nocat"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Quote|A man chooses. A slave obeys.|[[Andrew Ryan]]|BioShock}}
+</pre>
+{{Quote|A man chooses. A slave obeys.|[[Andrew Ryan]]|BioShock}}

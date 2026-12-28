@@ -1,0 +1,36 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Shows a text that appears in a game, such as a help message or a description. For something a character says, use Quote.",
+	"params": {
+		"1": {
+			"label": "Text",
+			"description": "The text, without quotation marks.",
+			"type": "content",
+			"required": true
+		},
+		"2": {
+			"label": "Speaker or origin",
+			"description": "Who says it or where it is shown.",
+			"type": "content"
+		},
+		"3": {
+			"label": "Source",
+			"description": "More about the source. It only shows if the origin is filled in too.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2",
+		"3"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==Example==
+<pre>
+{{Caption|I'm telling the other girls that I have the best Daddy!|[[Little Sister]]}}
+</pre>
+{{Caption|I'm telling the other girls that I have the best Daddy!|[[Little Sister]]}}

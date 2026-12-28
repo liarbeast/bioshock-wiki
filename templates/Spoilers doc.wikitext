@@ -1,0 +1,10 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "Warns readers that the text below gives away the story. Put it above the first section that does. The article is added to the category Spoilers. It works for every game.",
+	"params": {},
+	"format": "inline"
+}
+</templatedata>
+
+To use it, type {{t|Spoilers}}.

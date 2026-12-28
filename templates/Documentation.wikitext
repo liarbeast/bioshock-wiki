@@ -1,0 +1,8 @@
+<includeonly><div class="bw-panel" style="clear: both; margin-top: 1rem;">
+'''About this template''' · [[Special:EditPage/{{FULLPAGENAME}}/doc|{{#ifexist:{{FULLPAGENAME}}/doc|Edit|Add}} the documentation]]
+
+{{{1|{{#ifexist:{{FULLPAGENAME}}/doc|{{{{FULLPAGENAME}}/doc}}}}}}}
+</div></includeonly><noinclude>
+{{Documentation}}
+[[Category:Template documentation| ]]
+</noinclude>

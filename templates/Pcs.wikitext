@@ -1,0 +1,7 @@
+{{Navheading
+|pcs
+|Playable characters in the ''BioShock'' series
+|text = [[Jack]] · [[Subject Delta]] ([[Little Sister]] · [[Subject Sigma]] · [[Charles Milton Porter]] · [[BioShock 2 Multiplayer Characters]]) · [[Booker DeWitt]] ([[Zachary Hale Comstock]] · [[Elizabeth]])
+}}<noinclude>{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>

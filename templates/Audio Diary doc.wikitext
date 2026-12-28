@@ -1,0 +1,198 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The transcript of an Audio Diary, with its portrait, sound and location. Only for articles about one diary.",
+	"params": {
+		"game": {
+			"label": "Game",
+			"description": "Where the diary comes from. It decides which portrait Andrew Ryan and Brigid Tenenbaum get.",
+			"type": "line",
+			"suggestedvalues": [
+				"BioShock",
+				"BioShock 2",
+				"BioShock 2 Multiplayer",
+				"Minerva's Den",
+				"Something in the Sea"
+			],
+			"suggested": true
+		},
+		"name": {
+			"label": "Title",
+			"description": "The title of the diary.",
+			"type": "line",
+			"required": true
+		},
+		"speaker": {
+			"label": "Speaker",
+			"description": "Who speaks. The names in the list have a portrait.",
+			"type": "line",
+			"suggestedvalues": [
+				"\"Big Kate\" O'Malley",
+				"Albert Milonakis",
+				"Andrew Ryan",
+				"Anna Culpepper",
+				"Anya Andersdotter",
+				"Audrey Hesselgren",
+				"Augustus Sinclair",
+				"Barbara Johnson",
+				"Bill McDonagh",
+				"Billy Parson",
+				"Brent Hudson",
+				"Brigid Tenenbaum",
+				"Buck Raleigh",
+				"Carlson Fiddle",
+				"Charles Milton Porter",
+				"Christopher di Remo",
+				"Connor",
+				"Daniel Wales",
+				"Danny Wilkins",
+				"Davis Pittman",
+				"Devin LeMaster",
+				"Diane McClintock",
+				"Dieter Sonnekalb",
+				"Dodge",
+				"Dusky Donovan",
+				"Earl Manley",
+				"Edward Grimes",
+				"Eleanor Lamb (Child)",
+				"Eleanor Lamb (Teen)",
+				"Elliot Nelson",
+				"Ernestine Franklin",
+				"Evelyn Klein",
+				"Felix Birnbaum",
+				"Frank Fontaine",
+				"Gideon Wyborn",
+				"Gil Alexander",
+				"Gilbert Alexander",
+				"Gloria Parson",
+				"Grace Holloway",
+				"Harold Darby",
+				"Harold Parson",
+				"Hector Rodriguez",
+				"J.S. Steinman",
+				"Jack McClendon",
+				"Jackie Rodkins",
+				"Jacob Norris",
+				"James Hollcroft",
+				"James Millard Oakes",
+				"Jamie Byass",
+				"Jasmine Jolene",
+				"Jean-Paul Beauregard",
+				"Johan Mordhagen",
+				"Julianne Corona",
+				"Julie Langford",
+				"Kyburz",
+				"Leo Hartwig",
+				"Louie McGraff",
+				"Mariska Lutz",
+				"Mark Meltzer",
+				"Martin Finnegan",
+				"Mattson",
+				"Mike Novak",
+				"Mlle Blanche de Glace",
+				"Murphy",
+				"Naledi Atkins",
+				"Nicholas Ingraham",
+				"Nigel Weir",
+				"Nina Carnegie",
+				"Oscar Calraca",
+				"Pablo Navarro",
+				"Paparazzi",
+				"Peach Wilkins",
+				"Pierre Gobbi",
+				"Prentice Mill",
+				"Rachelle Jacques",
+				"Reed Wahl",
+				"Rock Flanagan",
+				"Sammy Fletcher",
+				"Sander Cohen",
+				"Silas Bantam",
+				"Silas Cobb",
+				"Simon Wales",
+				"Sofia Lamb",
+				"Stanley Holloway",
+				"Stanley Poole",
+				"Steve Barker",
+				"Sullivan",
+				"Suresh Sheti",
+				"Tasha Denu",
+				"The Thinker",
+				"Thomas",
+				"Tobias Riefers",
+				"Tommy Hanrahan",
+				"Wilson",
+				"Yi Suchong",
+				"Zigo d’Acosta"
+			],
+			"required": true
+		},
+		"level": {
+			"label": "Level",
+			"description": "The level where the diary is found, without a link. The article is added to the category of that level. If the diary is not from a game, repeat the source, such as There's Something in the Sea.",
+			"type": "line",
+			"required": true
+		},
+		"location": {
+			"label": "Location",
+			"description": "A short description of where to find it.",
+			"type": "content",
+			"suggested": true
+		},
+		"locationimg": {
+			"label": "Location picture",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"locationimgdesc": {
+			"label": "Location picture: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"locationimg2": {
+			"label": "Location picture 2",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"locationimgdesc2": {
+			"label": "Location picture 2: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"audio": {
+			"label": "Sound file",
+			"description": "The recording, as a link to the file.",
+			"type": "content",
+			"example": "[[File:Example.ogg]]",
+			"suggested": true
+		},
+		"transcript": {
+			"label": "Transcript, one speaker",
+			"description": "What is said, when only one person speaks.",
+			"type": "content",
+			"suggested": true
+		},
+		"dialog": {
+			"label": "Transcript, more speakers",
+			"description": "What is said, when several people speak. Use this instead of the other transcript.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"game",
+		"name",
+		"speaker",
+		"level",
+		"location",
+		"locationimg",
+		"locationimgdesc",
+		"locationimg2",
+		"locationimgdesc2",
+		"audio",
+		"transcript",
+		"dialog"
+	],
+	"format": "block"
+}
+</templatedata>

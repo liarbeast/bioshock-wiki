@@ -1,5 +1,5 @@
-// The small button that switches a sample page between dark and light mode,
-// and the loading of new CSS while the page is open. Not part of the wiki.
+// The small button that switches a sample page between dark and light mode, the
+// buttons of the navigation boxes, and the loading of new CSS while the page is open. Not part of the wiki.
 ( () => {
 	const root = document.documentElement;
 	const KEY = 'bw-sample-light';
@@ -37,6 +37,22 @@
 	`;
 	holder.attachShadow( { mode: 'open' } ).append( style, button );
 	addEventListener( 'DOMContentLoaded', () => document.body.append( holder ) );
+
+	// The Expand and Collapse buttons of the navigation boxes, as the wiki's script does it
+	addEventListener( 'click', ( event ) => {
+		const toggle = event.target.closest( '.mw-collapsible-toggle' );
+		if ( toggle ) {
+			const closed = toggle.parentElement.classList.toggle( 'mw-collapsed' );
+			toggle.ariaExpanded = !closed;
+			toggle.firstElementChild.textContent = closed ? 'Expand' : 'Collapse';
+			const content = toggle.parentElement.querySelector( '.mw-collapsible-content' );
+			if ( closed ) {
+				content.setAttribute( 'hidden', 'onbeforematch' in document.body ? 'until-found' : 'hidden' );
+			} else {
+				content.removeAttribute( 'hidden' );
+			}
+		}
+	} );
 
 	// An opened file can't check whether Citizen.css changed. So whoever edits it for you
 	// also puts a new number in version.js, and the CSS is then loaded again.

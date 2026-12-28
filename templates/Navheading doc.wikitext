@@ -1,0 +1,45 @@
+<noinclude>{{Documentationpage}}</noinclude>
+This template makes a [[:Category:Navboxes|navigation box]]: a bar that opens into links to related articles. {{t|Navboxrow}} makes the rows.
+
+==Using this==
+<pre>
+{{Navheading
+|Template name
+|Title of the box
+|{{Navboxrow
+|position = top
+|title    = First label
+|row1     = [[Link]] · [[Link]]
+}}
+{{Navboxrow
+|position = bottom
+|title    = Second label
+|row1     = [[Link]] · [[Link]]
+}}
+}}
+</pre>
+
+===Settings===
+*'''first unnamed setting''' - The name of the template page. It is no longer shown, but the title has to come second.
+*'''second unnamed setting''' - The title of the box.
+*'''third unnamed setting''' - The rows.
+*'''text''' - One line of links without labels, instead of rows. See {{t|Vigors}}.
+*'''type''' - Boxes start closed. Use <code>expanded</code> for one that starts open.
+
+==Example==
+{{Navheading
+|Navheading
+|Title of the box
+|{{Navboxrow
+|position = top
+|title    = First label
+|row1     = [[BioShock]] · [[BioShock 2]]
+}}
+{{Navboxrow
+|position = bottom
+|title    = Second label
+|row1     = [[BioShock Infinite]]
+}}
+}}
+
+The look comes from [[MediaWiki:Citizen.css]].

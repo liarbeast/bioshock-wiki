@@ -15,3 +15,41 @@
 .pg-menus .cdx-menu-item{margin:0}
 .pg-menus .citizen-main-menu{display:block;padding:var(--space-xs)}
 .pg-menus .cdx-dialog{font-family:var(--font-family-base)}
+
+/* The button of the navigation boxes: on the wiki its look comes with MediaWiki's
+   collapsible script */
+.mw-collapsible-toggle-default {
+	appearance: none;
+	background: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font: inherit;
+}
+
+.mw-collapsible-toggle-default::before {
+	content: '[';
+}
+
+.mw-collapsible-toggle-default::after {
+	content: ']';
+}
+
+.mw-collapsible-toggle-default .mw-collapsible-text {
+	color: var( --color-progressive );
+}
+
+.mw-collapsible-toggle {
+	cursor: pointer;
+}
+
+.mw-collapsible [ hidden='until-found' ] {
+	display: block;
+	position: absolute;
+	width: 0 !important;
+	height: 0 !important;
+	overflow: hidden !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	border: 0 !important;
+}

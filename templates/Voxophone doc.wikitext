@@ -1,0 +1,165 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The transcript of a Voxophone, with its portrait, sound and location. Only for articles about one Voxophone.",
+	"params": {
+		"name": {
+			"label": "Title",
+			"description": "The title of the Voxophone.",
+			"type": "line",
+			"required": true
+		},
+		"speaker": {
+			"label": "Speaker",
+			"description": "Who speaks. The names in the list have a portrait.",
+			"type": "line",
+			"suggestedvalues": [
+				"Booker DeWitt",
+				"Byron Cotswold",
+				"Constance Field",
+				"Cornelius Slate",
+				"Daisy Fitzroy",
+				"Ed Gaines",
+				"Edmund Munford",
+				"Elizabeth",
+				"Esther Mailer",
+				"First Zealot",
+				"Harrison Powell",
+				"Hattie Gerst",
+				"Jeremiah Fink",
+				"Jimmy Jampot",
+				"Lady Comstock",
+				"Leander Manley",
+				"Preston E. Downs",
+				"Ronald Frank",
+				"Rosalind Lutece",
+				"Rupert Cunningham",
+				"Ty Bradley",
+				"Vivian Monroe",
+				"Wilbur Sykes",
+				"Zachary Hale Comstock"
+			],
+			"required": true
+		},
+		"level": {
+			"label": "Level",
+			"description": "The level where the Voxophone is found, without a link. The article is added to the category of that level.",
+			"type": "line",
+			"required": true
+		},
+		"date": {
+			"label": "Date",
+			"description": "The date of the recording in the game.",
+			"type": "line",
+			"example": "September the 9th, 1893",
+			"suggested": true
+		},
+		"location": {
+			"label": "Location",
+			"description": "A short description of where to find it.",
+			"type": "content",
+			"suggested": true
+		},
+		"locationimg": {
+			"label": "Location picture",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"locationimgdesc": {
+			"label": "Location picture: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"locationimg2": {
+			"label": "Location picture 2",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"locationimgdesc2": {
+			"label": "Location picture 2: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"locationimg3": {
+			"label": "Location picture 3",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"locationimgdesc3": {
+			"label": "Location picture 3: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"booklocation": {
+			"label": "Code Book location",
+			"description": "Where to find the Code Book, if one is needed to reach this Voxophone.",
+			"type": "content"
+		},
+		"booklocationimg": {
+			"label": "Code Book picture",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"booklocationimgdesc": {
+			"label": "Code Book picture: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"booklocationimg2": {
+			"label": "Code Book picture 2",
+			"description": "A picture of the place. Start with \"File:\".",
+			"type": "line",
+			"example": "File:Example.jpg"
+		},
+		"booklocationimgdesc2": {
+			"label": "Code Book picture 2: caption",
+			"description": "The caption under that picture. Without it, the title is used.",
+			"type": "content"
+		},
+		"audio": {
+			"label": "Sound file",
+			"description": "The recording, as a link to the file.",
+			"type": "content",
+			"example": "[[File:Example.ogg]]",
+			"suggested": true
+		},
+		"transcript": {
+			"label": "Transcript, one speaker",
+			"description": "What is said, when only one person speaks.",
+			"type": "content",
+			"suggested": true
+		},
+		"dialog": {
+			"label": "Transcript, more speakers",
+			"description": "What is said, when several people speak. Use this instead of the other transcript.",
+			"type": "content"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"speaker",
+		"level",
+		"date",
+		"location",
+		"locationimg",
+		"locationimgdesc",
+		"locationimg2",
+		"locationimgdesc2",
+		"locationimg3",
+		"locationimgdesc3",
+		"booklocation",
+		"booklocationimg",
+		"booklocationimgdesc",
+		"booklocationimg2",
+		"booklocationimgdesc2",
+		"audio",
+		"transcript",
+		"dialog"
+	],
+	"format": "block"
+}
+</templatedata>

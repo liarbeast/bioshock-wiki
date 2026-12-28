@@ -11,6 +11,21 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
 | `templates/Quote.wikitext` | [Template:Quote](https://bioshock.miraheze.org/wiki/Template:Quote) |
 | `templates/Caption.wikitext` | [Template:Caption](https://bioshock.miraheze.org/wiki/Template:Caption) |
+| `templates/Navheading.wikitext` | [Template:Navheading](https://bioshock.miraheze.org/wiki/Template:Navheading) |
+| `templates/Vigors.wikitext` | [Template:Vigors](https://bioshock.miraheze.org/wiki/Template:Vigors) |
+| `templates/Pcs.wikitext` | [Template:Pcs](https://bioshock.miraheze.org/wiki/Template:Pcs) |
+| `templates/Enemies.wikitext` | [Template:Enemies](https://bioshock.miraheze.org/wiki/Template:Enemies) |
+| `templates/Documentation.wikitext` | [Template:Documentation](https://bioshock.miraheze.org/wiki/Template:Documentation), the box below every template |
+| `templates/Documentationpage.wikitext` | [Template:Documentationpage](https://bioshock.miraheze.org/wiki/Template:Documentationpage), the notice above every documentation page |
+| `templates/Navheading doc.wikitext` | [Template:Navheading/doc](https://bioshock.miraheze.org/wiki/Template:Navheading/doc) |
+| `templates/Audio Diary doc.wikitext` | [Template:Audio Diary/doc](https://bioshock.miraheze.org/wiki/Template:Audio_Diary/doc) |
+| `templates/Caption doc.wikitext` | [Template:Caption/doc](https://bioshock.miraheze.org/wiki/Template:Caption/doc) |
+| `templates/Charinfobox doc.wikitext` | [Template:Charinfobox/doc](https://bioshock.miraheze.org/wiki/Template:Charinfobox/doc) |
+| `templates/For doc.wikitext` | [Template:For/doc](https://bioshock.miraheze.org/wiki/Template:For/doc) |
+| `templates/Main doc.wikitext` | [Template:Main/doc](https://bioshock.miraheze.org/wiki/Template:Main/doc) |
+| `templates/Quote doc.wikitext` | [Template:Quote/doc](https://bioshock.miraheze.org/wiki/Template:Quote/doc) |
+| `templates/Spoilers doc.wikitext` | [Template:Spoilers/doc](https://bioshock.miraheze.org/wiki/Template:Spoilers/doc) |
+| `templates/Voxophone doc.wikitext` | [Template:Voxophone/doc](https://bioshock.miraheze.org/wiki/Template:Voxophone/doc) |
 | `templates/Level maps.wikitext` | Template:Level maps, temporary: see "Replacing extension code" |
 | `templates/HelpCaption.wikitext` | Template:HelpCaption, temporary: see "Replacing extension code" |
 | `articles/` | The articles with the same names, rewritten once. The wiki has the current versions |
@@ -91,6 +106,10 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wiki, with the same scooped corners as popups and infoboxes. `Template:Mbox` is the bar behind all article notices, such as "needs sources" and "stub". The old `image`, `quote`, `character` and colour settings are ignored, so the notices that still pass them keep working.
 
 `Template:Spoilers` is the orange version (`.bw-notice--warning`). `Template:SpoilersInfinite` redirects to it. It uses the skin's warning colours, which are set to orange with the text and background colours at the top of `Citizen.css` (`--color-warning`, `--background-color-warning-subtle` and `--border-color-warning`). The skin's own warnings, such as those in the editor, use the same three.
+
+## Navigation boxes
+
+The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored. The boxes slide open and closed in 250 milliseconds with CSS only, except for visitors who prefer reduced motion. That needs the title and the links in separate `<div>`s, because table rows can't change height gradually.
 
 ## Replacing extension code
 
@@ -178,3 +197,7 @@ Numbers 4 and 5 need the two temporary templates, which copy the maps and help c
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
 The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.
+
+## Template documentation
+
+Every template has a `/doc` page that explains it. `Template:Documentation` shows that page below the template. The settings are written as TemplateData, a list between `<templatedata>` tags. The wiki turns that list into a table, and the visual editor turns it into a form with a label for each setting. The most used templates that people fill in have this; copy one of them to start another.
