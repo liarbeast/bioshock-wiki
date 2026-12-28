@@ -670,6 +670,15 @@ li.gallerybox div.thumb {
 	border-color: var( --border-color-base );
 }
 
+/* Audio players, made by MediaWiki:Common.js. The player itself is the browser's own */
+.bw-audio {
+	display: block;
+	width: 300px;
+	max-width: 100%;
+	height: 40px;
+	margin-block: var( --space-xs );
+}
+
 /* Scooped corners. This is the only place that draws them: to give something
    else the same corners, add it to this list. The sizes are --bw-scoop and
    --bw-scoop-small, at the top of this file. Settings for one element:

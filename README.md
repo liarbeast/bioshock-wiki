@@ -5,6 +5,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | File | Wiki page |
 | --- | --- |
 | `css/Citizen.css` | [MediaWiki:Citizen.css](https://bioshock.miraheze.org/wiki/MediaWiki:Citizen.css) |
+| `js/Common.js` | [MediaWiki:Common.js](https://bioshock.miraheze.org/wiki/MediaWiki:Common.js) |
 | `templates/Spoilers.wikitext` | [Template:Spoilers](https://bioshock.miraheze.org/wiki/Template:Spoilers) |
 | `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
@@ -110,6 +111,10 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 ## Navigation boxes
 
 The boxes with links to related articles, at the end of an article, are modelled on Tolkien Gateway: slim bars that start closed. `Template:Navheading` makes the bar and `Template:Navboxrow`, which is still Fandom's, makes the rows, so a change to `Navheading` or to `.navbox` in `Citizen.css` changes all of them. For a box without row labels, pass the links as `text`, as in `Template:Vigors`. `type = expanded` makes a box start open. The first setting, the template's name, was for the old v·d·e links and is ignored. The boxes slide open and closed in 250 milliseconds with CSS only, except for visitors who prefer reduced motion. That needs the title and the links in separate `<div>`s, because table rows can't change height gradually.
+
+## Audio players
+
+`[[File:Name.ogg]]` shows a player in the article. MediaWiki makes a link to the file page from it, and `js/Common.js` puts the browser's own player in its place, so no extension is needed. The file's own page gets a player too. A link with its own text, `[[:File:Name.ogg|text]]`, stays a link. So does every link in a browser without JavaScript or Ogg Vorbis support (Safari before 18.4). If the TimedMediaHandler extension is ever turned on, empty `MediaWiki:Common.js` first.
 
 ## Replacing extension code
 
