@@ -29,6 +29,7 @@ So change something in the highest layer that fits. For a new gold, change a set
 | `--bw-button` and the lines below it | Main buttons and selected text |
 | `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
 | `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
+| `--bw-line-flat`, `--bw-line-upright` | Thin lines with a diamond |
 | `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
 | `--space-xs` to `--space-lg` | Space. These come from the Citizen skin |
 
@@ -138,6 +139,16 @@ Menus, search, dialogs and notices have the page's background colour and small c
 Infoboxes and picture galleries use the skin's "surface 1" colour in both modes, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black in dark mode.
 
 A picture at the very top of an infobox gets the same 14px of room above it as it has on each side. If you change the infobox width (`--pi-width`), change that number too.
+
+### Lines
+
+- **Without text, not reaching the edges of the page:** a thin line with an open diamond halfway. They are beside quotes, in articles (`----`), at the bottom of the footer, next to the logo, and above the buttons at the bottom of the homepage. The shapes are `--bw-line-flat` and `--bw-line-upright`, used as a mask over the normal border colour (`--border-color-base`).
+- **With a title in the middle:** stepped lines, in infoboxes and in `.bw-divider`.
+- **From edge to edge:** plain, such as the top of the footer and the lines in menus and tables.
+
+### Quotes
+
+Every `<blockquote>` gets the upright line with a diamond on its left. That covers `Template:Quote`, and `Template:Caption` in item cards. The line follows the height of the quote and stays clear of a picture on the left.
 
 ### Notices and spoiler warnings
 
