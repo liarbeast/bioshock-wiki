@@ -1,0 +1,36 @@
+<noinclude>{{Documentationpage}}</noinclude>
+<templatedata>
+{
+	"description": "The copyright notice for images from the BioShock games or from 2K's own websites. Put it on the file page.",
+	"params": {
+		"type": {
+			"label": "Type",
+			"description": "What the file is. Leave empty for an image.",
+			"type": "line",
+			"default": "image",
+			"suggestedvalues": [
+				"image",
+				"sound",
+				"video"
+			]
+		}
+	},
+	"paramOrder": [
+		"type"
+	],
+	"format": "inline"
+}
+</templatedata>
+
+==How to use==
+Choose "This is an image from a BioShock game or 2K's official websites" under Licensing on [[Special:Upload]], and the notice is added for you. On a file page that already exists, add:
+<pre>
+== Licensing ==
+{{BioShock Image}}
+</pre>
+
+Use it only for material from the games or from 2K. Fan art, photos and files under a free licence need another notice from [[:Category:Copyright tags]].
+
+For sounds and videos, use {{t|2K Audio}} and {{t|2K Video}}. They show the same text, so change it only here.
+
+Files with this notice are listed in [[:Category:Fair use files]]. The look comes from {{t|Mbox}}, through {{t|Copyrightbox}}.

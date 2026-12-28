@@ -1,0 +1,4 @@
+{{BioShock Image|type=sound}}<noinclude>
+{{Documentation}}
+[[Category:Copyright tags|{{PAGENAME}}]]
+</noinclude>
