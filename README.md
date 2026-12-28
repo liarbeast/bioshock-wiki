@@ -66,7 +66,7 @@ Selected text is dark on the button gold in both modes.
 
 ## Popups
 
-Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
+Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. They are all drawn by one rule, "Scooped corners" in `Citizen.css`. To give something else the same corners, add it to the list there. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
 
 ## Infoboxes
 
