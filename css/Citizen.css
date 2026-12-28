@@ -363,14 +363,17 @@ div.cm-editor .cm-selectionBackground {
 	background: none;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ) {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption ),
+.bw-divider {
 	display: flex;
 	align-items: center;
 	gap: 12px;
 }
 
 .portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::before,
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+.bw-divider::before,
+.bw-divider::after {
 	content: '';
 	flex: 1;
 	min-width: 16px;
@@ -381,7 +384,8 @@ div.cm-editor .cm-selectionBackground {
 		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 100% 100% / 45% 1px no-repeat;
 }
 
-.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after {
+.portable-infobox .pi-group:not( .pi-collapse ) > .pi-header:not( caption )::after,
+.bw-divider::after {
 	transform: scaleX( -1 );
 }
 
@@ -398,15 +402,38 @@ div.cm-editor .cm-selectionBackground {
 	padding: var( --space-lg );
 }
 
-/* The first heading or picture starts at the top, the last line ends at the bottom */
-.bw-panel > :first-child,
-.bw-panel > .mw-heading:first-child > * {
+/* The first line starts at the top, the last one ends at the bottom */
+.bw-panel :first-child:is( h2, h3, p, .mw-heading ),
+.bw-tile :first-child:is( h2, h3, p, .mw-heading ) {
 	margin-top: 0;
 	padding-top: 0;
 }
 
-.bw-panel > :last-child {
+.bw-tile p {
+	margin-block: 0;
+}
+
+.bw-panel :last-child:is( p ) {
 	margin-bottom: 0;
+}
+
+/* Text on the left and buttons on the right, below each other on small screens */
+.bw-panel--row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-md );
+	align-items: center;
+	justify-content: space-between;
+}
+
+.bw-panel--row > :first-child {
+	flex: 1 1 20rem;
+}
+
+.bw-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --space-sm );
 }
 
 /* Side by side, in equal columns that wrap on small screens */
@@ -417,21 +444,75 @@ div.cm-editor .cm-selectionBackground {
 	margin-block: var( --space-md );
 }
 
-/* The same for a row of buttons */
-.bw-grid.bw-grid--buttons {
+.bw-grid--small {
 	grid-template-columns: repeat( auto-fit, minmax( 9rem, 1fr ) );
 	gap: var( --space-sm );
 }
 
-.bw-grid--buttons .cdx-button {
-	width: 100%;
+/* Tiles: a link on top of a picture. The picture is darkened with the page's
+   background colour, so the text stays readable. */
+.bw-tile {
+	position: relative;
+	display: flex;
+	align-items: center;
+	min-height: 3.5rem;
+	padding: var( --space-xs ) var( --space-md );
+	overflow: hidden;
+	font-weight: var( --font-weight-medium );
+	background-color: var( --color-surface-1 );
+	border: 1px solid var( --border-color-base );
+	isolation: isolate;
 }
 
-/* A few buttons in a row, at their own width */
-.bw-buttons {
-	display: flex;
-	flex-wrap: wrap;
-	gap: var( --space-sm );
+.bw-tile img {
+	position: absolute;
+	inset: 0;
+	z-index: -2;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 250ms ease;
+}
+
+.bw-tile:hover img {
+	transform: var( --transform-image-hover );
+}
+
+.bw-tile::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: linear-gradient( to right, var( --color-surface-0 ), transparent );
+}
+
+.bw-tile a {
+	color: var( --color-emphasized );
+}
+
+/* The whole tile is the link */
+.bw-tile a::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+}
+
+/* Large tiles, for articles: the text is at the bottom */
+.bw-tile--large {
+	align-items: end;
+	min-height: 18rem;
+	padding: var( --space-md ) var( --space-lg );
+	font-weight: var( --font-weight-normal );
+}
+
+.bw-tile--large::before {
+	background: linear-gradient( to top, var( --color-surface-0 ) 10%, color-mix( in srgb, var( --color-surface-0 ) 65%, transparent ) 45%, transparent 80% );
+}
+
+/* The welcome at the top of the homepage */
+.bw-welcome {
+	padding-block: var( --space-xl );
+	text-align: center;
 }
 
 /* Notices in articles: a slim bar with an icon, after the Star Citizen Wiki.
@@ -494,7 +575,8 @@ li.gallerybox div.thumb {
 .oo-ui-popupWidget-popup,
 .portable-infobox,
 .bw-notice,
-.bw-panel {
+.bw-panel,
+.bw-tile {
 	--bw-corner: var( --bw-scoop );
 	border-radius: var( --bw-corner );
 	corner-shape: scoop;
@@ -531,7 +613,8 @@ li.gallerybox div.thumb {
 /* The smaller size */
 .cdx-menu,
 .oo-ui-menuSelectWidget,
-.oo-ui-popupWidget-popup {
+.oo-ui-popupWidget-popup,
+.bw-grid--small .bw-tile {
 	--bw-corner: var( --bw-scoop-small );
 }
 

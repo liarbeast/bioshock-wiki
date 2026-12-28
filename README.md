@@ -9,8 +9,8 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
-| `home/Homepage.wikitext` | The wiki's homepage |
-| `templates/Homepage featured.wikitext` | Template:Homepage featured |
+| `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
+| `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
 
 ## Making changes
 
@@ -82,6 +82,11 @@ Both are slim bars with an icon (`.bw-notice`), modelled on the Star Citizen Wik
 
 ## Homepage
 
-`home/Homepage.wikitext` uses the skin's own buttons and three small building blocks from `Citizen.css`, which work on any page: `.bw-panel` (a block with the infobox's colour, border and corners), `.bw-grid` (equal columns that wrap on small screens, or a row of equal buttons with `.bw-grid--buttons`) and `.bw-buttons` (buttons at their own width).
+`home/Homepage.wikitext` is modelled on Tolkien Gateway's homepage. It is made of building blocks from `Citizen.css` that work on any page:
+
+- `.bw-panel`: a block with the infobox's colour, border and corners. `.bw-panel--row` puts text on the left and buttons (`.bw-buttons`) on the right.
+- `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text.
+- `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
+- `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
 The two featured articles come from `templates/Homepage featured.wikitext`, which holds a list of pairs and shows the next pair every week.
