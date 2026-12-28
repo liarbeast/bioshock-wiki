@@ -419,7 +419,7 @@ Defense and fighting from a distance are what the **Rumbler** does best. This Bi
 
 _The Rosie's tool of work and war_
 
-Heavy Rivets become deadly projectiles in the **Rivet Gun**, a powerful and very precise weapon from *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. More than one version exists. Some members of the Alpha Series, such as Subject Delta and Subject Sigma, carry a prototype that fills the same role as Jack's Pistol, namely that of the standard gun for ranged combat. The model used by Rosies is simpler, and can be taken from them once they are dead.
+Heavy Rivets become deadly projectiles in the **Rivet Gun**, a powerful and very precise weapon from *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*. More than one version exists. Some members of the Alpha Series, such as Subject Delta and Subject Sigma, carry a prototype that fills the same role as Jack's Pistol, namely that of the standard gun for ranged combat. The model used by Rosies is simpler, and once a Rosie is dead, its gun can be searched for money and parts.
 
 ## [Early Splicers](https://bioshock.miraheze.org/wiki/Early_Splicers)
 
