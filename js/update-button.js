@@ -1,0 +1,245 @@
+/* "Update from GitHub" button, for your own User:<name>/common.js on the wiki.
+
+   Compares the files in the GitHub repository with the wiki, shows what is
+   different, and saves the pages you tick under your own account. Which file
+   belongs to which page is listed in wiki-files.json in the repository.
+
+   The repository has to be public: the wiki only allows scripts to read GitHub
+   through cdn.jsdelivr.net, which serves public repositories only. */
+( function () {
+	'use strict';
+
+	const source = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@main/';
+	const summary = 'Update from [https://github.com/liarbeast/bioshock-wiki GitHub]';
+
+	// The browser would otherwise reuse a file it downloaded up to a week ago
+	async function download( file ) {
+		const path = file.split( '/' ).map( encodeURIComponent ).join( '/' );
+		const response = await fetch( source + path, { cache: 'no-store' } );
+		if ( !response.ok ) {
+			throw new Error( `GitHub's copy of ${ file } could not be read (${ response.status }).` );
+		}
+		return response.text();
+	}
+
+	// The same clean-up that MediaWiki does when it saves a page
+	function clean( text ) {
+		return text.replace( /\r\n?/g, '\n' ).normalize( 'NFC' ).trimEnd();
+	}
+
+	// Every page whose text on the wiki differs from the file on GitHub
+	async function findChanges( api ) {
+		const files = Object.entries( JSON.parse( await download( 'wiki-files.json' ) ) );
+		const texts = await Promise.all( files.map( ( [ file ] ) => download( file ) ) );
+		const result = await api.post( {
+			action: 'query',
+			prop: 'revisions',
+			rvprop: 'ids|timestamp|user|content',
+			rvslots: 'main',
+			titles: files.map( ( [ , title ] ) => title ),
+			formatversion: 2
+		} );
+		const pages = new Map( result.query.pages.map( ( page ) => [ page.title, page ] ) );
+		const normalized = new Map( ( result.query.normalized || [] ).map( ( n ) => [ n.from, n.to ] ) );
+
+		return files.map( ( [ file, title ], i ) => {
+			const page = pages.get( normalized.get( title ) || title );
+			if ( !page || page.invalid ) {
+				throw new Error( `The wiki doesn't accept the page name "${ title }".` );
+			}
+			const revision = page.revisions && page.revisions[ 0 ];
+			// An empty download is a mistake, never an update
+			const text = clean( texts[ i ] );
+			if ( !text ) {
+				throw new Error( `${ file } is empty on GitHub.` );
+			}
+			return { file, title: page.title, text, revision };
+		} ).filter( ( { text, revision } ) => !revision || clean( revision.slots.main.content ) !== text );
+	}
+
+	function save( api, change ) {
+		const params = {
+			action: 'edit',
+			title: change.title,
+			text: change.text,
+			summary,
+			assertuser: mw.config.get( 'wgUserName' ),
+			formatversion: 2
+		};
+		// Refuse to save if the page was changed since it was compared
+		if ( change.revision ) {
+			params.baserevid = change.revision.revid;
+			params.nocreate = true;
+		} else {
+			params.createonly = true;
+		}
+		return api.postWithEditToken( params ).then( ( result ) => {
+			if ( result.edit.result !== 'Success' ) {
+				throw new Error( 'The wiki refused the edit.' );
+			}
+		} );
+	}
+
+	// mw.Api rejects with ( code, details ), and await only keeps the code
+	function errorText( error ) {
+		const known = {
+			http: 'The wiki could not be reached.',
+			editconflict: 'Someone changed this page in the meantime. Open the update window again.',
+			assertnameduserfailed: 'You are no longer signed in.',
+			assertuserfailed: 'You are no longer signed in.',
+			sitecssprotected: 'Your account needs interface administrator rights for this page.',
+			sitejsprotected: 'Your account needs interface administrator rights for this page.'
+		};
+		return error instanceof Error ? error.message : known[ error ] || `The wiki answered "${ error }".`;
+	}
+
+	async function showDifference( api, change, $target ) {
+		const result = await api.post( {
+			action: 'compare',
+			fromrev: change.revision.revid,
+			toslots: 'main',
+			'totext-main': change.text,
+			'tocontentmodel-main': change.revision.slots.main.contentmodel,
+			prop: 'diff',
+			formatversion: 2
+		} );
+		// The table rows come from the wiki itself, already escaped
+		$target.empty().append(
+			$( '<table>' ).addClass( 'diff' ).append(
+				'<colgroup><col class="diff-marker"><col class="diff-content"><col class="diff-marker"><col class="diff-content"></colgroup>',
+				$( '<tbody>' ).html( result.compare.body )
+			)
+		);
+	}
+
+	function openWindow() {
+		const api = new mw.Api();
+		let rows = [];
+
+		function UpdateDialog() {
+			UpdateDialog.super.call( this, { size: 'larger' } );
+		}
+		OO.inheritClass( UpdateDialog, OO.ui.ProcessDialog );
+		UpdateDialog.static.name = 'updateFromGitHub';
+		UpdateDialog.static.title = 'Update from GitHub';
+		UpdateDialog.static.actions = [
+			{ action: 'save', label: 'Update', flags: [ 'primary', 'progressive' ], modes: 'choose' },
+			{ label: 'Close', flags: [ 'safe', 'close' ], modes: [ 'choose', 'done' ] }
+		];
+
+		UpdateDialog.prototype.initialize = function () {
+			UpdateDialog.super.prototype.initialize.call( this );
+			this.panel = new OO.ui.PanelLayout( { padded: true, expanded: false } );
+			this.$body.append( this.panel.$element );
+		};
+
+		UpdateDialog.prototype.getBodyHeight = function () {
+			return 480;
+		};
+
+		UpdateDialog.prototype.getSetupProcess = function ( data ) {
+			return UpdateDialog.super.prototype.getSetupProcess.call( this, data ).next( () => {
+				this.actions.setMode( 'done' );
+				this.panel.$element.text( 'Comparing GitHub with the wiki…' );
+			} );
+		};
+
+		UpdateDialog.prototype.getReadyProcess = function ( data ) {
+			return UpdateDialog.super.prototype.getReadyProcess.call( this, data ).next( () => {
+				findChanges( api ).then(
+					( changes ) => this.showChanges( changes ),
+					( error ) => this.panel.$element.text( errorText( error ) )
+				);
+			} );
+		};
+
+		UpdateDialog.prototype.showChanges = function ( changes ) {
+			if ( !changes.length ) {
+				this.panel.$element.text( 'The wiki is up to date. If you just changed something on GitHub, try again in a few minutes.' );
+				return;
+			}
+			rows = changes.map( ( change ) => {
+				const checkbox = new OO.ui.CheckboxInputWidget( { selected: true } );
+				const field = new OO.ui.FieldLayout( checkbox, {
+					align: 'inline',
+					label: change.title,
+					help: change.revision ?
+						`Last changed on the wiki by ${ change.revision.user || 'a hidden user' }, ${ new Date( change.revision.timestamp ).toLocaleString() }` :
+						'New page',
+					helpInline: true
+				} );
+				const $row = $( '<div>' ).css( 'margin-bottom', '1em' ).append( field.$element );
+				if ( change.revision ) {
+					const $difference = $( '<div>' ).css( 'overflow-x', 'auto' );
+					const $details = $( '<details>' ).append( $( '<summary>' ).text( 'Show the difference' ), $difference );
+					$details.one( 'toggle', () => {
+						$difference.text( 'Loading…' );
+						showDifference( api, change, $difference )
+							.catch( ( error ) => $difference.text( errorText( error ) ) );
+					} );
+					$row.append( $details );
+				}
+				checkbox.on( 'change', () => this.updateSaveButton() );
+				return { change, checkbox, field, $row };
+			} );
+			this.panel.$element.empty().append(
+				$( '<p>' ).text( 'These pages differ from GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page\'s history.' ),
+				rows.map( ( row ) => row.$row )
+			);
+			this.actions.setMode( 'choose' );
+			this.updateSaveButton();
+		};
+
+		UpdateDialog.prototype.updateSaveButton = function () {
+			this.actions.setAbilities( { save: rows.some( ( row ) => row.checkbox.isSelected() ) } );
+		};
+
+		// One page at a time, in the order of wiki-files.json: styling before templates
+		UpdateDialog.prototype.saveChanges = async function () {
+			const chosen = rows.filter( ( row ) => row.checkbox.isSelected() );
+			let failed = 0;
+			rows.forEach( ( row ) => row.checkbox.setDisabled( true ) );
+			for ( const row of chosen ) {
+				try {
+					await save( api, row.change );
+					row.field.setSuccess( [ 'Updated' ] );
+				} catch ( error ) {
+					failed++;
+					row.field.setErrors( [ errorText( error ) ] );
+				}
+			}
+			this.panel.$element.children( 'p' ).first().text(
+				`${ chosen.length - failed } of ${ chosen.length } pages updated. New styling can take a few minutes to show.`
+			);
+			this.actions.setMode( 'done' );
+			this.$body.scrollTop( 0 );
+		};
+
+		UpdateDialog.prototype.getActionProcess = function ( action ) {
+			if ( action === 'save' ) {
+				return new OO.ui.Process( () => this.saveChanges() );
+			}
+			return UpdateDialog.super.prototype.getActionProcess.call( this, action );
+		};
+
+		const windowManager = new OO.ui.WindowManager();
+		const dialog = new UpdateDialog();
+		$( document.body ).append( windowManager.$element );
+		windowManager.addWindows( [ dialog ] );
+		windowManager.openWindow( dialog ).closed.then( () => windowManager.destroy() );
+	}
+
+	mw.loader.using( [ 'mediawiki.util', 'mediawiki.api' ] ).then( () => $.ready ).then( () => {
+		const link = mw.util.addPortletLink( 'p-personal', '#', 'Update from GitHub', 'pt-update-from-github' );
+		if ( !link ) {
+			return;
+		}
+		link.addEventListener( 'click', ( event ) => {
+			event.preventDefault();
+			mw.loader.using( [ 'oojs-ui-core', 'oojs-ui-windows', 'mediawiki.diff.styles' ] ).then(
+				openWindow,
+				() => mw.notify( 'The update window could not be loaded.', { type: 'error' } )
+			);
+		} );
+	} );
+}() );

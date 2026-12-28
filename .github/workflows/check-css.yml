@@ -1,7 +1,7 @@
 name: Check the CSS
 
 # Copying to the wiki can't run here: Miraheze's Cloudflare check
-# answers GitHub's servers with HTTP 403.
+# answers GitHub's servers with HTTP 403. js/update-button.js does it instead.
 
 on:
   push:

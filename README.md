@@ -45,11 +45,19 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 1. Edit `css/Citizen.css` in a code editor and save.
 2. Open a page from the `pages` folder in a browser to see the result. Reload it after each change.
 3. Commit the file and push it to `main`, or open a pull request.
-4. Copy the whole file to its wiki page and save it. This needs interface administrator rights.
+4. Once it is on `main`, wait about a minute. Then choose **Update from GitHub** in your user menu on the wiki, check the list and press **Update**.
 
 The pages are `home.html` (the homepage), `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
 
-The copying is done by hand, because Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers.
+Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers, so the wiki fetches the files itself, when you press the button.
+
+## The update button
+
+`js/update-button.js` adds **Update from GitHub** to your user menu. It compares the files on `main` with the wiki, lists the pages that differ, and saves the ticked ones under your account. Nothing changes until you press **Update**, and old versions stay in each page's history. Styling and scripts need interface administrator rights.
+
+- **Setting it up:** paste the whole file into your own `Special:MyPage/common.js` on the wiki and save. Do this again only when `js/update-button.js` itself changes.
+- **Adding a page:** put the file in the repository and add a line with the file and its wiki page to `wiki-files.json`. The two temporary templates and `articles/` are left out on purpose, because they are used once.
+- **Public repository:** the wiki only lets scripts read GitHub through jsDelivr, which serves public repositories. jsDelivr keeps old copies for hours, so `.github/workflows/refresh-jsdelivr.yml` refreshes them after every change to `main`.
 
 This repository is the master copy. Don't edit the CSS on the wiki directly, because the next update will overwrite it.
 
