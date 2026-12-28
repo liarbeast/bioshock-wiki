@@ -5,7 +5,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | File | Wiki page |
 | --- | --- |
 | `css/Citizen.css` | [MediaWiki:Citizen.css](https://bioshock.miraheze.org/wiki/MediaWiki:Citizen.css) |
-| `js/Common.js` | [MediaWiki:Common.js](https://bioshock.miraheze.org/wiki/MediaWiki:Common.js) |
+| `js/Citizen.js` | [MediaWiki:Citizen.js](https://bioshock.miraheze.org/wiki/MediaWiki:Citizen.js) |
 | `templates/Spoilers.wikitext` | [Template:Spoilers](https://bioshock.miraheze.org/wiki/Template:Spoilers) |
 | `templates/SpoilersInfinite.wikitext` | [Template:SpoilersInfinite](https://bioshock.miraheze.org/wiki/Template:SpoilersInfinite) |
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
@@ -114,7 +114,7 @@ The boxes with links to related articles, at the end of an article, are modelled
 
 ## Audio players
 
-`[[File:Name.ogg]]` shows a player in the article. MediaWiki makes a link to the file page from it, and `js/Common.js` puts the browser's own player in its place, so no extension is needed. The file's own page gets a player too. A link with its own text, `[[:File:Name.ogg|text]]`, stays a link. So does every link in a browser without JavaScript or Ogg Vorbis support (Safari before 18.4). If the TimedMediaHandler extension is ever turned on, empty `MediaWiki:Common.js` first.
+`[[File:Name.ogg]]` shows a player in the article. MediaWiki makes a link to the file page from it, and `js/Citizen.js` puts the browser's own player in its place, so no extension is needed. The file's own page gets a player too. A link with its own text, `[[:File:Name.ogg|text]]`, stays a link. So does every link in a browser without JavaScript or Ogg Vorbis support (Safari before 18.4). If the TimedMediaHandler extension is ever turned on, empty `MediaWiki:Citizen.js` first.
 
 ## Replacing extension code
 

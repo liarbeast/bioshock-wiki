@@ -1,4 +1,4 @@
-/* BioShock Wiki: script for all visitors */
+/* BioShock Wiki: script for all visitors, for the Citizen skin */
 
 /* Audio players. MediaWiki shows a sound file as a link to its file page. This
    puts the browser's own player there instead, so [[File:Name.ogg]] plays inside

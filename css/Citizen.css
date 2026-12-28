@@ -670,7 +670,7 @@ li.gallerybox div.thumb {
 	border-color: var( --border-color-base );
 }
 
-/* Audio players, made by MediaWiki:Common.js. The player itself is the browser's own */
+/* Audio players, made by MediaWiki:Citizen.js. The player itself is the browser's own */
 .bw-audio {
 	display: block;
 	width: 300px;
