@@ -19,10 +19,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh every file the button reads
+        with:
+          fetch-depth: 0
+      - name: Refresh the files the button reads
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
           python3 - <<'PY'
-          import json, os, time, urllib.parse, urllib.request
+          import json, os, subprocess, time, urllib.parse, urllib.request
 
           repo = f"gh/{os.environ['GITHUB_REPOSITORY']}@main/"
 
@@ -40,19 +44,54 @@ jobs:
                   print(name, error)
                   return False
 
-          old = ["wiki-files.json", "intros/intros.json", "intros/descriptions.json", *json.load(open("wiki-files.json"))]
-          for attempt in range(6):
-              old = [name for name in old if not is_new(name)]
-              if not old:
-                  print("jsDelivr has the newest version of every file.")
-                  break
-              for name in old:
-                  print("Refreshing", name)
+          def changed_files():
+              # Everything when it is started by hand, or when the old commit is unknown
+              diff = subprocess.run(
+                  ["git", "diff", "--name-only", "-z", os.environ["BEFORE"] or "unknown", "HEAD"],
+                  capture_output=True, text=True)
+              return files if diff.returncode else [name for name in files if name in diff.stdout.split("\0")]
+
+          # jsDelivr only refreshes a file a few times per hour. After that it says
+          # "throttled", with the number of seconds to wait, and more tries are useless.
+          throttled = {}
+
+          def refresh(names):
+              for name in names:
+                  if name in throttled:
+                      continue
                   try:
-                      get("purge.jsdelivr.net", name)
-                  except OSError as error:
+                      for path in json.loads(get("purge.jsdelivr.net", name)).get("paths", {}).values():
+                          if path.get("throttled"):
+                              throttled[name] = path.get("throttlingReset", 3600)
+                  except (OSError, ValueError) as error:
                       print(name, error)
+
+          files = ["wiki-files.json", "intros/intros.json", "intros/descriptions.json", *json.load(open("wiki-files.json"))]
+
+          # jsDelivr has servers around the world. A server elsewhere can still have
+          # an old copy when the one nearest to GitHub doesn't, or can copy an old
+          # file from another server just after a refresh. So refresh what changed twice.
+          names = [name for name in files if name in changed_files() or not is_new(name)]
+          print("Refreshing: " + (", ".join(names) or "nothing"))
+          if names:
+              refresh(names)
+              time.sleep(60)
+              refresh(names)
+
+          for attempt in range(6):
               time.sleep(20)
-          else:
+              old = [name for name in files if not is_new(name)]
+              if not old or all(name in throttled for name in old):
+                  break
+              print("Still old: " + ", ".join(old))
+              if attempt == 2:
+                  refresh(old)
+
+          if throttled:
+              minutes = max(throttled.values()) // 60 + 1
+              raise SystemExit(f"jsDelivr refuses to refresh these files again for {minutes} minutes. "
+                               "Run this workflow again after that: " + ", ".join(throttled))
+          if old:
               raise SystemExit("Still old on jsDelivr: " + ", ".join(old))
+          print("jsDelivr has the newest version of every file.")
           PY
