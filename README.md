@@ -27,6 +27,38 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Quote doc.wikitext` | [Template:Quote/doc](https://bioshock.miraheze.org/wiki/Template:Quote/doc) |
 | `templates/Spoilers doc.wikitext` | [Template:Spoilers/doc](https://bioshock.miraheze.org/wiki/Template:Spoilers/doc) |
 | `templates/Voxophone doc.wikitext` | [Template:Voxophone/doc](https://bioshock.miraheze.org/wiki/Template:Voxophone/doc) |
+| `templates/Ammo.wikitext` | [Template:Ammo](https://bioshock.miraheze.org/wiki/Template:Ammo) |
+| `templates/Approved image.wikitext` | [Template:Approved image](https://bioshock.miraheze.org/wiki/Template:Approved_image) |
+| `templates/Audio Diary 2.wikitext` | [Template:Audio Diary 2](https://bioshock.miraheze.org/wiki/Template:Audio_Diary_2) |
+| `templates/Audio Diary.wikitext` | [Template:Audio Diary](https://bioshock.miraheze.org/wiki/Template:Audio_Diary) |
+| `templates/Copyrightbox.wikitext` | [Template:Copyrightbox](https://bioshock.miraheze.org/wiki/Template:Copyrightbox) |
+| `templates/DatarowOptional1.wikitext` | [Template:DatarowOptional1](https://bioshock.miraheze.org/wiki/Template:DatarowOptional1) |
+| `templates/Disambig.wikitext` | [Template:Disambig](https://bioshock.miraheze.org/wiki/Template:Disambig) |
+| `templates/Gearinfo.wikitext` | [Template:Gearinfo](https://bioshock.miraheze.org/wiki/Template:Gearinfo) |
+| `templates/Kinetoscope.wikitext` | [Template:Kinetoscope](https://bioshock.miraheze.org/wiki/Template:Kinetoscope) |
+| `templates/Listen.wikitext` | [Template:Listen](https://bioshock.miraheze.org/wiki/Template:Listen) |
+| `templates/MapKeyBio1.wikitext` | [Template:MapKeyBio1](https://bioshock.miraheze.org/wiki/Template:MapKeyBio1) |
+| `templates/MapKeyBio2.wikitext` | [Template:MapKeyBio2](https://bioshock.miraheze.org/wiki/Template:MapKeyBio2) |
+| `templates/Mbox1.wikitext` | [Template:Mbox1](https://bioshock.miraheze.org/wiki/Template:Mbox1) |
+| `templates/No license.wikitext` | [Template:No license](https://bioshock.miraheze.org/wiki/Template:No_license) |
+| `templates/Overview.wikitext` | [Template:Overview](https://bioshock.miraheze.org/wiki/Template:Overview) |
+| `templates/Pbox.wikitext` | [Template:Pbox](https://bioshock.miraheze.org/wiki/Template:Pbox) |
+| `templates/Plasmidinfo.wikitext` | [Template:Plasmidinfo](https://bioshock.miraheze.org/wiki/Template:Plasmidinfo) |
+| `templates/Radio Messages1.wikitext` | [Template:Radio Messages1](https://bioshock.miraheze.org/wiki/Template:Radio_Messages1) |
+| `templates/Radio Messages2.wikitext` | [Template:Radio Messages2](https://bioshock.miraheze.org/wiki/Template:Radio_Messages2) |
+| `templates/Radio MessagesMD.wikitext` | [Template:Radio MessagesMD](https://bioshock.miraheze.org/wiki/Template:Radio_MessagesMD) |
+| `templates/Tonicinfo.wikitext` | [Template:Tonicinfo](https://bioshock.miraheze.org/wiki/Template:Tonicinfo) |
+| `templates/Under Construction.wikitext` | [Template:Under Construction](https://bioshock.miraheze.org/wiki/Template:Under_Construction) |
+| `templates/Unused Radio Messages2.wikitext` | [Template:Unused Radio Messages2](https://bioshock.miraheze.org/wiki/Template:Unused_Radio_Messages2) |
+| `templates/Unused Radio MessagesMD.wikitext` | [Template:Unused Radio MessagesMD](https://bioshock.miraheze.org/wiki/Template:Unused_Radio_MessagesMD) |
+| `templates/Upgrades.wikitext` | [Template:Upgrades](https://bioshock.miraheze.org/wiki/Template:Upgrades) |
+| `templates/Vigorinfo.wikitext` | [Template:Vigorinfo](https://bioshock.miraheze.org/wiki/Template:Vigorinfo) |
+| `templates/Voxophone.wikitext` | [Template:Voxophone](https://bioshock.miraheze.org/wiki/Template:Voxophone) |
+| `templates/Weapon Upgrades.wikitext` | [Template:Weapon Upgrades](https://bioshock.miraheze.org/wiki/Template:Weapon_Upgrades) |
+| `templates/Little Sisters.wikitext` | [Template:Little Sisters](https://bioshock.miraheze.org/wiki/Template:Little_Sisters) |
+| `templates/AaTRow.wikitext` | [Template:AaTRow](https://bioshock.miraheze.org/wiki/Template:AaTRow) |
+| `templates/AaTList.wikitext` | [Template:AaTList](https://bioshock.miraheze.org/wiki/Template:AaTList) |
+| `templates/UsedFile.wikitext` | [Template:UsedFile](https://bioshock.miraheze.org/wiki/Template:UsedFile) |
 | `templates/Level maps.wikitext` | Template:Level maps, temporary: see "Replacing extension code" |
 | `templates/HelpCaption.wikitext` | Template:HelpCaption, temporary: see "Replacing extension code" |
 | `articles/` | The articles with the same names, rewritten once. The wiki has the current versions |

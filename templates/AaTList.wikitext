@@ -1,0 +1,18 @@
+{|width="100%"
+|-valign="top"
+|{{#switch: {{lc:{{{award|}}}}}
+|bronze=[[File:Bronze-med.png|33px]]
+|silver=[[File:Silver-med.png|30px]]
+|gold=[[File:Gold-med.png|30px]]
+|platinum=[[File:Platinumicon.png|30px]]
+|#default={{#if:{{{award|}}}|'''{{{award}}}'''}}
+}}
+|rowspan="3" valign="middle" {{#if: {{{image|}}} | style="text-align:right" | style="text-align:center" width="64px" height="64px"}}|{{#if: {{{image|}}} | {{{image}}} | N/A}}
+|-
+|{{{description|N/A}}}
+|-
+|{{#if: {{{note|}}} | ''Note: {{{note}}}'' }}
+|}<noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

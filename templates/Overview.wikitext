@@ -1,0 +1,15 @@
+<infobox theme="list">
+<image source="image"/>
+<title source="title"><default>Title</default></title>
+<data source="1"/>
+<data source="2"/>
+<data source="3"/>
+<data source="4"/>
+<data source="5"/>
+<data source="6"/>
+<data source="7"/>
+<data source="8"/>
+</infobox><noinclude>
+{{Documentation}}
+[[Category:Overview templates|{{PAGENAME}}]][[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

@@ -1,0 +1,50 @@
+<infobox>
+<title source="name"/>
+<image source="portrait"><default>{{#switch:{{{speaker}}}
+|Booker DeWitt=Diary 1.png
+|Byron Cotswold=Diary 2.png
+|Zachary Hale Comstock=Diary 3.png
+|Constance Field=Diary 4.png
+|Daisy Fitzroy=Diary 5.png
+|Harrison Powell=Diary 6.png
+|Ed Gaines=Diary 7.png
+|Edmund Munford=AudioLog EdmundMunford.png
+|Elizabeth=Diary 8.png
+|Esther Mailer=Diary 9.png
+|Jeremiah Fink=Diary 10.png
+|First Zealot=Diary 11.png
+|Hattie Gerst=Diary 12.png
+|Jimmy Jampot=Diary 13.png
+|Lady Comstock=Diary 14.png
+|Vivian Monroe=Diary 15.png
+|Preston E. Downs=Diary 17.png
+|Wilbur Sykes=Diary 18.png
+|Rosalind Lutece=Diary 19.png
+|Ronald Frank=Diary 20.png
+|Rupert Cunningham=Diary 21.png
+|Leander Manley=Diary 22.png
+|Cornelius Slate=Diary 23.png
+|Ty Bradley=Diary 24.png
+}}</default></image>
+<data source="speaker"><label>Speaker</label><format>{{#ifeq:{{{speaker}}}|First Zealot|First Zealot|[[{{{speaker}}}]]}}</format></data>
+<data source="level"><label>Level</label><format>[[{{{level}}}]]</format></data>
+<data source="date"><label>Date</label></data>
+<data source="audio"/>
+</infobox>
+{{#if:{{{transcript|}}}|'''Transcript:''' ''{{{transcript}}}''}}{{#if:{{{dialog|}}}|'''Transcript:'''
+{{{dialog}}}}}
+
+{{#if:{{{location|}}}|'''Location''': {{{location}}}}}
+
+{{#if:{{{booklocation|}}}|'''[[Code Book]] Location''': {{{booklocation}}}}}
+{{#if:{{{booklocationimg|}}}|
+=== Code Book Location ===
+[[{{{booklocationimg}}}|200px|{{#if:{{{booklocationimgdesc|}}}|{{{booklocationimgdesc}}}|Code Book ''{{{name}}}''}}]] {{#if:{{{booklocationimg2|}}}|[[{{{booklocationimg2}}}|200px|{{#if:{{{booklocationimgdesc2|}}}|{{{booklocationimgdesc2}}}|Code Book ''{{{name}}}''}}]]}}
+{{#if:{{{locationimg|}}}|
+=== Voxophone Location ===
+}}
+}}
+{{#if:{{{locationimg|}}}|[[{{{locationimg}}}|200px|{{#if:{{{locationimgdesc|}}}|{{{locationimgdesc}}}|{{{name}}}}}]]}} {{#if:{{{locationimg2|}}}|[[{{{locationimg2}}}|200px|{{#if:{{{locationimgdesc2|}}}|{{{locationimgdesc2}}}|{{{name}}}}}]]}} {{#if:{{{locationimg3|}}}|[[{{{locationimg3}}}|200px|{{#if:{{{locationimgdesc3|}}}|{{{locationimgdesc3}}}|{{{name}}}}}]]}}<includeonly>[[Category:{{{level}}} Voxophones]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

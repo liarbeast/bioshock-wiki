@@ -1,0 +1,4 @@
+{{Mbox|content={{{reason|This file is linked to from some pages (such as [[{{{1}}}]]). Please do not delete it without [[Special:WhatLinksHere/{{FULLPAGENAME}}|checking that it is no longer needed]].}}}}}<noinclude>
+{{Documentation}}
+[[Category:Notice templates|{{PAGENAME}}]]
+</noinclude>

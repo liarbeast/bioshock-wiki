@@ -1,0 +1,8 @@
+<div style="text-align: center;">'''Little Sisters in this level'''<br>{{#switch:{{{1|1}}}
+|1=[[File:Ungathered Icon.png|70px|link=Little Sister]]
+|2=[[File:Ungathered Icon.png|70px|link=Little Sister]] [[File:Ungathered Icon.png|70px|link=Little Sister]]
+|3=[[File:Ungathered Icon.png|70px|link=Little Sister]] [[File:Ungathered Icon.png|70px|link=Little Sister]] [[File:Ungathered Icon.png|70px|link=Little Sister]]
+}}{{#ifeq:{{{2|0}}}|1|&#32;[[File:Ungathered Iconq.png|70px|link=Extra Little Sister Bug]]}}</div><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

@@ -1,0 +1,17 @@
+<div class="bw-panel bw-key"><!--
+--><div>[[File:Healthstation.svg|25x25px|link=Health Station]] Health Station</div><!--
+--><div>[[File:Icon vending.png|25x25px|link=Circus of Values]] Circus of Values</div><!--
+--><div>[[File:Ammobandito.svg|25x25px|link=El Ammo Bandito]] El Ammo Bandito</div><!--
+--><div>[[File:GatherersGarden.svg|25x25px|link=Gatherer's Garden]] Gatherer's Garden</div><!--
+--><div>[[File:Genebank.svg|25x25px|link=Gene Bank]] Gene Bank</div><!--
+--><div>[[File:Botshutdown.svg|25x25px|link=Bot Shutdown Panel]] Bot Shutdown Panel</div><!--
+--><div>[[File:Adamcorpse.svg|25x25px|link=ADAM]] ADAM Corpse</div><!--
+--><div>[[File:Venticon.svg|25x25px|link=Little Sister Vent]] Little Sister Vent</div><!--
+--><div>[[File:Power to the People Icon.png|25x25px|link=Power to the People]] Power to the People Machine</div><!--
+--><div>[[File:NewADicon.png|25x25px|link=Audio Diary]] Audio Diary</div><!--
+--><div>[[File:Plasmid Slot Button.png|25x25px|link=Plasmid]] Plasmid</div><!--
+--><div>[[File:TonicButton.png|25x25px|link=Gene Tonic]] Gene Tonic</div><!--
+--></div><noinclude>
+{{Documentation}}
+[[Category:Repeated information templates|{{PAGENAME}}]]
+</noinclude>

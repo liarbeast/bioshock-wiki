@@ -1,0 +1,4 @@
+{{#if:{{{description|}}}||Description is missing.<br>}}{{#if:{{{source|}}}||Source is missing.<br>}}{{#if:{{{game|}}}||Game is missing.<br>}}{{#if:{{{level|}}}||Level is missing.<br>}}{{#if:{{{topic|}}}||Topic is missing.<br>}}{{#if:{{{approver|}}}|Checked by [[User:{{{approver}}}|{{{approver}}}]]}}<noinclude>
+{{Documentation}}
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

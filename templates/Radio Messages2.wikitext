@@ -1,0 +1,8 @@
+{{Navheading
+|Radio Messages2
+|[[Radio Messages]] in ''[[BioShock 2]]''
+|text = [[Radio Messages: Adonis Luxury Resort|Adonis Luxury Resort]] · [[Radio Messages: Atlantic Express|Atlantic Express]] · [[Radio Messages: Ryan Amusements|Ryan Amusements]] · [[Radio Messages: Pauper's Drop|Pauper's Drop]] · [[Radio Messages: Siren Alley|Siren Alley]] · [[Radio Messages: Dionysus Park|Dionysus Park]] · [[Radio Messages: Fontaine Futuristics|Fontaine Futuristics]] · [[Radio Messages: Persephone|Outer Persephone - Inner Persephone]]
+}}<noinclude>
+{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>

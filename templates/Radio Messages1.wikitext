@@ -1,0 +1,8 @@
+{{Navheading
+|Radio Messages1
+|[[Radio Messages]] in ''[[BioShock]]''
+|text = [[Radio Messages: Welcome To Rapture - Medical Pavilion#Welcome to Rapture|Welcome To Rapture]] · [[Radio Messages: Welcome To Rapture - Medical Pavilion#Medical Pavilion|Medical Pavilion]] · [[Radio Messages: Neptune's Bounty - Smuggler's Hideout#Neptune's Bounty|Neptune's Bounty]] · [[Radio Messages: Neptune's Bounty - Smuggler's Hideout#Smuggler's Hideout|Smuggler's Hideout]] · [[Radio Messages: Arcadia - Farmer's Market|Arcadia - Farmer's Market]] · [[Radio Messages: Fort Frolic|Fort Frolic]] · [[Radio Messages: Hephaestus - Central Control#Hephaestus|Hephaestus]] · [[Radio Messages: Hephaestus - Central Control#Central Control|Central Control]] · [[Radio Messages: Olympus Heights - Apollo Square|Olympus Heights - Apollo Square]] · [[Radio Messages: Point Prometheus|Point Prometheus]] · [[Radio Messages: Proving Grounds|Proving Grounds]]
+}}<includeonly>[[Category:BioShock Radio Messages]]</includeonly><noinclude>
+{{Documentation}}
+[[Category:Navboxes|{{PAGENAME}}]]
+</noinclude>
