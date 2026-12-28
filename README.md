@@ -10,7 +10,13 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | `templates/Mbox.wikitext` | [Template:Mbox](https://bioshock.miraheze.org/wiki/Template:Mbox) |
 | `templates/Fact Cleanup.wikitext` | [Template:Fact Cleanup](https://bioshock.miraheze.org/wiki/Template:Fact_Cleanup) |
 | `home/Homepage.wikitext` | [BioShock Wiki](https://bioshock.miraheze.org/wiki/BioShock_Wiki), the homepage |
+| `home/styles.css` | [Template:Homepage/styles.css](https://bioshock.miraheze.org/wiki/Template:Homepage/styles.css) |
 | `templates/Homepage featured.wikitext` | [Template:Homepage featured](https://bioshock.miraheze.org/wiki/Template:Homepage_featured) |
+
+## Where CSS goes
+
+- **Used on more than one page:** `css/Citizen.css`. It loads everywhere.
+- **Used by one page or template only:** its own stylesheet, a `styles.css` subpage in the Template namespace, loaded with `<templatestyles src="Name/styles.css" />` (the TemplateStyles extension). It only loads where it is used. TemplateStyles refuses very new CSS and accepts variables only for colours, so scooped corners and anything else that needs our other variables come from `Citizen.css`.
 
 ## Making changes
 

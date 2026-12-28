@@ -509,12 +509,6 @@ div.cm-editor .cm-selectionBackground {
 	background: linear-gradient( to top, var( --color-surface-0 ) 10%, color-mix( in srgb, var( --color-surface-0 ) 65%, transparent ) 45%, transparent 80% );
 }
 
-/* The welcome at the top of the homepage */
-.bw-welcome {
-	padding-block: var( --space-xl );
-	text-align: center;
-}
-
 /* Notices in articles: a slim bar with an icon, after the Star Citizen Wiki.
    Used by Template:Mbox. The icons are Wikimedia's Codex icons. */
 .bw-notice {

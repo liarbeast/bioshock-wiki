@@ -1,4 +1,4 @@
-__NOTOC__ __NOEDITSECTION__
+<templatestyles src="Homepage/styles.css" />__NOTOC____NOEDITSECTION__
 <div class="bw-welcome">
 = BioShock Wiki =
 The ad-free BioShock wiki.
