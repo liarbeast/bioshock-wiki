@@ -425,13 +425,6 @@ div.cm-editor .cm-selectionBackground {
 	border-color: var( --border-color-warning );
 }
 
-/* No language button: the skin adds it to every article that has language links,
-   and those came along with the imported Fandom articles */
-#citizen-page-languages-dropdown,
-#citizen-sticky-header-languages {
-	display: none;
-}
-
 /* Galleries: the frame around each picture has the infobox's colour and border */
 li.gallerybox div.thumb {
 	background-color: var( --color-surface-1 );
