@@ -40,7 +40,7 @@
 
 {{#if:{{{location|}}}|'''Location''': {{{location}}}}}
 
-{{#if:{{{locationimg|}}}|[[{{{locationimg}}}|200px|{{#if:{{{locationimgdesc|}}}|{{{locationimgdesc}}}|{{{name}}}}}]]}} {{#if:{{{locationimg2|}}}|[[{{{locationimg2}}}|200px|{{#if:{{{locationimgdesc2|}}}|{{{locationimgdesc2}}}|{{{name}}}}}]]}} {{#if:{{{locationimg3|}}}|[[{{{locationimg3}}}|200px|{{#if:{{{locationimgdesc3|}}}|{{{locationimgdesc3}}}|{{{name}}}}}]]}}<includeonly>[[Category:{{{level}}} Audio Diaries]]{{#ifeq:{{lc:{{{location}}}}}
+{{#if:{{{locationimg|}}}|[[{{{locationimg}}}|200px|{{#if:{{{locationimgdesc|}}}|{{{locationimgdesc}}}|{{{name}}}}}]]}} {{#if:{{{locationimg2|}}}|[[{{{locationimg2}}}|200px|{{#if:{{{locationimgdesc2|}}}|{{{locationimgdesc2}}}|{{{name}}}}}]]}} {{#if:{{{locationimg3|}}}|[[{{{locationimg3}}}|200px|{{#if:{{{locationimgdesc3|}}}|{{{locationimgdesc3}}}|{{{name}}}}}]]}}<includeonly>{{SHORTDESC:Audio diary by {{#switch:{{{speaker}}}|Eleanor Lamb (Teen)|Eleanor Lamb (Child)=Eleanor Lamb|{{{speaker}}}}} {{#if:{{{game|}}}|in {{{game}}}}}}}[[Category:{{{level}}} Audio Diaries]]{{#ifeq:{{lc:{{{location}}}}}
 |#default=[[Category:{{{game|BioShock}}} Audio Diaries]]
 }}</includeonly><noinclude>
 {{Documentation}}
