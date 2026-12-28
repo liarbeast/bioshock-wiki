@@ -47,6 +47,18 @@
 	--background-color-progressive--hover: #8f6833;
 	--background-color-progressive--active: #624520;
 
+	/* Thin lines with an open diamond halfway, flat and upright. Each is a mask in three
+	   parts: the first half of the line, the diamond, and the second half. */
+	--bw-diamond: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 1.25 9.75 5.5 5.5 9.75 1.25 5.5z' fill='none' stroke='%23000'/%3E%3C/svg%3E" ) center / 11px 11px no-repeat;
+	--bw-line-flat:
+		linear-gradient( #000, #000 ) 0 50% / calc( 50% - 9px ) 1px no-repeat,
+		var( --bw-diamond ),
+		linear-gradient( #000, #000 ) 100% 50% / calc( 50% - 9px ) 1px no-repeat;
+	--bw-line-upright:
+		linear-gradient( #000, #000 ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
+		var( --bw-diamond ),
+		linear-gradient( #000, #000 ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
+
 	/* Hovered and pressed menu items: see-through, so they suit any background */
 	--bw-hover: rgba( 0, 0, 0, 0.06 );
 	--bw-active: rgba( 0, 0, 0, 0.12 );
@@ -239,30 +251,86 @@ blockquote {
 	font-family: var( --bw-font-quote );
 }
 
-/* The art deco line beside a quote: a thin line with an open diamond halfway, in the
-   border colour. The flow-root above keeps it clear of pictures on the left. */
+/* Lines without text that don't reach the edges of the page: thin, with an open diamond
+   halfway, in the border colour. The flow-root above keeps the line beside a quote clear
+   of pictures on the left. The lines with a title in the middle are stepped instead, see
+   "Section titles". */
 blockquote::before,
-blockquote::after {
+.citizen-header__logo::before,
+.citizen-footer__bottom::before {
 	content: '';
 	position: absolute;
-	inset-inline-start: 0;
-	box-sizing: border-box;
-	width: 7px;
+	background-color: var( --border-color-base );
 }
 
-/* The two halves of the line, which stop just before the diamond */
 blockquote::before {
 	inset-block: 0;
-	background:
-		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 0 / 1px calc( 50% - 9px ) no-repeat,
-		linear-gradient( var( --border-color-base ), var( --border-color-base ) ) 50% 100% / 1px calc( 50% - 9px ) no-repeat;
+	inset-inline-start: -2px;
+	width: 11px;
+	-webkit-mask: var( --bw-line-upright );
+	mask: var( --bw-line-upright );
 }
 
-blockquote::after {
-	top: calc( 50% - 3.5px );
-	height: 7px;
-	border: 1px solid var( --border-color-base );
-	transform: rotate( 45deg );
+/* A line made with ---- in an article */
+hr {
+	height: 11px;
+	border: 0;
+	background-color: var( --border-color-base );
+	-webkit-mask: var( --bw-line-flat );
+	mask: var( --bw-line-flat );
+}
+
+/* The skin's own lines: at the bottom of the footer, and next to the logo. Their border
+   becomes invisible, so nothing moves, and the new line is drawn on top of it. */
+.citizen-header__logo,
+.citizen-footer__bottom {
+	position: relative;
+	border-color: transparent;
+}
+
+.citizen-footer__bottom::before {
+	inset-block-start: -6px;
+	inset-inline: 0;
+	height: 11px;
+	-webkit-mask: var( --bw-line-flat );
+	mask: var( --bw-line-flat );
+}
+
+/* Beside the logo in a bar at the top or bottom, below it in the side bar */
+.citizen-header__logo::before {
+	inset-block: 0;
+	inset-inline-end: -6px;
+	width: 11px;
+	-webkit-mask: var( --bw-line-upright );
+	mask: var( --bw-line-upright );
+}
+
+@media ( min-width: 1120px ) {
+	:is( .citizen-header-position-left, .citizen-header-position-right ) .citizen-header__logo::before {
+		inset-block: auto -6px;
+		inset-inline: 0;
+		width: auto;
+		height: 11px;
+		-webkit-mask: var( --bw-line-flat );
+		mask: var( --bw-line-flat );
+	}
+
+	/* Above the page's buttons at the bottom of the homepage */
+	.page-Main_Page.action-view .citizen-page-header-inner {
+		position: relative;
+		border-color: transparent;
+	}
+
+	.page-Main_Page.action-view .citizen-page-header-inner::before {
+		content: '';
+		position: absolute;
+		inset-block-start: -6px;
+		inset-inline: 0;
+		height: 11px;
+		background-color: var( --border-color-base );
+		-webkit-mask: var( --bw-line-flat );
+		mask: var( --bw-line-flat );
+	}
 }
 
 /* As much room above the line as below it: the skin moves quotes up a little */
