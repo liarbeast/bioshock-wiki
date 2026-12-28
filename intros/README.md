@@ -5,7 +5,7 @@ The new introductions for the 100 articles that were edited most. They keep the 
 `intros.json` is what **Update from GitHub** reads. Each entry replaces one paragraph:
 
 - `page` is the article and `text` is the new paragraph.
-- `starts`, `length` and `sha256` (the first 16 characters) describe the old paragraph. If that paragraph is no longer on the wiki, the button skips it, so it never undoes later edits.
+- `starts`, `length` and `sha256` (the first 16 characters) describe the old paragraph. If that paragraph is no longer on the wiki, the button skips it, so it never undoes later edits. The entries at the end of the file correct texts that were already on the wiki.
 
 `descriptions.json` holds the short description of each article, which the ShortDescription extension shows under the title and in search suggestions. The button adds it as `{{SHORTDESC:...}}` at the top of the article, unless the article already has one. Below, it is the line in italics under each title.
 
@@ -107,7 +107,7 @@ In *BioShock 2*, the player steps into the diving suit of **Subject Delta** (Sym
 
 _Remorseful creator of the Little Sisters_
 
-Without the geneticist **Dr. Brigid Tenenbaum**, nobody in Rapture would have known about ADAM: she discovered the substance and had a hand in turning it into goods that could be sold. The Little Sisters are her creation as well. In time she grew deeply attached to the girls and came to regret what she had done to them. She now looks after her "little ones" as a "mother" would, and their safety means a great deal to her. Players who rescue the children, rather than harvest their ADAM, can count on her support.
+The geneticist **Dr. Brigid Tenenbaum** discovered ADAM and had a hand in turning it into goods that could be sold. The Little Sisters are her creation as well. In time she grew deeply attached to the girls and came to regret what she had done to them. She now looks after her "little ones" as a "mother" would, and their safety means a great deal to her. Players who rescue the children, rather than harvest their ADAM, can count on her support.
 
 ## [Zachary Hale Comstock](https://bioshock.miraheze.org/wiki/Zachary_Hale_Comstock)
 
@@ -155,7 +155,7 @@ Disappointed citizens of Rapture found a leader in **Atlas**, who headed the rev
 
 _Comstock's holy city in the sky_
 
-High above the ground floats **Columbia**, the city where most of *BioShock Infinite* is set. The United States government paid for its construction, and its founder, Zachary Hale Comstock, meant it to embody the political and religious ideals of America. The discoveries of the physicist Rosalind Lutece are what keep it in the air. Nine years after its completion in 1893, the city broke away from the United States in 1902.
+High above the ground floats **Columbia**, the city where most of *BioShock Infinite* is set. The United States government commissioned it, and its founder, Zachary Hale Comstock, meant it to embody the political and religious ideals of America. The discoveries of the physicist Rosalind Lutece are what keep it in the air. Nine years after its completion in 1893, the city broke away from the United States in 1902.
 
 ## [BioShock Infinite Removed Content](https://bioshock.miraheze.org/wiki/BioShock_Infinite_Removed_Content)
 
@@ -205,9 +205,9 @@ Players can collect eight Vigors in *BioShock Infinite*. Some lie hidden around 
 
 ## [Yi Suchong](https://bioshock.miraheze.org/wiki/Yi_Suchong)
 
-_Greedy scientist behind the Big Daddies_
+_Scientist behind the Big Daddies_
 
-Money was all that mattered to **Dr. Yi Suchong** M.D. (易蘇崇), who would work for anyone as long as they paid the most. That attitude made him a perfect match for Rapture, where he ranked among the foremost medical researchers. His studies of ADAM led to new Plasmids and to ways of altering the brain, and he helped bring both the Little Sisters and the Big Daddies into the world. Suchong had an enormous ego, tended to speak of himself as "Suchong" rather than "I", and saw a chance for profit even in tragedies such as war.
+Among the foremost medical researchers in Rapture was **Dr. Yi Suchong** M.D. (易蘇崇). His studies of ADAM led to new Plasmids and to ways of altering the brain, and he helped bring both the Little Sisters and the Big Daddies into the world. Suchong was an opportunist with an enormous ego, who usually spoke of himself in the third person and used even tragedies such as war to his own advantage. The society of Rapture suited him perfectly, and he simply worked for the highest bidder.
 
 ## [BioShock](https://bioshock.miraheze.org/wiki/BioShock)
 
@@ -343,7 +343,7 @@ Behind every recording is an Accu-Vox Personal Voice Recorder. Fontaine Futurist
 
 _Rapture's hospital, ruled by Dr. Steinman_
 
-A deranged surgeon awaits Jack in the **Medical Pavilion**, the level of *BioShock* that comes after Welcome to Rapture and is the second in the game. Jack needs to get through to Neptune's Bounty, but Dr. Steinman stands in his way. Two other firsts take place here: Jack obtains ADAM, and he battles a Big Daddy.
+A deranged surgeon awaits Jack in the **Medical Pavilion**, the level of *BioShock* that comes after Welcome to Rapture and is the second in the game. Jack needs to get through to Neptune's Bounty, but Dr. Steinman stands in his way. It is also here that he obtains ADAM and battles a Big Daddy for the first time.
 
 ## [Arcadia](https://bioshock.miraheze.org/wiki/Arcadia)
 
@@ -477,7 +477,7 @@ Of all the Heavy Hitters in *BioShock Infinite*, the **Fireman** is the first th
 
 _Rosalind's "twin" from another universe_
 
-Physicist **Robert Lutece** believes that things can still turn out differently. His female counterpart, Rosalind, is a fatalist who looks at everything through the eyes of a scientist, and he often tries to add some humanity to her view. She once put it this way: she sees *King Lear* where Robert sees nothing but an empty page. In *BioShock Infinite*, the two have supporting roles as the companions who take Booker DeWitt to Columbia and assist him throughout the city. On the way they use him for experiments, giving him a choice and trying to guess what he will do. Robert likes to bet against his "sister" and usually beats her. While most of what they do is to Booker's benefit, they were formerly on the side of Zachary Hale Comstock, who could never have created Columbia without their technology.
+Physicist **Robert Lutece** is no fatalist, unlike his female counterpart, Rosalind. She looks at everything purely as a scientist, and he often tries to add some humanity to her view. She once put it this way: she sees *King Lear* where Robert sees nothing but an empty page. In *BioShock Infinite*, the two have supporting roles as the companions who take Booker DeWitt to Columbia and assist him throughout the city. On the way they use him for experiments, giving him a choice and trying to guess what he will do. Robert likes to bet against his "sister" and usually beats her. While most of what they do is to Booker's benefit, they were formerly on the side of Zachary Hale Comstock, who could never have created Columbia without their technology.
 
 ## [Daisy Fitzroy](https://bioshock.miraheze.org/wiki/Daisy_Fitzroy)
 
@@ -493,9 +493,9 @@ Ten years after he was shot dead during the festivities of New Year's Eve 1958, 
 
 ## [Jeremiah Fink](https://bioshock.miraheze.org/wiki/Jeremiah_Fink)
 
-_Columbia's richest industrialist_
+_One of Columbia's richest men_
 
-Not many people in Columbia have as much money or influence as **Jeremiah Fink**. He established the Fink Manufacturing conglomerate, runs it as president and passes for its leading 'inventor'. Each year he also presents the raffle held on Columbia's Independence Day.
+Not many people in Columbia have as much money or influence as **Jeremiah Fink**. He established the Fink Manufacturing conglomerate, runs it as president and is its leading 'inventor'. Each year he also presents the raffle held on Columbia's Independence Day.
 
 ## [Gilbert Alexander](https://bioshock.miraheze.org/wiki/Gilbert_Alexander)
 
@@ -537,7 +537,7 @@ The **Research Camera** takes pictures and is not a real weapon. Players of *Bio
 
 _Rapture's red-light district_
 
-Seawater has flooded Dionysus Park, the next station on the line, and the pumps that can drain it are in **Siren Alley**. Delta therefore has to reach the pumping station in this fifth level of *BioShock 2*. Opposing him is Father Simon Wales, a fanatical lieutenant of Sofia Lamb who preaches to his own congregation of the Rapture Family.
+Seawater has flooded Dionysus Park, the next station on the line, and the pumps that can drain it are in **Siren Alley**. Delta therefore has to reach the pumping station in this fifth level of *BioShock 2*. Opposing him is Father Simon Wales, a fierce lieutenant of Sofia Lamb who preaches to his own congregation of the Rapture Family.
 
 ## [Mlle Blanche de Glace](https://bioshock.miraheze.org/wiki/Mlle_Blanche_de_Glace)
 
@@ -603,7 +603,7 @@ Politics in Columbia is dominated by the **Founders**, a party with a large foll
 
 _Plasmid for fire at your fingertips_
 
-A snap decision and a little EVE are all it takes to set something on fire with **Incinerate!**, an active Plasmid. Whatever the player aims at, be it an enemy or an object, ignites at once. It can be used in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*.
+Some EVE is all it takes to set something on fire with **Incinerate!**, an active Plasmid. Whatever the player aims at, be it an enemy or an object, ignites at once. It can be used in *BioShock*, *BioShock 2* and *BioShock 2 Multiplayer*.
 
 Flames cover the target straight away and keep on hurting an enemy until they burn out or the victim dies. Only foes who are immune or resistant to fire have little to fear. The fire also spreads to anyone and anything touching the target or standing close by. Things in the surroundings can be lit too, and some of them, such as propane tanks, will even blow up. Water is the remedy: enemies put themselves out by running into it, and nothing that stands in it will burn. The heat has a practical use as well, since certain areas can only be reached by melting the ice in the way.
 
