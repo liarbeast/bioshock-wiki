@@ -1,0 +1,4 @@
+{{Mbox|header='''This page lists articles with a similar title.'''|content=If an [[Special:WhatLinksHere/{{FULLPAGENAME}}|internal link]] led you here, please change it to point to the right article.}}<includeonly>[[Category:Disambiguations]]__NOINDEX__</includeonly><noinclude>
+{{Documentation}}
+[[Category:Notice templates|{{PAGENAME}}]]
+</noinclude>

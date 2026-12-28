@@ -1,0 +1,4 @@
+{{#if:{{{2|}}}|<div class="bw-card__row"><div class="bw-card__label">{{{1}}}</div><div>{{{2}}}</div></div>}}<noinclude>
+{{Documentation}}
+[[Category:Meta templates|{{PAGENAME}}]]
+</noinclude>

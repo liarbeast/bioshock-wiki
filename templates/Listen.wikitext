@@ -1,0 +1,7 @@
+<infobox>
+<title source="audioname"/>
+<data source="audiofile"/>
+</infobox><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>

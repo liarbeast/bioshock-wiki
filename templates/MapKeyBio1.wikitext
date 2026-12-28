@@ -1,0 +1,16 @@
+<div class="bw-panel bw-key"><!--
+--><div>[[File:Healthstation.svg|25x25px|link=Health Station]] Health Station</div><!--
+--><div>[[File:Icon vending.png|25x25px|link=Vending Machines (Rapture)]] Vending Machine</div><!--
+--><div>[[File:Icon gathergard.png|25x25px|link=Gatherer's Garden]] Gatherer's Garden</div><!--
+--><div>[[File:Genebank.svg|25x25px|link=Gene Bank]] Gene Bank</div><!--
+--><div>[[File:Botshutdown.svg|25x25px|link=Bot Shutdown Panel]] Bot Shutdown Panel</div><!--
+--><div>[[File:Icon uinvent.png|25x25px|link=U-Invent]] U-Invent Station</div><!--
+--><div>[[File:AudioDiary.png|25x25px|link=Audio Diary]] Audio Diary</div><!--
+--><div>[[File:Plasmid.png|25x25px|link=Plasmid]] Plasmid</div><!--
+--><div>[[File:Genetonic.png|25x25px|link=Gene Tonic]] Engineering Tonic</div><!--
+--><div>[[File:Physical Tonic.png|25x25px|link=Gene Tonic]] Physical Tonic</div><!--
+--><div>[[File:Combat Tonic.png|25x25px|link=Gene Tonic]] Combat Tonic</div><!--
+--></div><noinclude>
+{{Documentation}}
+[[Category:Repeated information templates|{{PAGENAME}}]]
+</noinclude>

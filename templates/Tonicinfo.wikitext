@@ -1,0 +1,12 @@
+<div class="bw-panel bw-card"><div class="bw-card__icon">{{{icon|}}}</div><div class="bw-card__text"><div class="bw-card__title">{{{name}}}</div>{{#if:{{{caption|}}}|
+{{Caption|{{{caption}}}}}
+}}<!--
+-->{{DatarowOptional1|Effect|{{{effect|}}}}}<!--
+-->{{DatarowOptional1|Location|{{{location|}}}}}<!--
+-->{{DatarowOptional1|Cost|{{{cost|}}}}}<!--
+-->{{DatarowOptional1|Requires|{{{components|}}}}}<!--
+-->{{DatarowOptional1|Rank|{{{rank|}}}}}<!--
+--></div></div><noinclude>
+{{Documentation}}
+[[Category:Formatting templates|{{PAGENAME}}]]
+</noinclude>
