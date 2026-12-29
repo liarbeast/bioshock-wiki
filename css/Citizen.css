@@ -656,6 +656,24 @@ div.cm-editor .cm-selectionBackground {
 	color: var( --color-emphasized );
 }
 
+/* What an image in the list of missing images shows. The list comes from
+   MediaWiki:Citizen.js. */
+.bw-missing-images__text {
+	font-size: var( --font-size-small );
+	line-height: var( --line-height-small );
+	color: var( --color-subtle );
+}
+
+.bw-missing-images li + li {
+	margin-top: var( --space-xs );
+}
+
+/* The place of a missing image in an article, after a click in that list */
+.bw-missing-image {
+	outline: 2px solid var( --bw-link );
+	outline-offset: 4px;
+}
+
 /* The key below a map: icons with their meaning */
 .bw-key {
 	display: flex;

@@ -183,7 +183,8 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 `home/Community Portal.wikitext` is `Project:Community Portal`, inspired by Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It has an introduction and one panel about missing images, and nothing on it has to be kept up by hand:
 
-- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` picks random articles from "Pages with broken file links", a category that MediaWiki keeps by itself. It looks up which of their images the wiki doesn't have, and links each one to the upload form with the name filled in.
+- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` picks random articles from "Pages with broken file links", a category that MediaWiki keeps by itself. It looks up which of their images the wiki doesn't have, and shows the caption from the article or else the old description from the image's page. The image links to that page, which has a link to the upload form with the name filled in.
+- **The article link** ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
 - **The number** comes from `{{PAGESINCATEGORY:...}}`, so it counts talk and user pages too. The list only shows articles.
 
 Without JavaScript only the link to the whole category shows.

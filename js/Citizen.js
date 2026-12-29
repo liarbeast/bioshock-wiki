@@ -47,10 +47,39 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	}
 } );
 
+/* Missing images, for the list on the Community Portal. MediaWiki shows the name
+   or the caption of an image that isn't on the wiki, as a red link. */
+const marker = 'missing-image=';
+
+function findMissing( page, file ) {
+	return [ ...page.querySelectorAll( 'a.new' ) ]
+		.find( ( a ) => a.title === file && a.querySelector( '.mw-broken-media' ) );
+}
+
+/* A link from that list, such as Rapture#missing-image=Name.png, scrolls to the
+   place in the article where the image should be and marks it. */
+mw.hook( 'wikipage.content' ).add( function ( $content ) {
+	const hash = location.hash.slice( 1 );
+	if ( !$content[ 0 ] || !hash.startsWith( marker ) ) {
+		return;
+	}
+	let place = findMissing( $content[ 0 ], 'File:' + decodeURIComponent( hash.slice( marker.length ) ) );
+	// In a closed or hidden part of the page: the nearest part that does show
+	while ( place && !place.getClientRects().length ) {
+		place = place.parentElement;
+	}
+	if ( place ) {
+		place = place.closest( 'figure, .gallerybox, .pi-image' ) || place;
+		place.classList.add( 'bw-missing-image' );
+		place.scrollIntoView( { block: 'center' } );
+	}
+} );
+
 /* The list of missing images on the Community Portal. An empty
    <div class="bw-missing-images" data-count="8"></div> gets a random pick of
-   images that articles use but the wiki doesn't have. Each one links to the
-   upload form, with the name filled in. */
+   images that articles use but the wiki doesn't have, with their caption or
+   description. Each one links to its page, which has the old description and a
+   link to upload it, and to its place in the article. */
 mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	const list = $content.find( '.bw-missing-images:empty' ).get( 0 );
 	if ( !list ) {
@@ -97,7 +126,7 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		return shuffle( data.query.categorymembers.map( ( page ) => page.title ) );
 	}
 
-	// At most one image per article: [ file, article ]
+	// At most one image per article: [ { file, article } ]
 	async function missingImages( api, titles ) {
 		const used = await api.get( {
 			action: 'query',
@@ -111,43 +140,108 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			files: shuffle( ( page.images || [] ).map( ( file ) => file.title )
 				.filter( ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file ) ) )
 		} ) ) );
-		const files = shuffle( [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ] );
-		const missing = new Set();
-		let picked = new Map();
-		// 50 files at a time takes about two seconds, so stop when there are enough
-		for ( let i = 0; i < files.length && picked.size < count; i += 50 ) {
-			const data = await api.get( {
-				action: 'query',
-				formatversion: 2,
-				prop: 'imageinfo',
-				titles: files.slice( i, i + 50 )
-			} );
-			// The page of a missing image often does exist, with the description from
-			// Fandom. The repository is only empty when there is no image, here or
-			// on Wikimedia Commons.
-			data.query.pages.filter( ( page ) => page.imagerepository === '' )
-				.forEach( ( page ) => missing.add( page.title ) );
-			picked = new Map();
-			perArticle.forEach( ( page ) => {
-				const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
-				if ( file ) {
-					picked.set( file, page.title );
-				}
-			} );
+		// 50 files at a time. The page of a missing image often does exist, with its
+		// description from Fandom, so look at the image: without one, the repository
+		// is empty. Looking on Wikimedia Commons too would take ten times as long.
+		const files = [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ];
+		const groups = [];
+		for ( let i = 0; i < files.length; i += 50 ) {
+			groups.push( files.slice( i, i + 50 ) );
 		}
-		return [ ...picked ].slice( 0, count );
+		const answers = await Promise.all( groups.map( ( group ) => api.get( {
+			action: 'query',
+			formatversion: 2,
+			prop: 'imageinfo',
+			iilocalonly: true,
+			titles: group
+		} ) ) );
+		const missing = new Set( answers.flatMap( ( data ) => data.query.pages )
+			.filter( ( page ) => page.imagerepository === '' )
+			.map( ( page ) => page.title ) );
+		const picked = new Map();
+		perArticle.forEach( ( page ) => {
+			const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
+			if ( file ) {
+				picked.set( file, page.title );
+			}
+		} );
+		return [ ...picked ].map( ( [ file, article ] ) => ( { file, article } ) );
+	}
+
+	// The caption in the article, or false if the image isn't missing there: then
+	// it is on Wikimedia Commons, or hidden
+	async function getCaption( api, { file, article } ) {
+		const data = await api.get( {
+			action: 'parse',
+			formatversion: 2,
+			page: article,
+			prop: 'text',
+			disablelimitreport: true
+		} );
+		const page = new DOMParser().parseFromString( data.parse.text, 'text/html' );
+		const image = findMissing( page, file );
+		if ( !image ) {
+			return false;
+		}
+		const box = image.closest( 'figure, .gallerybox, .pi-image' );
+		const caption = box && box.querySelector( 'figcaption, .gallerytext, .pi-caption' );
+		const text = ( caption || image ).textContent.trim();
+		return text === file ? '' : text;
+	}
+
+	// The description on the image's own page, as plain text. Skips notes about
+	// folders and files inside the game.
+	function readDescription( wikitext ) {
+		const field = wikitext.match( /\|\s*description\s*=\s*([^\n]+)/i );
+		const summary = wikitext.match( /==\s*(?:Summary|Description)\s*==\s*([^\n]+)/i );
+		const text = ( ( field || summary || [] )[ 1 ] || '' )
+			.replace( /\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1' )
+			.replace( /\{\{.*|<[^>]*>|'{2,}/g, '' )
+			.trim();
+		return /\s\S+\s/.test( text ) && !/^[=|[]|\.\w{3,4}$|\bfolder$/.test( text ) ? text : '';
 	}
 
 	async function fill( api ) {
 		const articles = await getArticles( api );
-		const images = articles.length ? await missingImages( api, articles ) : [];
+		let images = articles.length ? await missingImages( api, articles ) : [];
+		images = images.slice( 0, count + 2 );
+		if ( images.length ) {
+			const [ pages, ...captions ] = await Promise.all( [
+				api.get( {
+					action: 'query',
+					formatversion: 2,
+					prop: 'revisions',
+					rvprop: 'content',
+					rvslots: 'main',
+					titles: images.map( ( { file } ) => file )
+				} ),
+				...images.map( ( image ) => getCaption( api, image ) )
+			] );
+			const descriptions = new Map( pages.query.pages.filter( ( page ) => page.revisions )
+				.map( ( page ) => [ page.title, readDescription( page.revisions[ 0 ].slots.main.content ) ] ) );
+			images = images
+				.map( ( image, i ) => Object.assign( image, {
+					missing: captions[ i ] !== false,
+					text: captions[ i ] || descriptions.get( image.file )
+				} ) )
+				.filter( ( image ) => image.missing )
+				.slice( 0, count );
+		}
+
 		const ul = document.createElement( 'ul' );
-		images.forEach( ( [ file, article ] ) => {
+		images.forEach( ( { file, article, text } ) => {
 			const name = file.slice( file.indexOf( ':' ) + 1 );
-			const upload = link( mw.util.getUrl( 'Special:Upload', { wpDestFile: name } ), name );
-			upload.className = 'new';
+			const page = link( mw.util.getUrl( file ), name );
+			page.className = 'new';
+			const place = link( mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name ), article );
 			const li = document.createElement( 'li' );
-			li.append( upload, ' in ', link( mw.util.getUrl( article ), article ) );
+			li.append( page, ' in ', place );
+			if ( text ) {
+				const small = document.createElement( 'div' );
+				small.className = 'bw-missing-images__text';
+				small.textContent = text;
+				li.append( small );
+			}
 			ul.append( li );
 		} );
 		list.replaceChildren( images.length ? ul : 'Nothing at the moment.' );

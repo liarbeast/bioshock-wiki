@@ -15,10 +15,10 @@ These images are used in articles, but aren't on the wiki yet. The list shows a 
 <div class="bw-grid">
 <div class="bw-missing-images" data-count="8"></div>
 <div>
-# Click an image in the list. The upload form opens with the right name filled in. Keep that name, because the articles use it.
-# Choose your picture, such as a screenshot you took in the game. The [[Project:Image Policy|image policy]] says what makes a good one.
-# Say where it comes from and choose a licence. For anything from the games, that is one of the three under "2K Games".
-# Upload it. It then appears in the articles by itself.
+# See what the image should show. Click the article to go to its place there, or click the image for its old description, often with the game and the level.
+# Find or make the picture, such as a screenshot in the game. The [[Project:Image Policy|image policy]] says what makes a good one.
+# On the image's page, choose "upload it". The right name is already filled in. Keep that name, because the articles use it.
+# Choose a licence and upload it. For anything from the games, that is one of the three under "2K Games". The image then appears in the articles by itself.
 </div>
 </div>
 [[:Category:Pages with broken file links|See all {{PAGESINCATEGORY:Pages with broken file links}} pages with missing files]]
