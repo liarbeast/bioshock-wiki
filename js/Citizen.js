@@ -80,8 +80,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 
 	/* Lists of missing images: images that articles use but the wiki doesn't have.
 	   An empty <div class="bw-missing-images" data-count="8"></div> gets a random
-	   pick, for the Community Portal. With data-show="all" it gets all of them, a
-	   number at a time, with a search field. Each image links to its page, which has
+	   pick, for the Community Portal. With data-show="all" it gets all of them, in
+	   pages, with a search field. Each image links to its page, which has
 	   the old description and a link to upload it, and to its place in an article. */
 	const isImage = ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file );
 
@@ -186,7 +186,7 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			place.href = mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name );
 			place.textContent = article;
 			const li = document.createElement( 'li' );
-			li.append( page, ' in ', place );
+			li.append( page, ' (', place, ')' );
 			return li;
 		} );
 	}
@@ -222,7 +222,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		box.replaceChildren( ul, button );
 	}
 
-	// All of them, with a search field
+	// All of them, with a search field. Looks like MediaWiki's own lists, such as
+	// Special:WantedPages: numbered, with "previous 50 | next 50" above and below.
 	async function showAll( api, box, count ) {
 		const files = await getAllMissing( api );
 		const search = document.createElement( 'input' );
@@ -235,51 +236,87 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		field.append( search );
 		const status = document.createElement( 'p' );
 		status.setAttribute( 'role', 'status' );
-		const ul = document.createElement( 'ul' );
-		const button = makeButton( 'Show more' );
-		let matches, next, timer;
+		const list = document.createElement( 'ol' );
+		const pagers = [ document.createElement( 'div' ), document.createElement( 'div' ) ];
+		// The images that match the search, the rows made of them so far, and the
+		// number of the first row on screen
+		let matches, rows, checked, start, timer;
 
-		// Add rows until there are enough new ones
-		async function more() {
-			const current = matches;
-			button.disabled = true;
-			try {
-				let added = 0;
-				while ( added < count && next < current.length ) {
-					const rows = await getRows( api, current.slice( next, next + 50 ) );
-					// Someone searched for something else in the meantime
-					if ( current !== matches ) {
-						return;
-					}
-					ul.append( ...rows );
-					added += rows.length;
-					next += 50;
-				}
-				status.textContent = ul.children.length ? '' : 'No missing images with this name.';
-			} finally {
-				if ( current === matches ) {
-					button.disabled = false;
-					// Not with hidden, which Codex's own display overrules
-					button.style.display = next >= matches.length ? 'none' : '';
-				}
+		function choice( text, action ) {
+			const item = document.createElement( action ? 'button' : 'span' );
+			item.textContent = text;
+			if ( action ) {
+				item.type = 'button';
+				item.addEventListener( 'click', () => {
+					action();
+					show().then( () => status.scrollIntoView( { block: 'center' } ) ).catch( mw.log.warn );
+				} );
 			}
+			return item;
+		}
+
+		function fillPager( pager ) {
+			const sizes = [ 20, 50, 100, 250, 500 ].map( ( size ) => choice( size, size !== count && ( () => {
+				count = size;
+			} ) ) );
+			pager.className = 'bw-missing-images__pager';
+			pager.replaceChildren(
+				'View (',
+				choice( 'previous ' + count, start > 0 && ( () => {
+					start = Math.max( 0, start - count );
+				} ) ),
+				' | ',
+				choice( 'next ' + count, rows.length > start + count && ( () => {
+					start += count;
+				} ) ),
+				') (',
+				...sizes.flatMap( ( size, i ) => i ? [ ' | ', size ] : [ size ] ),
+				')'
+			);
+		}
+
+		async function show() {
+			const current = matches;
+			box.setAttribute( 'aria-busy', 'true' );
+			// One more than needed, to know if there is a next page
+			while ( rows.length <= start + count && checked < current.length ) {
+				const batches = [];
+				for ( let need = start + count + 1 - rows.length; need > 0; need -= 50 ) {
+					batches.push( current.slice( checked, checked + 50 ) );
+					checked += 50;
+				}
+				const more = await Promise.all( batches.map( ( batch ) => getRows( api, batch ) ) );
+				// Someone searched for something else in the meantime
+				if ( current !== matches ) {
+					return;
+				}
+				rows.push( ...more.flat() );
+			}
+			const shown = rows.slice( start, start + count );
+			list.start = start + 1;
+			list.replaceChildren( ...shown );
+			status.textContent = shown.length ?
+				'Showing images ' + ( start + 1 ) + ' to ' + ( start + shown.length ) + '.' :
+				'No missing images with this name.';
+			pagers.forEach( fillPager );
+			box.removeAttribute( 'aria-busy' );
 		}
 
 		function find() {
 			const words = search.value.toLowerCase().split( /[\s_]+/ ).filter( Boolean );
 			matches = files.filter( ( file ) => words.every( ( word ) => file.toLowerCase().includes( word ) ) );
-			next = 0;
-			ul.replaceChildren();
-			return more();
+			rows = [];
+			checked = 0;
+			start = 0;
+			return show();
 		}
 
-		button.addEventListener( 'click', () => more().catch( mw.log.warn ) );
 		search.addEventListener( 'input', () => {
 			clearTimeout( timer );
 			timer = setTimeout( () => find().catch( mw.log.warn ), 300 );
 		} );
 		await find();
-		box.replaceChildren( field, status, ul, button );
+		box.replaceChildren( field, status, pagers[ 0 ], list, pagers[ 1 ] );
 	}
 
 	mw.hook( 'wikipage.content' ).add( function ( $content ) {

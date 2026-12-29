@@ -656,15 +656,27 @@ div.cm-editor .cm-selectionBackground {
 	color: var( --color-emphasized );
 }
 
-/* The list of all missing images: in columns where there is room */
-.bw-missing-images[ data-show='all' ] ul {
-	columns: 22rem;
-	column-gap: var( --space-lg );
+/* "previous 50 | next 50" at the list of all missing images: buttons that look
+   like the links in MediaWiki's own lists */
+.bw-missing-images__pager button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var( --bw-link );
+	font: inherit;
+	cursor: pointer;
+}
+
+.bw-missing-images__pager button:hover {
+	text-decoration: underline;
+}
+
+.bw-missing-images[ aria-busy ] ol {
+	opacity: 0.5;
 }
 
 /* A long file name breaks instead of sticking out */
 .bw-missing-images li {
-	break-inside: avoid;
 	overflow-wrap: anywhere;
 }
 
