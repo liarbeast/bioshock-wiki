@@ -8,13 +8,17 @@
    descriptions in intros/descriptions.json. Those replace one paragraph or add
    one line, and leave the rest of the article alone.
 
+   Each page gets a comment in its history that says what changed. It comes from
+   changes.json, which .github/list-changes.py makes from the titles of the commits
+   and pull requests, and you can change it before you press Update.
+
    The repository has to be public: the wiki only allows scripts to read GitHub
    through cdn.jsdelivr.net, which serves public repositories only. */
 ( function () {
 	'use strict';
 
 	const repository = 'https://cdn.jsdelivr.net/gh/liarbeast/bioshock-wiki@';
-	const summary = 'Update from [https://github.com/liarbeast/bioshock-wiki GitHub]';
+	const longestComment = 500;
 
 	let version;
 
@@ -70,6 +74,27 @@
 		return Array.from( new Uint8Array( hash ), ( byte ) => byte.toString( 16 ).padStart( 2, '0' ) ).join( '' ).slice( 0, 16 );
 	}
 
+	// What changed since the version on the wiki, newest first
+	async function describe( history, revision ) {
+		if ( !revision ) {
+			return { comment: history[ history.length - 1 ].text };
+		}
+		const current = await fingerprint( clean( revision.slots.main.content ) );
+		const last = history.findIndex( ( { before } ) => before === current );
+		// Not a version from GitHub, for example because someone edited the page
+		if ( last === -1 ) {
+			return { comment: history[ 0 ].text, unsure: true };
+		}
+		const texts = [ ...new Set( history.slice( 0, last + 1 ).map( ( { text } ) => text ) ) ];
+		const ending = '; and earlier changes';
+		let comment = texts.join( '; ' );
+		while ( comment.length > longestComment && texts.length > 1 ) {
+			texts.pop();
+			comment = texts.join( '; ' ) + ending;
+		}
+		return { comment };
+	}
+
 	// The article with one paragraph replaced, or unchanged if the old paragraph
 	// isn't there: it was replaced before, or someone edited it on the wiki
 	async function replaceParagraph( content, { starts, length, sha256, text } ) {
@@ -120,7 +145,12 @@
 					parts.push( 'description' );
 				}
 				if ( parts.length ) {
-					changes.push( { title: page.title, text: described, revision, parts } );
+					const comment = {
+						introduction: 'Rewrite the introduction',
+						description: 'Add a short description',
+						'introduction and description': 'Rewrite the introduction and add a short description'
+					}[ parts.join( ' and ' ) ];
+					changes.push( { title: page.title, text: described, revision, parts, comment } );
 				}
 			}
 		}
@@ -137,7 +167,10 @@
 
 	// Every page whose text on the wiki differs from the file on GitHub
 	async function findChanges( api ) {
-		const files = Object.entries( JSON.parse( await download( 'wiki-files.json' ) ) );
+		const [ files, histories ] = await Promise.all( [
+			download( 'wiki-files.json' ).then( ( text ) => Object.entries( JSON.parse( text ) ) ),
+			download( 'changes.json' ).then( ( text ) => JSON.parse( text ) )
+		] );
 		const texts = await Promise.all( files.map( ( [ file ] ) => download( file ) ) );
 		const result = await api.post( {
 			action: 'query',
@@ -150,7 +183,7 @@
 		const pages = new Map( result.query.pages.map( ( page ) => [ page.title, page ] ) );
 		const normalized = new Map( ( result.query.normalized || [] ).map( ( n ) => [ n.from, n.to ] ) );
 
-		return files.map( ( [ file, title ], i ) => {
+		const changes = files.map( ( [ file, title ], i ) => {
 			const page = pages.get( normalized.get( title ) || title );
 			if ( !page || page.invalid ) {
 				throw new Error( `The wiki doesn't accept the page name "${ title }".` );
@@ -163,14 +196,17 @@
 			}
 			return { file, title: page.title, text, revision };
 		} ).filter( ( { text, revision } ) => !revision || clean( revision.slots.main.content ) !== text );
+		return Promise.all( changes.map( async ( change ) => (
+			{ ...change, ...await describe( histories[ change.file ], change.revision ) }
+		) ) );
 	}
 
-	function save( api, change ) {
+	function save( api, change, comment ) {
 		const params = {
 			action: 'edit',
 			title: change.title,
 			text: change.text,
-			summary,
+			summary: comment,
 			assertuser: mw.config.get( 'wgUserName' ),
 			formatversion: 2
 		};
@@ -276,7 +312,14 @@
 						'New page',
 					helpInline: true
 				} );
-				const $row = $( '<div>' ).css( 'margin-bottom', '1em' ).append( field.$element );
+				const comment = new OO.ui.TextInputWidget( { value: change.comment, maxLength: longestComment } );
+				const commentField = new OO.ui.FieldLayout( comment, {
+					align: 'top',
+					label: 'Comment in the page history',
+					help: change.unsure ? 'The version on the wiki didn\'t come from GitHub, so check that the comment is right.' : '',
+					helpInline: true
+				} );
+				const $row = $( '<div>' ).css( 'margin-bottom', '1em' ).append( field.$element, commentField.$element );
 				if ( change.revision ) {
 					const $difference = $( '<div>' ).css( 'overflow-x', 'auto' );
 					const $details = $( '<details>' ).append( $( '<summary>' ).text( 'Show the difference' ), $difference );
@@ -288,7 +331,7 @@
 					$row.append( $details );
 				}
 				checkbox.on( 'change', () => this.updateSaveButton() );
-				return { change, checkbox, field, $row };
+				return { change, checkbox, comment, field, $row };
 			} );
 			this.panel.$element.empty().append(
 				$( '<p>' ).text( `These pages differ from version ${ version } on GitHub. The ticked ones get GitHub\'s version. Old versions stay in each page's history.` ),
@@ -306,10 +349,13 @@
 		UpdateDialog.prototype.saveChanges = async function () {
 			const chosen = rows.filter( ( row ) => row.checkbox.isSelected() );
 			let failed = 0;
-			rows.forEach( ( row ) => row.checkbox.setDisabled( true ) );
+			rows.forEach( ( row ) => {
+				row.checkbox.setDisabled( true );
+				row.comment.setDisabled( true );
+			} );
 			for ( const row of chosen ) {
 				try {
-					await save( api, row.change );
+					await save( api, row.change, row.comment.getValue() );
 					row.field.setSuccess( [ 'Updated' ] );
 				} catch ( error ) {
 					failed++;
