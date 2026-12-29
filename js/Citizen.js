@@ -80,9 +80,9 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 
 	/* The list of missing images on the Community Portal. An empty
 	   <div class="bw-missing-images" data-count="8"></div> gets a random pick of
-	   images that articles use but the wiki doesn't have, with their caption or
-	   description. Each one links to its page, which has the old description and a
-	   link to upload it, and to its place in the article. */
+	   images that articles use but the wiki doesn't have. Each one links to its page,
+	   which has the old description and a link to upload it, and to its place in the
+	   article. */
 	mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		const list = $content.find( '.bw-missing-images:empty' ).get( 0 );
 		if ( !list ) {
@@ -167,8 +167,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			} ) ).filter( ( page ) => page.files.length );
 		}
 
-		// One missing image that shows in the article, with its caption there. None if
-		// they are all on Wikimedia Commons or hidden.
+		// One missing image that shows in the article. None if they are all on
+		// Wikimedia Commons or hidden.
 		async function getImage( api, { article, files } ) {
 			const data = await api.get( {
 				action: 'parse',
@@ -179,29 +179,7 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			} );
 			const page = new DOMParser().parseFromString( data.parse.text, 'text/html' );
 			const file = files.find( ( name ) => findMissing( page, name ) );
-			if ( !file ) {
-				return null;
-			}
-			const image = findMissing( page, file );
-			const box = image.closest( 'figure, .gallerybox, .pi-image' );
-			const caption = box && box.querySelector( 'figcaption, .gallerytext, .pi-caption' );
-			const text = ( caption || image ).textContent.trim();
-			// The file name or the article's title again says nothing new
-			const letters = ( string ) => string.replace( /[^\p{L}\p{N}]/gu, '' ).toLowerCase();
-			const repeats = [ file, article ].some( ( name ) => letters( name ) === letters( text ) );
-			return { file, article, text: repeats ? '' : text };
-		}
-
-		// The description on the image's own page, as plain text. Skips notes about
-		// folders and files inside the game.
-		function readDescription( wikitext ) {
-			const field = wikitext.match( /\|\s*description\s*=\s*([^\n]+)/i );
-			const summary = wikitext.match( /==\s*(?:Summary|Description)\s*==\s*([^\n]+)/i );
-			const text = ( ( field || summary || [] )[ 1 ] || '' )
-				.replace( /\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1' )
-				.replace( /\{\{.*|<[^>]*>|'{2,}/g, '' )
-				.trim();
-			return /\s\S+\s/.test( text ) && !/^[=|[]|\.\w{3,4}$|\bfolder$/.test( text ) ? text : '';
+			return file && { file, article };
 		}
 
 		async function fill( api ) {
@@ -212,36 +190,14 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			const images = [ ...new Map( found.filter( Boolean ).map( ( image ) => [ image.file, image ] ) ).values() ]
 				.slice( 0, count );
 
-			const unexplained = images.filter( ( image ) => !image.text );
-			if ( unexplained.length ) {
-				const data = await api.get( {
-					action: 'query',
-					formatversion: 2,
-					prop: 'revisions',
-					rvprop: 'content',
-					rvslots: 'main',
-					titles: unexplained.map( ( image ) => image.file )
-				} );
-				data.query.pages.filter( ( page ) => page.revisions ).forEach( ( page ) => {
-					unexplained.find( ( image ) => image.file === page.title ).text =
-						readDescription( page.revisions[ 0 ].slots.main.content );
-				} );
-			}
-
 			const ul = document.createElement( 'ul' );
-			images.forEach( ( { file, article, text } ) => {
+			images.forEach( ( { file, article } ) => {
 				const name = file.slice( file.indexOf( ':' ) + 1 );
 				const page = link( mw.util.getUrl( file ), name );
 				page.className = 'new';
 				const place = link( mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name ), article );
 				const li = document.createElement( 'li' );
 				li.append( page, ' in ', place );
-				if ( text ) {
-					const small = document.createElement( 'div' );
-					small.className = 'bw-missing-images__text';
-					small.textContent = text;
-					li.append( small );
-				}
 				ul.append( li );
 			} );
 			list.replaceChildren( images.length ? ul : 'Nothing at the moment.' );
