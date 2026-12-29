@@ -680,6 +680,20 @@ div.cm-editor .cm-selectionBackground {
 	overflow-wrap: anywhere;
 }
 
+/* The link to the image's place in an article: with Codex's eye icon */
+.bw-missing-images__place::before {
+	--bw-eye-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 7.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5'/%3E%3Cpath d='M5.05 5.036a7 7 0 019.9 0l4.257 4.257v1.415l-4.258 4.256a7 7 0 01-9.9 0L.794 10.708V9.293zm8.485 1.414a5 5 0 00-7.07 0L2.915 10l3.55 3.55a5 5 0 007.07 0l3.55-3.55z'/%3E%3C/svg%3E" );
+	content: '';
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	margin-inline: 0.15em 0.3em;
+	vertical-align: -0.15em;
+	background-color: currentcolor;
+	-webkit-mask: var( --bw-eye-icon ) center / contain no-repeat;
+	mask: var( --bw-eye-icon ) center / contain no-repeat;
+}
+
 /* The place of a missing image in an article, after a click in that list */
 .bw-missing-image {
 	outline: 2px solid var( --bw-link );

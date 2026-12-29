@@ -184,6 +184,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			page.textContent = name;
 			const place = document.createElement( 'a' );
 			place.href = mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name );
+			place.className = 'bw-missing-images__place';
+			place.title = 'See where the image goes in this article';
 			place.textContent = article;
 			const li = document.createElement( 'li' );
 			li.append( page, ' (', place, ')' );
