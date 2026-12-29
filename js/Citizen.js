@@ -264,6 +264,7 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 				count = size;
 			} ) ) );
 			pager.className = 'bw-missing-images__pager';
+			pager.hidden = !rows.length;
 			pager.replaceChildren(
 				'View (',
 				choice( 'previous ' + count, start > 0 && ( () => {
