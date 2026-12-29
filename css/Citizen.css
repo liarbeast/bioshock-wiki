@@ -687,7 +687,7 @@ div.cm-editor .cm-selectionBackground {
 	display: inline-block;
 	width: 1em;
 	height: 1em;
-	margin-inline: 0.15em 0.3em;
+	margin-inline-end: 0.3em;
 	vertical-align: -0.15em;
 	background-color: currentcolor;
 	-webkit-mask: var( --bw-eye-icon ) center / contain no-repeat;
