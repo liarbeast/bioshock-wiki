@@ -259,7 +259,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			} finally {
 				if ( current === matches ) {
 					button.disabled = false;
-					button.hidden = next >= matches.length;
+					// Not with hidden, which Codex's own display overrules
+					button.style.display = next >= matches.length ? 'none' : '';
 				}
 			}
 		}
