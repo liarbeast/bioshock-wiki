@@ -7,6 +7,8 @@ The new introductions for the 100 articles that were edited most. They keep the 
 - `page` is the article and `text` is the new paragraph.
 - `starts`, `length` and `sha256` (the first 16 characters) describe the old paragraph. If that paragraph is no longer on the wiki, the button skips it, so it never undoes later edits. The entries at the end of the file correct texts that were already on the wiki.
 
+The last entries, with a file name in them, move the picture of 70 characters from beside the quote into the info box. Each page has two: one takes the picture out of the text, the other fills in `image` in `Charinfobox`. If a better or missing picture has been named in the article, that name is kept in a comment behind `image`, so it can be used once the file is on the wiki.
+
 `descriptions.json` holds the short description of each article, which the ShortDescription extension shows under the title and in search suggestions. The button adds it as `{{SHORTDESC:...}}` at the top of the article, unless the article already has one. Below, it is the line in italics under each title.
 
 The entries can stay in the files after they are used. To change an introduction or description later, edit the article on the wiki. To remove a description for good, also remove its line from `descriptions.json`.

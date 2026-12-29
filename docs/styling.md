@@ -139,6 +139,8 @@ Infoboxes and picture galleries use the skin's "surface 1" colour in both modes,
 
 A picture at the very top of an infobox gets the same 14px of room above it as it has on each side. If you change the infobox width (`--pi-width`), change that number too.
 
+The picture of a character goes in the infobox, with `image` in `Template:Charinfobox`, and not beside the quote at the top of the article.
+
 ### Quotes
 
 Every `<blockquote>` gets a thin line with an open diamond halfway on its left, in the normal border colour. That covers `Template:Quote`, and `Template:Caption` in item cards. The line follows the height of the quote and stays clear of a picture on the left. Only quotes have the diamond; other lines stay plain, or stepped beside a title.

@@ -1713,5 +1713,985 @@
 		"length": 43,
 		"sha256": "01a326dfc811072c",
 		"text": "{{SHORTDESC:Where Rapture made its Big Daddies}}"
+	},
+	{
+		"page": "\"Big Kate\" O'Malley",
+		"starts": "[[File:BigKate.png|left|100px]]\n",
+		"length": 32,
+		"sha256": "ef2c0e274e148534",
+		"text": ""
+	},
+	{
+		"page": "\"Big Kate\" O'Malley",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = BigKate.png\n|name "
+	},
+	{
+		"page": "Antonio Rodriguez",
+		"starts": "[[File:AudioLog AntonioRodriguez.png|lef",
+		"length": 44,
+		"sha256": "2d148dced01810b7",
+		"text": ""
+	},
+	{
+		"page": "Antonio Rodriguez",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog AntonioRodriguez.png\n|birth"
+	},
+	{
+		"page": "Audrey Hesselgren",
+		"starts": "[[File:Grimes diary picture 2.jpg|left|1",
+		"length": 47,
+		"sha256": "e0fa429a89697cb4",
+		"text": ""
+	},
+	{
+		"page": "Audrey Hesselgren",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Grimes diary picture 2.jpg\n|birth"
+	},
+	{
+		"page": "Barbara Johnson",
+		"starts": "[[File:Barbara Johnson diary.png|left|10",
+		"length": 46,
+		"sha256": "5d357ca7b1d6aedb",
+		"text": ""
+	},
+	{
+		"page": "Barbara Johnson",
+		"starts": "|image=InfoBox Image Barbara Johnson.jpg",
+		"length": 47,
+		"sha256": "0d03106c95ff84d8",
+		"text": "|image= Barbara Johnson diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Barbara Johnson.jpg -->\n|birth"
+	},
+	{
+		"page": "Bert Unger",
+		"starts": "[[File:BaSE1-AudioDiaryIcon1.png|left]]\n",
+		"length": 40,
+		"sha256": "2c90c42fea998181",
+		"text": ""
+	},
+	{
+		"page": "Bert Unger",
+		"starts": "|image = BaSE1 Corpse of Bert Unger.jpg\n",
+		"length": 46,
+		"sha256": "5b3d1b246d001c57",
+		"text": "|image = BaSE1-AudioDiaryIcon1.png<!-- Better picture, not on the wiki yet: BaSE1 Corpse of Bert Unger.jpg -->\n|name "
+	},
+	{
+		"page": "Billy Parson",
+		"starts": "[[File:Billy Parson.png|left|100px]]\n\n",
+		"length": 38,
+		"sha256": "39dd91bed60ff053",
+		"text": ""
+	},
+	{
+		"page": "Billy Parson",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Billy Parson.png\n|birth"
+	},
+	{
+		"page": "Brent Hudson",
+		"starts": "[[File:Exec portrait.png|left|100px]]\n\n",
+		"length": 39,
+		"sha256": "0e237fd68d891bba",
+		"text": ""
+	},
+	{
+		"page": "Brent Hudson",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Exec portrait.png\n|name "
+	},
+	{
+		"page": "Buck Raleigh",
+		"starts": "[[File:Buck diary.png|left|100px]]\n\n",
+		"length": 36,
+		"sha256": "422dcfff85ca19c5",
+		"text": ""
+	},
+	{
+		"page": "Buck Raleigh",
+		"starts": "|image      =File:InfoBox_Image_Buck_Ral",
+		"length": 55,
+		"sha256": "e48c43e2502fc73f",
+		"text": "|image      = Buck diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Buck Raleigh.jpg -->\n|birth"
+	},
+	{
+		"page": "Byron Cotswold",
+		"starts": "[[File:Diary 2.png|left]]\n",
+		"length": 26,
+		"sha256": "00c93472b9919208",
+		"text": ""
+	},
+	{
+		"page": "Byron Cotswold",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 2.png\n|name "
+	},
+	{
+		"page": "Carlson Fiddle",
+		"starts": "[[File:Carlson Fiddle.png|left]]\n",
+		"length": 33,
+		"sha256": "8311f34d04fcd478",
+		"text": ""
+	},
+	{
+		"page": "Carlson Fiddle",
+		"starts": "|image      =File:Carlson fiddle.png\n|bi",
+		"length": 43,
+		"sha256": "883937e1dccbc056",
+		"text": "|image      = Carlson Fiddle.png<!-- Better picture, not on the wiki yet: Carlson fiddle.png -->\n|birth"
+	},
+	{
+		"page": "Carol Lynn",
+		"starts": "[[File:AudioLog CarolLynn.png|left]]\n",
+		"length": 37,
+		"sha256": "36a135cf6eccb02c",
+		"text": ""
+	},
+	{
+		"page": "Carol Lynn",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog CarolLynn.png\n|birth"
+	},
+	{
+		"page": "Christopher di Remo",
+		"starts": "[[Image:Tommy Hanrahan.png|left]]\n",
+		"length": 34,
+		"sha256": "466734a2b3c164f5",
+		"text": ""
+	},
+	{
+		"page": "Christopher di Remo",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Tommy Hanrahan.png\n|name "
+	},
+	{
+		"page": "Constance Field",
+		"starts": "[[File:Diary 4.png|left]]\n",
+		"length": 26,
+		"sha256": "6ad0e43918f79779",
+		"text": ""
+	},
+	{
+		"page": "Constance Field",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 4.png\n|name "
+	},
+	{
+		"page": "Danny Wilkins",
+		"starts": "[[File:Danny Wilkins diary.png|left|100p",
+		"length": 45,
+		"sha256": "f073796746e47e00",
+		"text": ""
+	},
+	{
+		"page": "Danny Wilkins",
+		"starts": "|image = InfoBox Image Danny Wilkins.jpg",
+		"length": 47,
+		"sha256": "7f505be2fca21618",
+		"text": "|image = Danny Wilkins diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Danny Wilkins.jpg -->\n|name "
+	},
+	{
+		"page": "Devin LeMaster",
+		"starts": "[[File:Devin LeMaster.png|left|100px]]\n",
+		"length": 39,
+		"sha256": "8151fbabbefa2a4f",
+		"text": ""
+	},
+	{
+		"page": "Devin LeMaster",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Devin LeMaster.png\n|birth"
+	},
+	{
+		"page": "Ed Gaines",
+		"starts": "[[File:Diary 7.png|left]]\n",
+		"length": 26,
+		"sha256": "90177fb075cf7a3c",
+		"text": ""
+	},
+	{
+		"page": "Ed Gaines",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 7.png\n|name "
+	},
+	{
+		"page": "Edith Crenshaw",
+		"starts": "[[File:BaSE1-AudioDiaryIcon4.png|left]]\n",
+		"length": 40,
+		"sha256": "3fa00e8a03bbd35c",
+		"text": ""
+	},
+	{
+		"page": "Edith Crenshaw",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = BaSE1-AudioDiaryIcon4.png\n|birth"
+	},
+	{
+		"page": "Edmund Munford",
+		"starts": "[[File:AudioLog EdmundMunford.png|left]]",
+		"length": 41,
+		"sha256": "b7f86c94d4bfe3c0",
+		"text": ""
+	},
+	{
+		"page": "Edmund Munford",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog EdmundMunford.png\n|birth"
+	},
+	{
+		"page": "Edward Grimes",
+		"starts": "[[File:Edward Grimes.jpg|left|100px]]\n\n",
+		"length": 39,
+		"sha256": "2a43a55ac0bac525",
+		"text": ""
+	},
+	{
+		"page": "Edward Grimes",
+		"starts": "|image      =\n|death",
+		"length": 20,
+		"sha256": "600c8917de27e0d0",
+		"text": "|image      = Edward Grimes.jpg\n|death"
+	},
+	{
+		"page": "Elliot Nelson",
+		"starts": "[[File:Elliot Nelson.png|left|100px]]\n",
+		"length": 38,
+		"sha256": "4c2debfe5916a956",
+		"text": ""
+	},
+	{
+		"page": "Elliot Nelson",
+		"starts": "|image=\n|birth",
+		"length": 14,
+		"sha256": "aee7450e14d4913d",
+		"text": "|image= Elliot Nelson.png\n|birth"
+	},
+	{
+		"page": "Emmett Wyman",
+		"starts": "[[File:AudioLog_EmmettWyman.png|left]]\n",
+		"length": 39,
+		"sha256": "0fc26dd96d209a4b",
+		"text": ""
+	},
+	{
+		"page": "Emmett Wyman",
+		"starts": "|image=File:BaS2 EmmetWyman.png\n|birth",
+		"length": 38,
+		"sha256": "07016e099c264062",
+		"text": "|image= BaS2 EmmetWyman.png<!-- Portrait, not on the wiki yet either: AudioLog EmmettWyman.png -->\n|birth"
+	},
+	{
+		"page": "Ernestine Franklin",
+		"starts": "[[File:Ernestine Franklin.jpg|left|100px",
+		"length": 43,
+		"sha256": "4e7f7abe2f80592a",
+		"text": ""
+	},
+	{
+		"page": "Ernestine Franklin",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Ernestine Franklin.jpg\n|name "
+	},
+	{
+		"page": "Evelyn Klein",
+		"starts": "[[File:Kline2c.jpg|left|100px]]\n",
+		"length": 32,
+		"sha256": "f1c1e639f997dc07",
+		"text": ""
+	},
+	{
+		"page": "Evelyn Klein",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Kline2c.jpg\n|birth"
+	},
+	{
+		"page": "Felix Birnbaum",
+		"starts": "[[File:Felix Birnbaum.jpg|left|100px]]\n",
+		"length": 39,
+		"sha256": "61988c3b9549ff38",
+		"text": ""
+	},
+	{
+		"page": "Felix Birnbaum",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Felix Birnbaum.jpg\n|name "
+	},
+	{
+		"page": "Felix Molloy",
+		"starts": "[[File:AudioLog FelixMolloy.png|left]]\n",
+		"length": 39,
+		"sha256": "224a753ca66fa38b",
+		"text": ""
+	},
+	{
+		"page": "Felix Molloy",
+		"starts": "|image = File:BaS2 FelixMolloy.png\n|birt",
+		"length": 41,
+		"sha256": "da0a69c3c2ced5e1",
+		"text": "|image = BaS2 FelixMolloy.png<!-- Portrait, not on the wiki yet either: AudioLog FelixMolloy.png -->\n|birth"
+	},
+	{
+		"page": "First Zealot",
+		"starts": "[[File:Diary 11.png|thumb|left]]\n",
+		"length": 33,
+		"sha256": "50ac5ac348932862",
+		"text": ""
+	},
+	{
+		"page": "First Zealot",
+		"starts": "|image       = \n|birth",
+		"length": 22,
+		"sha256": "679f1c9d7bd768df",
+		"text": "|image       = Diary 11.png\n|birth"
+	},
+	{
+		"page": "Florence Baxter",
+		"starts": "[[File:AudioLog FlorenceBaxter.png|left]",
+		"length": 42,
+		"sha256": "ae90da0879315773",
+		"text": ""
+	},
+	{
+		"page": "Florence Baxter",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog FlorenceBaxter.png\n|birth"
+	},
+	{
+		"page": "Gideon Wyborn",
+		"starts": "[[File:GideonWyborn.png|left|100px]]\n",
+		"length": 37,
+		"sha256": "fc10cb8fdcb2277e",
+		"text": ""
+	},
+	{
+		"page": "Gideon Wyborn",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = GideonWyborn.png\n|name "
+	},
+	{
+		"page": "Gloria Parson",
+		"starts": "[[File:Gloria Parson AD.png|left]]\n",
+		"length": 35,
+		"sha256": "1a178aea3517e815",
+		"text": ""
+	},
+	{
+		"page": "Gloria Parson",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Gloria Parson AD.png\n|birth"
+	},
+	{
+		"page": "Hattie Gerst",
+		"starts": "[[File:Diary 12.png|left]]\n",
+		"length": 27,
+		"sha256": "5f9ae78be1121051",
+		"text": ""
+	},
+	{
+		"page": "Hattie Gerst",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 12.png\n|name "
+	},
+	{
+		"page": "Herschel Weiss",
+		"starts": "[[File:BaSE1-AudioDiaryIcon3.png|left]]\n",
+		"length": 41,
+		"sha256": "0d298707e2b6ee2c",
+		"text": ""
+	},
+	{
+		"page": "Herschel Weiss",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = BaSE1-AudioDiaryIcon3.png\n|birth"
+	},
+	{
+		"page": "Jack McClendon",
+		"starts": "[[File:Jack McClendon raw picture.jpg|le",
+		"length": 51,
+		"sha256": "02c6bc9a94b77413",
+		"text": ""
+	},
+	{
+		"page": "Jack McClendon",
+		"starts": "|image = File:JackMcClendon.jpg\n|death",
+		"length": 38,
+		"sha256": "2bbfecab75d337d8",
+		"text": "|image = Jack McClendon raw picture.jpg<!-- Better picture, not on the wiki yet: JackMcClendon.jpg -->\n|death"
+	},
+	{
+		"page": "Jacob Norris",
+		"starts": "[[File:JNADI.png|left|100px]]\n\n",
+		"length": 31,
+		"sha256": "d585fc7c4cab1d22",
+		"text": ""
+	},
+	{
+		"page": "Jacob Norris",
+		"starts": "|image      =File:InfoBox Image Jacob No",
+		"length": 55,
+		"sha256": "f6d7d6db4574d862",
+		"text": "|image      = JNADI.png<!-- Better picture, not on the wiki yet: InfoBox Image Jacob Norris.jpg -->\n|birth"
+	},
+	{
+		"page": "Jamie Byass",
+		"starts": "[[File:Jamie Byass.png|left|100px]]\n",
+		"length": 36,
+		"sha256": "4312c41c0b8048f9",
+		"text": ""
+	},
+	{
+		"page": "Jamie Byass",
+		"starts": "|image      =\n|death",
+		"length": 20,
+		"sha256": "600c8917de27e0d0",
+		"text": "|image      = Jamie Byass.png\n|death"
+	},
+	{
+		"page": "Johan Mordhagen",
+		"starts": "[[File:Johan Nordhargen.jpg|left|100px]]",
+		"length": 41,
+		"sha256": "25479e4a0b6ce70e",
+		"text": ""
+	},
+	{
+		"page": "Johan Mordhagen",
+		"starts": "{{Charinfobox\n|name  ",
+		"length": 21,
+		"sha256": "6610dec278b717e4",
+		"text": "{{Charinfobox\n|image = Johan Nordhargen.jpg\n|name  "
+	},
+	{
+		"page": "Johnny Demarco",
+		"starts": "[[File:AudioLog JohnnyDemarco.png|left]]",
+		"length": 41,
+		"sha256": "e842eada2d99994c",
+		"text": ""
+	},
+	{
+		"page": "Johnny Demarco",
+		"starts": "|image = BaS2 Johnny Demarco.png\n|birth",
+		"length": 39,
+		"sha256": "f31a80b32251100c",
+		"text": "|image = AudioLog JohnnyDemarco.png<!-- Better picture, not on the wiki yet: BaS2 Johnny Demarco.png -->\n|birth"
+	},
+	{
+		"page": "Kay Flannigan",
+		"starts": "[[File:AudioLog_CoraFlannigan.png|left]]",
+		"length": 42,
+		"sha256": "664410b56f9233dd",
+		"text": ""
+	},
+	{
+		"page": "Kay Flannigan",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog CoraFlannigan.png\n|birth"
+	},
+	{
+		"page": "Louie McGraff",
+		"starts": "[[File:Louie.png|left|100px]]\n\n",
+		"length": 31,
+		"sha256": "9899da1839316055",
+		"text": ""
+	},
+	{
+		"page": "Louie McGraff",
+		"starts": "|image =File:InfoBox_Image_Louie_McGraff",
+		"length": 51,
+		"sha256": "e76f57c51b18f2b0",
+		"text": "|image = Louie.png<!-- Better picture, not on the wiki yet: InfoBox Image Louie McGraff.jpg -->\n|birth"
+	},
+	{
+		"page": "Mattson",
+		"starts": "[[File:Mattson.png|left|100px]]\n",
+		"length": 32,
+		"sha256": "72fccfaa7f8d99d8",
+		"text": ""
+	},
+	{
+		"page": "Mattson",
+		"starts": "{{Charinfobox\n|name =",
+		"length": 21,
+		"sha256": "a42e91dd5df6bb2a",
+		"text": "{{Charinfobox\n|image = Mattson.png\n|name ="
+	},
+	{
+		"page": "Mike Novak",
+		"starts": "[[File:Mike Novak.png|left|100px]]\n",
+		"length": 35,
+		"sha256": "b4f0d4d4087f68b9",
+		"text": ""
+	},
+	{
+		"page": "Mike Novak",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Mike Novak.png\n|name "
+	},
+	{
+		"page": "Mlle Blanche de Glace",
+		"starts": "[[File:Blanche diary.png|left|100px]]\n\n",
+		"length": 39,
+		"sha256": "a8df5367f94f8f21",
+		"text": ""
+	},
+	{
+		"page": "Mlle Blanche de Glace",
+		"starts": "|image = InfoBox Image Mlle Blanche de G",
+		"length": 55,
+		"sha256": "df16b3ecf5e92947",
+		"text": "|image = Blanche diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Mlle Blanche de Glace.jpg -->\n|name "
+	},
+	{
+		"page": "Morris Lauderman",
+		"starts": "[[File:AudioLog MorrisLauderman.png|left",
+		"length": 43,
+		"sha256": "b39db6d3ac6d26fd",
+		"text": ""
+	},
+	{
+		"page": "Morris Lauderman",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog MorrisLauderman.png\n|birth"
+	},
+	{
+		"page": "Moses Lydecker",
+		"starts": "[[File:BaSE1-AudioDiaryIcon2.png|left]]\n",
+		"length": 40,
+		"sha256": "efcfc7e1e16d6d5c",
+		"text": ""
+	},
+	{
+		"page": "Moses Lydecker",
+		"starts": "|image = MosesLydeckerbody.png\n|birth",
+		"length": 37,
+		"sha256": "4827e83b01f02cfc",
+		"text": "|image = MosesLydeckerbody.png<!-- Portrait, not on the wiki yet either: BaSE1-AudioDiaryIcon2.png -->\n|birth"
+	},
+	{
+		"page": "Murphy",
+		"starts": "[[File:Murphy.png|left|100px]]\n",
+		"length": 31,
+		"sha256": "865cb135cc994c06",
+		"text": ""
+	},
+	{
+		"page": "Murphy",
+		"starts": "{{Charinfobox\n|name =",
+		"length": 21,
+		"sha256": "a42e91dd5df6bb2a",
+		"text": "{{Charinfobox\n|image = Murphy.png\n|name ="
+	},
+	{
+		"page": "Naledi Atkins",
+		"starts": "[[File:Naledi Atkins diary.png|left|100p",
+		"length": 44,
+		"sha256": "41f72679df28d736",
+		"text": ""
+	},
+	{
+		"page": "Naledi Atkins",
+		"starts": "|image      =InfoBox Image Naledi Atkins",
+		"length": 51,
+		"sha256": "233871bb585be3aa",
+		"text": "|image      = Naledi Atkins diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Naledi Atkins.jpg -->\n|birth"
+	},
+	{
+		"page": "Nicholas Ingraham",
+		"starts": "[[File:Goon portrait.png|left|100px]]\n",
+		"length": 38,
+		"sha256": "bb418586043b9902",
+		"text": ""
+	},
+	{
+		"page": "Nicholas Ingraham",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Goon portrait.png\n|birth"
+	},
+	{
+		"page": "Nigel Weir",
+		"starts": "[[File:Nigel Weir.jpg|left|100px]]\n",
+		"length": 35,
+		"sha256": "2d41726269bd877f",
+		"text": ""
+	},
+	{
+		"page": "Nigel Weir",
+		"starts": "|image      =\n|death",
+		"length": 20,
+		"sha256": "600c8917de27e0d0",
+		"text": "|image      = Nigel Weir.jpg\n|death"
+	},
+	{
+		"page": "Oscar Calraca",
+		"starts": "[[File:Oscar Calraca diary.png|left|100p",
+		"length": 44,
+		"sha256": "5e5e8a3b98a88425",
+		"text": ""
+	},
+	{
+		"page": "Oscar Calraca",
+		"starts": "|image      =File:InfoBox_Image_Oscar_Ca",
+		"length": 56,
+		"sha256": "bba64524b03a8502",
+		"text": "|image      = Oscar Calraca diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Oscar Calraca.jpg -->\n|name "
+	},
+	{
+		"page": "Pierre Gobbi",
+		"starts": "[[Image:Pierre Gobbi.jpg|left]]\n",
+		"length": 32,
+		"sha256": "1af2ba961cff80ea",
+		"text": ""
+	},
+	{
+		"page": "Pierre Gobbi",
+		"starts": "|image      =\n|birth",
+		"length": 20,
+		"sha256": "7ddc89aaecb7135e",
+		"text": "|image      = Pierre Gobbi.jpg\n|birth"
+	},
+	{
+		"page": "Prentice Mill",
+		"starts": "[[File:Prentice Mill.png|left|100px]]\n\n",
+		"length": 39,
+		"sha256": "2db598dacd4d9712",
+		"text": ""
+	},
+	{
+		"page": "Prentice Mill",
+		"starts": "|image=\n|birth",
+		"length": 14,
+		"sha256": "aee7450e14d4913d",
+		"text": "|image= Prentice Mill.png\n|birth"
+	},
+	{
+		"page": "Rock Flanagan",
+		"starts": "[[File:Rock Flanagan.png|left|100px]]\n",
+		"length": 38,
+		"sha256": "80d0cf04b26a84ec",
+		"text": ""
+	},
+	{
+		"page": "Rock Flanagan",
+		"starts": "|image      =\n|death",
+		"length": 20,
+		"sha256": "600c8917de27e0d0",
+		"text": "|image      = Rock Flanagan.png\n|death"
+	},
+	{
+		"page": "Ronald Frank",
+		"starts": "[[File:Diary_20.png|left]]\n",
+		"length": 27,
+		"sha256": "b45ac25c0245200e",
+		"text": ""
+	},
+	{
+		"page": "Ronald Frank",
+		"starts": "|image       = \n|birth",
+		"length": 22,
+		"sha256": "679f1c9d7bd768df",
+		"text": "|image       = Diary 20.png\n|birth"
+	},
+	{
+		"page": "Roscoe Mullins",
+		"starts": "[[File:BaSE1-AudioDiaryIcon5.png|left]]\n",
+		"length": 40,
+		"sha256": "88ed98a802a3c93d",
+		"text": ""
+	},
+	{
+		"page": "Roscoe Mullins",
+		"starts": "|image = BaS1 RoscoeMullins.png\n|birth",
+		"length": 38,
+		"sha256": "68f5b42e0e750abd",
+		"text": "|image = BaSE1-AudioDiaryIcon5.png<!-- Better picture, not on the wiki yet: BaS1 RoscoeMullins.png -->\n|birth"
+	},
+	{
+		"page": "Rupert Cunningham",
+		"starts": "[[File:Diary 21.png|left]]\n",
+		"length": 27,
+		"sha256": "c93d8b2014e69d94",
+		"text": ""
+	},
+	{
+		"page": "Rupert Cunningham",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 21.png\n|name "
+	},
+	{
+		"page": "Sal Cantone",
+		"starts": "[[File:AudioLog SalCantone.png|left]]\n",
+		"length": 38,
+		"sha256": "da57af97ee14bc95",
+		"text": ""
+	},
+	{
+		"page": "Sal Cantone",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog SalCantone.png\n|birth"
+	},
+	{
+		"page": "Samantha Kemp",
+		"starts": "[[File:AudioLog SamanthaKemp.png|left]]\n",
+		"length": 40,
+		"sha256": "42cdba1b97ce94c1",
+		"text": ""
+	},
+	{
+		"page": "Samantha Kemp",
+		"starts": "|image = \n|birth",
+		"length": 16,
+		"sha256": "6d8c4109d046ece1",
+		"text": "|image = AudioLog SamanthaKemp.png\n|birth"
+	},
+	{
+		"page": "Shirley Womack",
+		"starts": "[[File:BaSE1-AudioDiaryIcon8.png|left]]\n",
+		"length": 40,
+		"sha256": "4f89526a07c932ff",
+		"text": ""
+	},
+	{
+		"page": "Shirley Womack",
+		"starts": "{{Charinfobox\n|name =",
+		"length": 21,
+		"sha256": "a42e91dd5df6bb2a",
+		"text": "{{Charinfobox\n|image = BaSE1-AudioDiaryIcon8.png\n|name ="
+	},
+	{
+		"page": "Silas Bantam",
+		"starts": "[[File:Silas Bantam.png|left|100px]]\n",
+		"length": 37,
+		"sha256": "a5ac1090bd8e2b66",
+		"text": ""
+	},
+	{
+		"page": "Silas Bantam",
+		"starts": "|image=\n|name=",
+		"length": 14,
+		"sha256": "64c84ef14721e845",
+		"text": "|image= Silas Bantam.png\n|name="
+	},
+	{
+		"page": "Steve Barker",
+		"starts": "[[File:Steve Barker.jpg|left]]\n",
+		"length": 31,
+		"sha256": "60e6dbd3f306ae0e",
+		"text": ""
+	},
+	{
+		"page": "Steve Barker",
+		"starts": "|image      = \n|death",
+		"length": 21,
+		"sha256": "8877b39bea749ffd",
+		"text": "|image      = Steve Barker.jpg\n|death"
+	},
+	{
+		"page": "Sullivan",
+		"starts": "[[File:Sullivan.jpg|left]]",
+		"length": 26,
+		"sha256": "1301bae691f97034",
+		"text": ""
+	},
+	{
+		"page": "Sullivan",
+		"starts": "{{Charinfobox\n|name =",
+		"length": 21,
+		"sha256": "a42e91dd5df6bb2a",
+		"text": "{{Charinfobox\n|image = Sullivan.jpg\n|name ="
+	},
+	{
+		"page": "Suresh Sheti",
+		"starts": "[[File:Suresh Sheti diary.png|100px|left",
+		"length": 44,
+		"sha256": "7cf55ace8544e4f1",
+		"text": ""
+	},
+	{
+		"page": "Suresh Sheti",
+		"starts": "|image      =InfoBox Image Suresh Sheti.",
+		"length": 50,
+		"sha256": "7c8cd4c285fc9fd2",
+		"text": "|image      = Suresh Sheti diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Suresh Sheti.jpg -->\n|birth"
+	},
+	{
+		"page": "Tommy Hanrahan",
+		"starts": "[[Image:Tommy Hanrahan.png|left]]\n",
+		"length": 34,
+		"sha256": "466734a2b3c164f5",
+		"text": ""
+	},
+	{
+		"page": "Tommy Hanrahan",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Tommy Hanrahan.png\n|name "
+	},
+	{
+		"page": "Ty Bradley",
+		"starts": "[[File:Diary 24.png|left]]\n\n",
+		"length": 28,
+		"sha256": "63a4871c03163d07",
+		"text": ""
+	},
+	{
+		"page": "Ty Bradley",
+		"starts": "|image =\n|name ",
+		"length": 15,
+		"sha256": "2a53476355c382b4",
+		"text": "|image = Diary 24.png\n|name "
+	},
+	{
+		"page": "Vivian Monroe",
+		"starts": "[[File:Diary 15.png|left]]\n",
+		"length": 27,
+		"sha256": "7762ebedfdadf712",
+		"text": ""
+	},
+	{
+		"page": "Vivian Monroe",
+		"starts": "|image = \n|name ",
+		"length": 16,
+		"sha256": "1190950b186e6f71",
+		"text": "|image = Diary 15.png\n|name "
+	},
+	{
+		"page": "Wilbur Sykes",
+		"starts": "[[File:Diary 18.png|left]]\n",
+		"length": 27,
+		"sha256": "8196ca945004736c",
+		"text": ""
+	},
+	{
+		"page": "Wilbur Sykes",
+		"starts": "|image       = \n|natio",
+		"length": 22,
+		"sha256": "459ebff3e4264306",
+		"text": "|image       = Diary 18.png\n|natio"
+	},
+	{
+		"page": "Wilson",
+		"starts": "[[File:Wilson.png|left|100px]]\n",
+		"length": 31,
+		"sha256": "4ca6c81f4e0ec994",
+		"text": ""
+	},
+	{
+		"page": "Wilson",
+		"starts": "{{Charinfobox\n|name =",
+		"length": 21,
+		"sha256": "a42e91dd5df6bb2a",
+		"text": "{{Charinfobox\n|image = Wilson.png\n|name ="
+	},
+	{
+		"page": "Wilson Freeman",
+		"starts": "[[File:WilsonFreeman Neckties.png|left|1",
+		"length": 47,
+		"sha256": "a8192c5fda91653d",
+		"text": ""
+	},
+	{
+		"page": "Wilson Freeman",
+		"starts": "|image      =\n|death",
+		"length": 20,
+		"sha256": "600c8917de27e0d0",
+		"text": "|image      = WilsonFreeman Neckties.png\n|death"
+	},
+	{
+		"page": "Winston Hoffner",
+		"starts": "[[File:Winston Hoffner.png|left|115px]]\n",
+		"length": 40,
+		"sha256": "05c2692aca279deb",
+		"text": ""
+	},
+	{
+		"page": "Winston Hoffner",
+		"starts": "|image = BaS1 Winston Hoffner?.png\n|name",
+		"length": 41,
+		"sha256": "eb1f1e2e78211024",
+		"text": "|image = BaS1 Winston Hoffner?.png<!-- Portrait, not on the wiki yet either: Winston Hoffner.png -->\n|name "
+	},
+	{
+		"page": "Yi Suchong",
+		"starts": "[[File:Yi Suchong.jpg|left]]",
+		"length": 28,
+		"sha256": "341c809f2b033c72",
+		"text": ""
+	},
+	{
+		"page": "Yi Suchong",
+		"starts": "|image = Yi Suchong.png\n|name ",
+		"length": 30,
+		"sha256": "227d96d8371a1fc5",
+		"text": "|image = Yi Suchong.jpg<!-- Better picture, not on the wiki yet: Yi Suchong.png -->\n|name "
+	},
+	{
+		"page": "Zigo d’Acosta",
+		"starts": "[[File:Zigo d'Acosta diary.png|100px|lef",
+		"length": 45,
+		"sha256": "0c9a0425c477deb0",
+		"text": ""
+	},
+	{
+		"page": "Zigo d’Acosta",
+		"starts": "|image      =InfoBox Image Zigo d’Acosta",
+		"length": 51,
+		"sha256": "4229a7a58b1048af",
+		"text": "|image      = Zigo d'Acosta diary.png<!-- Better picture, not on the wiki yet: InfoBox Image Zigo d’Acosta.jpg -->\n|birth"
 	}
 ]
