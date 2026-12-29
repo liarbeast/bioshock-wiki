@@ -78,150 +78,195 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		}
 	} );
 
-	/* The list of missing images on the Community Portal. An empty
-	   <div class="bw-missing-images" data-count="8"></div> gets a random pick of
-	   images that articles use but the wiki doesn't have. Each one links to its page,
-	   which has the old description and a link to upload it, and to its place in the
-	   article. */
-	mw.hook( 'wikipage.content' ).add( function ( $content ) {
-		const list = $content.find( '.bw-missing-images:empty' ).get( 0 );
-		if ( !list ) {
-			return;
-		}
-		const count = Number( list.dataset.count ) || 8;
+	/* Lists of missing images: images that articles use but the wiki doesn't have.
+	   An empty <div class="bw-missing-images" data-count="8"></div> gets a random
+	   pick, for the Community Portal. With data-show="all" it gets all of them, a
+	   number at a time, with a search field. Each image links to its page, which has
+	   the old description and a link to upload it, and to its place in an article. */
+	const isImage = ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file );
 
-		function shuffle( items ) {
-			for ( let i = items.length - 1; i > 0; i-- ) {
-				const j = Math.floor( Math.random() * ( i + 1 ) );
-				[ items[ i ], items[ j ] ] = [ items[ j ], items[ i ] ];
+	// Everything in one of the wiki's lists. The wiki gives at most 500 names at a
+	// time, so ask for several parts of the alphabet at once.
+	async function getNames( api, list, prefix, options ) {
+		const starts = [ '', 'B', 'Bi', 'C', 'F', 'L', 'P', 'S', 'V' ];
+		const parts = await Promise.all( starts.map( async ( start, i ) => {
+			const query = Object.assign( {
+				action: 'query',
+				formatversion: 2,
+				list: list,
+				[ prefix + 'limit' ]: 'max'
+			}, options );
+			if ( start ) {
+				query[ prefix + 'from' ] = start;
 			}
-			return items;
-		}
+			if ( starts[ i + 1 ] ) {
+				query[ prefix + 'to' ] = starts[ i + 1 ];
+			}
+			const names = [];
+			let next = {};
+			while ( next ) {
+				const data = await api.get( Object.assign( {}, query, next ) );
+				names.push( ...data.query[ list ].map( ( item ) => item.title ) );
+				next = data.continue;
+			}
+			return names;
+		} ) );
+		return new Set( parts.flat() );
+	}
 
-		function link( href, text ) {
-			const a = document.createElement( 'a' );
-			a.href = href;
-			a.textContent = text;
-			return a;
-		}
-
-		// MediaWiki keeps this category. It gives at most 500 articles at a time, in
-		// alphabetical order. Starting at a random letter, towards the far end, gives
-		// every article a chance.
-		async function getArticles( api ) {
-			const letter = Math.floor( Math.random() * 26 );
-			const query = {
+	// The names of all missing images. Most of them do have a page, with their
+	// description from Fandom, so compare with the images and not with the pages.
+	async function getMissing( api ) {
+		const [ used, present, icons ] = await Promise.all( [
+			getNames( api, 'allfileusages', 'af', { afunique: true } ),
+			getNames( api, 'allimages', 'ai', { aiprop: '' } ),
+			// The icons of Template:Games, which are hidden
+			api.get( {
 				action: 'query',
 				formatversion: 2,
 				list: 'categorymembers',
-				cmtitle: 'Category:Pages with broken file links',
-				cmnamespace: 0,
-				cmprop: 'title',
-				cmlimit: 500
-			};
-			let data = await api.get( query );
-			if ( data.continue ) {
-				data = await api.get( Object.assign( query, {
-					cmstartsortkeyprefix: String.fromCharCode( 65 + letter ),
-					cmdir: letter < 13 ? 'ascending' : 'descending'
-				} ) );
-			}
-			return shuffle( data.query.categorymembers.map( ( page ) => page.title ) );
-		}
+				cmtitle: 'Category:Template Icons',
+				cmtype: 'file',
+				cmlimit: 'max'
+			} )
+		] );
+		icons.query.categorymembers.forEach( ( icon ) => present.add( icon.title ) );
+		return [ ...used ].filter( ( file ) => isImage( file ) && !present.has( file ) );
+	}
 
-		// Articles with the images they miss: [ { article, files } ]
-		async function getMissing( api, titles ) {
-			const used = await api.get( {
+	// An article for each of these images, at most 50. Leaves out images that no
+	// article uses, or that are on Wikimedia Commons ("known").
+	async function getRows( api, files ) {
+		const articles = new Map();
+		let next = files.length ? {} : null;
+		while ( next ) {
+			const data = await api.get( Object.assign( {
 				action: 'query',
 				formatversion: 2,
-				prop: 'images',
-				imlimit: 'max',
-				titles: titles.slice( 0, 2 * count )
+				prop: 'fileusage',
+				funamespace: 0,
+				fushow: '!redirect',
+				fulimit: 'max',
+				titles: files
+			}, next ) );
+			data.query.pages.forEach( ( page ) => {
+				if ( page.fileusage && !page.known && !articles.has( page.title ) ) {
+					articles.set( page.title, page.fileusage[ 0 ].title );
+				}
 			} );
-			const perArticle = shuffle( used.query.pages.map( ( page ) => ( {
-				title: page.title,
-				files: shuffle( ( page.images || [] ).map( ( file ) => file.title )
-					.filter( ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file ) ) )
-			} ) ) );
-			// 50 files at a time. The page of a missing image often does exist, with its
-			// description from Fandom, so look at the image: without one, the repository
-			// is empty. Looking on Wikimedia Commons too would take ten times as long.
-			const files = [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ];
-			const groups = [];
-			for ( let i = 0; i < files.length; i += 50 ) {
-				groups.push( files.slice( i, i + 50 ) );
-			}
-			const answers = await Promise.all( groups.map( ( group ) => api.get( {
-				action: 'query',
-				formatversion: 2,
-				prop: 'imageinfo',
-				iilocalonly: true,
-				titles: group
-			} ) ) );
-			const missing = new Set( answers.flatMap( ( data ) => data.query.pages )
-				.filter( ( page ) => page.imagerepository === '' )
-				.map( ( page ) => page.title ) );
-			return perArticle.map( ( { title, files } ) => ( {
-				article: title,
-				files: files.filter( ( file ) => missing.has( file ) )
-			} ) ).filter( ( page ) => page.files.length );
+			next = data.continue;
 		}
+		return files.filter( ( file ) => articles.has( file ) ).map( ( file ) => {
+			const name = file.slice( file.indexOf( ':' ) + 1 );
+			const article = articles.get( file );
+			const page = document.createElement( 'a' );
+			page.className = 'new';
+			page.href = mw.util.getUrl( file );
+			page.textContent = name;
+			const place = document.createElement( 'a' );
+			place.href = mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name );
+			place.textContent = article;
+			const li = document.createElement( 'li' );
+			li.append( page, ' in ', place );
+			return li;
+		} );
+	}
 
-		// One missing image that shows in the article. None if they are all on
-		// Wikimedia Commons or hidden.
-		async function getImage( api, { article, files } ) {
-			const data = await api.get( {
-				action: 'parse',
-				formatversion: 2,
-				page: article,
-				prop: 'text',
-				disablelimitreport: true
-			} );
-			const page = new DOMParser().parseFromString( data.parse.text, 'text/html' );
-			const file = files.find( ( name ) => findMissing( page, name ) );
-			return file && { file, article };
-		}
-
-		async function fill( api ) {
-			const articles = await getArticles( api );
-			const pages = articles.length ? await getMissing( api, articles ) : [];
-			// A few more than needed, because some have nothing to show
-			const found = await Promise.all( pages.slice( 0, count + 4 ).map( ( page ) => getImage( api, page ) ) );
-			const images = [ ...new Map( found.filter( Boolean ).map( ( image ) => [ image.file, image ] ) ).values() ]
-				.slice( 0, count );
-
-			const ul = document.createElement( 'ul' );
-			images.forEach( ( { file, article } ) => {
-				const name = file.slice( file.indexOf( ':' ) + 1 );
-				const page = link( mw.util.getUrl( file ), name );
-				page.className = 'new';
-				const place = link( mw.util.getUrl( article ) + '#' + marker + encodeURIComponent( name ), article );
-				const li = document.createElement( 'li' );
-				li.append( page, ' in ', place );
-				ul.append( li );
-			} );
-			list.replaceChildren( images.length ? ul : 'Nothing at the moment.', button );
-		}
-
-		// Under the list: another random pick
+	function makeButton( text ) {
 		const button = document.createElement( 'button' );
 		button.type = 'button';
 		button.className = 'cdx-button';
-		button.textContent = 'Show other images';
+		button.textContent = text;
+		return button;
+	}
 
-		mw.loader.using( [ 'mediawiki.api', 'mediawiki.util' ] ).then( function () {
-			const api = new mw.Api();
-			function load() {
-				button.disabled = true;
-				fill( api ).catch( ( error ) => {
-					mw.log.warn( error );
-					list.replaceChildren( 'The list could not be loaded. ', button );
-				} ).then( () => {
-					button.disabled = false;
-				} );
+	// A random pick, and a button for another one
+	function showSome( api, box, files, count ) {
+		const ul = document.createElement( 'ul' );
+		const button = makeButton( 'Show other images' );
+		async function pick() {
+			button.disabled = true;
+			const some = new Set();
+			// A few more than needed, because getRows leaves some out
+			while ( some.size < Math.min( count + 6, files.length ) ) {
+				some.add( files[ Math.floor( Math.random() * files.length ) ] );
 			}
-			button.addEventListener( 'click', load );
-			load();
+			try {
+				ul.replaceChildren( ...( await getRows( api, [ ...some ] ) ).slice( 0, count ) );
+			} finally {
+				button.disabled = false;
+			}
+		}
+		button.addEventListener( 'click', pick );
+		return pick().then( () => box.replaceChildren( ul, button ) );
+	}
+
+	// All of them, with a search field
+	function showAll( api, box, files, count ) {
+		const search = document.createElement( 'input' );
+		search.type = 'search';
+		search.className = 'cdx-text-input__input';
+		search.placeholder = 'Search by image name';
+		search.setAttribute( 'aria-label', search.placeholder );
+		const field = document.createElement( 'div' );
+		field.className = 'cdx-text-input';
+		field.append( search );
+		const total = document.createElement( 'p' );
+		total.setAttribute( 'role', 'status' );
+		const ul = document.createElement( 'ul' );
+		const button = makeButton( 'Show more' );
+
+		files.sort( ( a, b ) => a.localeCompare( b, 'en', { numeric: true } ) );
+		let matches, shown, timer;
+
+		async function more() {
+			const current = matches;
+			button.disabled = true;
+			try {
+				const rows = await getRows( api, current.slice( shown, shown + count ) );
+				// Not if someone searched for something else in the meantime
+				if ( current === matches ) {
+					ul.append( ...rows );
+					shown += count;
+				}
+			} finally {
+				button.disabled = false;
+				button.hidden = shown >= matches.length;
+			}
+		}
+
+		function find() {
+			const words = search.value.toLowerCase().split( /[\s_]+/ ).filter( Boolean );
+			matches = files.filter( ( file ) => words.every( ( word ) => file.toLowerCase().includes( word ) ) );
+			shown = 0;
+			total.textContent = matches.length === 1 ? '1 image' : mw.language.convertNumber( matches.length ) + ' images';
+			ul.replaceChildren();
+			return more();
+		}
+
+		search.addEventListener( 'input', () => {
+			clearTimeout( timer );
+			timer = setTimeout( find, 300 );
+		} );
+		box.replaceChildren( field, total, ul, button );
+		return find();
+	}
+
+	mw.hook( 'wikipage.content' ).add( function ( $content ) {
+		const box = $content.find( '.bw-missing-images:empty' ).get( 0 );
+		if ( !box ) {
+			return;
+		}
+		const all = box.dataset.show === 'all';
+		const count = Math.min( Number( box.dataset.count ) || 8, all ? 50 : 40 );
+		box.textContent = 'Looking for missing images…';
+		mw.loader.using( [ 'mediawiki.api', 'mediawiki.util', 'mediawiki.language', 'codex-styles' ] ).then( async function () {
+			const api = new mw.Api();
+			const files = await getMissing( api );
+			await ( all ? showAll : showSome )( api, box, files, count );
+		} ).catch( ( error ) => {
+			mw.log.warn( error );
+			box.textContent = 'The list could not be loaded. Reload the page to try again.';
 		} );
 	} );
 }() );

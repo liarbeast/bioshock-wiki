@@ -13,7 +13,10 @@ New here? [[Special:CreateAccount|Create an account]], read [https://www.mediawi
 === Missing images ===
 These images are used in articles, but aren't on the wiki yet. The list shows a random selection.
 <div class="bw-grid">
+<div>
 <div class="bw-missing-images" data-count="8"></div>
+[[Project:Missing images|See all missing images]]
+</div>
 <div>
 # See what the image should show. Click the article to go to its place there, or click the image for its old description, often with the game and the level.
 # Find or make the picture, such as a screenshot in the game. The [[Project:Image Policy|image policy]] says what makes a good one.

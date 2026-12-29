@@ -656,6 +656,17 @@ div.cm-editor .cm-selectionBackground {
 	color: var( --color-emphasized );
 }
 
+/* The list of all missing images: in columns where there is room */
+.bw-missing-images[ data-show='all' ] ul {
+	columns: 22rem;
+	column-gap: var( --space-lg );
+}
+
+.bw-missing-images li {
+	break-inside: avoid;
+	overflow-wrap: anywhere;
+}
+
 /* The place of a missing image in an article, after a click in that list */
 .bw-missing-image {
 	outline: 2px solid var( --bw-link );

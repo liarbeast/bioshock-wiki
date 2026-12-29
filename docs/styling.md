@@ -47,7 +47,7 @@ The wiki is dark only. The dark colours are in the block below `:root`, and ther
 | Map key | `.bw-key` | None | MapKeyBio1, MapKeyBio2 |
 | Panel | `.bw-panel` | None | The homepage, the Community Portal, template help, and the basis of cards and map keys |
 | Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage, and the grid on the Community Portal |
-| List of missing images | `.bw-missing-images` | None, `js/Citizen.js` fills it | The Community Portal |
+| List of missing images | `.bw-missing-images` | None, `js/Citizen.js` fills it | The Community Portal and `Project:Missing images` |
 | Text with its own line breaks | `.bw-lines` | None | Letters, lyrics and credits |
 | Sound player | `.bw-audio` | None, `js/Citizen.js` makes it | Every sound file in an article |
 
@@ -183,10 +183,10 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 `home/Community Portal.wikitext` is `Project:Community Portal`, inspired by Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It has an introduction and one panel about missing images, and nothing on it has to be kept up by hand:
 
-- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` picks random articles from "Pages with broken file links", a category that MediaWiki keeps by itself. It looks up which of their images the wiki doesn't have, and links each one to its own page. That has the old description and a link to the upload form with the name filled in.
-- **The article link** ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
-- **"Show other images"** below the list loads another random pick.
+- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` compares the images that pages use with the images the wiki has, and shows a random pick of the missing ones. "Show other images" shows another pick.
+- **`Project:Missing images`** (`home/Missing images.wikitext`) lists all of them, with a search field. It uses the same `<div>` with `data-show="all"`, and `data-count` is how many it shows at a time.
+- **The links:** an image links to its own page, which has the old description and a link to the upload form with the name filled in. An article link ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
 
-Without JavaScript the list stays empty.
+Images in "Category:Template Icons" are left out, because the game icons at the top of articles are hidden. Sounds and videos are left out too. Without JavaScript the lists stay empty.
 
-`Special:WantedFiles` is not used, because it leaves out nearly all of these images (9 results on 28 December 2026). Most missing images do have a page with their old description, so check for the image itself, not for its page.
+MediaWiki's own list, `Special:WantedFiles`, is not used, because Miraheze only refreshes it now and then: on 28 December 2026 it had 9 results. Most missing images do have a page with their old description, so check for the image itself, not for its page.
