@@ -680,21 +680,6 @@ div.cm-editor .cm-selectionBackground {
 	overflow-wrap: anywhere;
 }
 
-/* The link to the image's place in an article: with Codex's icon of
-   a page with a magnifying glass */
-.bw-missing-images__place::before {
-	--bw-place-icon: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M18 19H2V1h16zM4 17h11.586l-3.922-3.922a3.5 3.5 0 111.414-1.414L16 14.586V3H4zm6-8.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3'/%3E%3C/svg%3E" );
-	content: '';
-	display: inline-block;
-	width: 1em;
-	height: 1em;
-	margin-inline-end: 0.3em;
-	vertical-align: -0.15em;
-	background-color: currentcolor;
-	-webkit-mask: var( --bw-place-icon ) center / contain no-repeat;
-	mask: var( --bw-place-icon ) center / contain no-repeat;
-}
-
 /* The place of a missing image in an article, after a click in that list */
 .bw-missing-image {
 	outline: 2px solid var( --bw-link );
