@@ -46,8 +46,8 @@ The wiki is dark only. The dark colours are in the block below `:root`, and ther
 | Navigation box | `.navbox` | `Navheading`, with `Navboxrow` | All navigation boxes, including the radio messages |
 | Map key | `.bw-key` | None | MapKeyBio1, MapKeyBio2 |
 | Panel | `.bw-panel` | None | The homepage, the Community Portal, template help, and the basis of cards and map keys |
-| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage and the Community Portal |
-| List of articles that need work | `.bw-worklist` | None, `js/Citizen.js` fills it | The Community Portal |
+| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage, and the grid on the Community Portal |
+| List of missing images | `.bw-missing-images` | None, `js/Citizen.js` fills it | The Community Portal |
 | Text with its own line breaks | `.bw-lines` | None | Letters, lyrics and credits |
 | Sound player | `.bw-audio` | None, `js/Citizen.js` makes it | Every sound file in an article |
 
@@ -181,12 +181,11 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 ### Community Portal
 
-`home/Community Portal.wikitext` is `Project:Community Portal`, modelled on Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It shows what needs work, and nothing on it has to be kept up by hand:
+`home/Community Portal.wikitext` is `Project:Community Portal`, inspired by Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It has an introduction and one panel about missing images, and nothing on it has to be kept up by hand:
 
-- **The lists** are empty `<div class="bw-worklist" data-category="Article stubs"></div>`s. `js/Citizen.js` fills each one with a random pick from that category on every visit, 5 articles or the number in `data-count`. With `data-show="missing-images"` it looks up which images those articles use but the wiki doesn't have, and links each one to the upload form with the name filled in.
-- **The numbers** come from `{{PAGESINCATEGORY:...}}`, so they count talk and user pages too. The lists only show articles.
-- **The categories** fill themselves as well. MediaWiki keeps "Pages with broken file links". The notices `Template:Stub`, `Template:Fact Cleanup`, `Template:Cleanup` and `Template:Under Construction` put an article in the other four, and removing the notice takes it off the list.
+- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` picks random articles from "Pages with broken file links", a category that MediaWiki keeps by itself. It looks up which of their images the wiki doesn't have, and links each one to the upload form with the name filled in.
+- **The number** comes from `{{PAGESINCATEGORY:...}}`, so it counts talk and user pages too. The list only shows articles.
 
-To add a list, copy a panel and change its category. Without JavaScript only the links to the full categories show.
+Without JavaScript only the link to the whole category shows.
 
 `Special:WantedFiles` is not used, because it leaves out nearly all of these images (9 results on 28 December 2026). Most missing images do have a page with their old description, so check for the image itself, not for its page.

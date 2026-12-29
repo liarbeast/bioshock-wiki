@@ -47,16 +47,16 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	}
 } );
 
-/* Lists of articles that need work, for the Community Portal. An empty
-   <div class="bw-worklist" data-category="Article stubs"></div> gets a random
-   pick of the articles in that category, 5 or the number in data-count. With
-   data-show="missing-images" it lists images those articles use but the wiki
-   doesn't have, with a link to upload each one. */
+/* The list of missing images on the Community Portal. An empty
+   <div class="bw-missing-images" data-count="8"></div> gets a random pick of
+   images that articles use but the wiki doesn't have. Each one links to the
+   upload form, with the name filled in. */
 mw.hook( 'wikipage.content' ).add( function ( $content ) {
-	const lists = $content.find( '.bw-worklist:empty' ).get();
-	if ( !lists.length ) {
+	const list = $content.find( '.bw-missing-images:empty' ).get( 0 );
+	if ( !list ) {
 		return;
 	}
+	const count = Number( list.dataset.count ) || 8;
 
 	function shuffle( items ) {
 		for ( let i = items.length - 1; i > 0; i-- ) {
@@ -73,15 +73,16 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		return a;
 	}
 
-	// The wiki gives at most 500 pages at a time, in alphabetical order. Starting
-	// at a random letter, towards the far end, gives every article a chance.
-	async function articles( api, category ) {
+	// MediaWiki keeps this category. It gives at most 500 articles at a time, in
+	// alphabetical order. Starting at a random letter, towards the far end, gives
+	// every article a chance.
+	async function getArticles( api ) {
 		const letter = Math.floor( Math.random() * 26 );
 		const query = {
 			action: 'query',
 			formatversion: 2,
 			list: 'categorymembers',
-			cmtitle: 'Category:' + category,
+			cmtitle: 'Category:Pages with broken file links',
 			cmnamespace: 0,
 			cmprop: 'title',
 			cmlimit: 500
@@ -97,7 +98,7 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	}
 
 	// At most one image per article: [ file, article ]
-	async function missingImages( api, titles, count ) {
+	async function missingImages( api, titles ) {
 		const used = await api.get( {
 			action: 'query',
 			formatversion: 2,
@@ -137,32 +138,23 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		return [ ...picked ].slice( 0, count );
 	}
 
-	async function fill( api, list ) {
-		const count = Number( list.dataset.count ) || 5;
-		const titles = await articles( api, list.dataset.category );
-		let rows;
-		if ( list.dataset.show === 'missing-images' && titles.length ) {
-			rows = ( await missingImages( api, titles, count ) ).map( ( [ file, article ] ) => {
-				const name = file.slice( file.indexOf( ':' ) + 1 );
-				const upload = link( mw.util.getUrl( 'Special:Upload', { wpDestFile: name } ), name );
-				upload.className = 'new';
-				return [ upload, ' in ', link( mw.util.getUrl( article ), article ) ];
-			} );
-		} else {
-			rows = titles.slice( 0, count ).map( ( title ) => [ link( mw.util.getUrl( title ), title ) ] );
-		}
+	async function fill( api ) {
+		const articles = await getArticles( api );
+		const images = articles.length ? await missingImages( api, articles ) : [];
 		const ul = document.createElement( 'ul' );
-		rows.forEach( ( row ) => {
+		images.forEach( ( [ file, article ] ) => {
+			const name = file.slice( file.indexOf( ':' ) + 1 );
+			const upload = link( mw.util.getUrl( 'Special:Upload', { wpDestFile: name } ), name );
+			upload.className = 'new';
 			const li = document.createElement( 'li' );
-			li.append( ...row );
+			li.append( upload, ' in ', link( mw.util.getUrl( article ), article ) );
 			ul.append( li );
 		} );
-		list.replaceChildren( rows.length ? ul : 'Nothing at the moment.' );
+		list.replaceChildren( images.length ? ul : 'Nothing at the moment.' );
 	}
 
 	// If the wiki doesn't answer, the link to the whole category is still there
 	mw.loader.using( [ 'mediawiki.api', 'mediawiki.util' ] ).then( function () {
-		const api = new mw.Api();
-		lists.forEach( ( list ) => fill( api, list ).catch( ( error ) => mw.log.warn( error ) ) );
+		fill( new mw.Api() ).catch( ( error ) => mw.log.warn( error ) );
 	} );
 } );
