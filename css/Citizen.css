@@ -578,6 +578,11 @@ div.cm-editor .cm-selectionBackground {
 	min-width: 0;
 }
 
+.bw-panel--row img {
+	max-width: 100%;
+	height: auto;
+}
+
 .bw-panel--row > :first-child {
 	flex: 1 1 20rem;
 }

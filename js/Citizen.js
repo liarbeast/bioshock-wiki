@@ -105,14 +105,16 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			imlimit: 'max',
 			titles: titles.slice( 0, 2 * count )
 		} );
-		const perArticle = used.query.pages.map( ( page ) => ( {
+		const perArticle = shuffle( used.query.pages.map( ( page ) => ( {
 			title: page.title,
 			files: shuffle( ( page.images || [] ).map( ( file ) => file.title )
 				.filter( ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file ) ) )
-		} ) );
-		const files = [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ];
+		} ) ) );
+		const files = shuffle( [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ] );
 		const missing = new Set();
-		for ( let i = 0; i < files.length; i += 50 ) {
+		let picked = new Map();
+		// 50 files at a time takes about two seconds, so stop when there are enough
+		for ( let i = 0; i < files.length && picked.size < count; i += 50 ) {
 			const data = await api.get( {
 				action: 'query',
 				formatversion: 2,
@@ -124,14 +126,14 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			// on Wikimedia Commons.
 			data.query.pages.filter( ( page ) => page.imagerepository === '' )
 				.forEach( ( page ) => missing.add( page.title ) );
+			picked = new Map();
+			perArticle.forEach( ( page ) => {
+				const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
+				if ( file ) {
+					picked.set( file, page.title );
+				}
+			} );
 		}
-		const picked = new Map();
-		shuffle( perArticle ).forEach( ( page ) => {
-			const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
-			if ( file ) {
-				picked.set( file, page.title );
-			}
-		} );
 		return [ ...picked ].slice( 0, count );
 	}
 
