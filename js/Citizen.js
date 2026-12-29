@@ -187,7 +187,9 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			const box = image.closest( 'figure, .gallerybox, .pi-image' );
 			const caption = box && box.querySelector( 'figcaption, .gallerytext, .pi-caption' );
 			const text = ( caption || image ).textContent.trim();
-			return text === file ? '' : text;
+			// The file name or the article's title again says nothing new
+			const letters = ( string ) => string.replace( /[^\p{L}\p{N}]/gu, '' ).toLowerCase();
+			return [ file, article ].some( ( name ) => letters( name ) === letters( text ) ) ? '' : text;
 		}
 
 		// The description on the image's own page, as plain text. Skips notes about
