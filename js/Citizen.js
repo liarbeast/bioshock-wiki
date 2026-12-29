@@ -52,9 +52,11 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 ( function () {
 	const marker = 'missing-image=';
 
+	// Not the game icons at the top, which are hidden (Template:Games)
 	function findMissing( page, file ) {
 		return [ ...page.querySelectorAll( 'a.new' ) ]
-			.find( ( a ) => a.title === file && a.querySelector( '.mw-broken-media' ) );
+			.find( ( a ) => a.title === file && a.querySelector( '.mw-broken-media' ) &&
+				!a.closest( '[style*="display:none"], [style*="display: none"]' ) );
 	}
 
 	/* A link from that list, such as Rapture#missing-image=Name.png, scrolls to the
@@ -127,8 +129,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			return shuffle( data.query.categorymembers.map( ( page ) => page.title ) );
 		}
 
-		// At most one image per article: [ { file, article } ]
-		async function missingImages( api, titles ) {
+		// Articles with the images they miss: [ { article, files } ]
+		async function getMissing( api, titles ) {
 			const used = await api.get( {
 				action: 'query',
 				formatversion: 2,
@@ -159,19 +161,15 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			const missing = new Set( answers.flatMap( ( data ) => data.query.pages )
 				.filter( ( page ) => page.imagerepository === '' )
 				.map( ( page ) => page.title ) );
-			const picked = new Map();
-			perArticle.forEach( ( page ) => {
-				const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
-				if ( file ) {
-					picked.set( file, page.title );
-				}
-			} );
-			return [ ...picked ].map( ( [ file, article ] ) => ( { file, article } ) );
+			return perArticle.map( ( { title, files } ) => ( {
+				article: title,
+				files: files.filter( ( file ) => missing.has( file ) )
+			} ) ).filter( ( page ) => page.files.length );
 		}
 
-		// The caption in the article, or false if the image isn't missing there: then
-		// it is on Wikimedia Commons, or hidden
-		async function getCaption( api, { file, article } ) {
+		// One missing image that shows in the article, with its caption there. None if
+		// they are all on Wikimedia Commons or hidden.
+		async function getImage( api, { article, files } ) {
 			const data = await api.get( {
 				action: 'parse',
 				formatversion: 2,
@@ -180,16 +178,18 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 				disablelimitreport: true
 			} );
 			const page = new DOMParser().parseFromString( data.parse.text, 'text/html' );
-			const image = findMissing( page, file );
-			if ( !image ) {
-				return false;
+			const file = files.find( ( name ) => findMissing( page, name ) );
+			if ( !file ) {
+				return null;
 			}
+			const image = findMissing( page, file );
 			const box = image.closest( 'figure, .gallerybox, .pi-image' );
 			const caption = box && box.querySelector( 'figcaption, .gallerytext, .pi-caption' );
 			const text = ( caption || image ).textContent.trim();
 			// The file name or the article's title again says nothing new
 			const letters = ( string ) => string.replace( /[^\p{L}\p{N}]/gu, '' ).toLowerCase();
-			return [ file, article ].some( ( name ) => letters( name ) === letters( text ) ) ? '' : text;
+			const repeats = [ file, article ].some( ( name ) => letters( name ) === letters( text ) );
+			return { file, article, text: repeats ? '' : text };
 		}
 
 		// The description on the image's own page, as plain text. Skips notes about
@@ -206,29 +206,26 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 
 		async function fill( api ) {
 			const articles = await getArticles( api );
-			let images = articles.length ? await missingImages( api, articles ) : [];
-			images = images.slice( 0, count + 2 );
-			if ( images.length ) {
-				const [ pages, ...captions ] = await Promise.all( [
-					api.get( {
-						action: 'query',
-						formatversion: 2,
-						prop: 'revisions',
-						rvprop: 'content',
-						rvslots: 'main',
-						titles: images.map( ( { file } ) => file )
-					} ),
-					...images.map( ( image ) => getCaption( api, image ) )
-				] );
-				const descriptions = new Map( pages.query.pages.filter( ( page ) => page.revisions )
-					.map( ( page ) => [ page.title, readDescription( page.revisions[ 0 ].slots.main.content ) ] ) );
-				images = images
-					.map( ( image, i ) => Object.assign( image, {
-						missing: captions[ i ] !== false,
-						text: captions[ i ] || descriptions.get( image.file )
-					} ) )
-					.filter( ( image ) => image.missing )
-					.slice( 0, count );
+			const pages = articles.length ? await getMissing( api, articles ) : [];
+			// A few more than needed, because some have nothing to show
+			const found = await Promise.all( pages.slice( 0, count + 4 ).map( ( page ) => getImage( api, page ) ) );
+			const images = [ ...new Map( found.filter( Boolean ).map( ( image ) => [ image.file, image ] ) ).values() ]
+				.slice( 0, count );
+
+			const unexplained = images.filter( ( image ) => !image.text );
+			if ( unexplained.length ) {
+				const data = await api.get( {
+					action: 'query',
+					formatversion: 2,
+					prop: 'revisions',
+					rvprop: 'content',
+					rvslots: 'main',
+					titles: unexplained.map( ( image ) => image.file )
+				} );
+				data.query.pages.filter( ( page ) => page.revisions ).forEach( ( page ) => {
+					unexplained.find( ( image ) => image.file === page.title ).text =
+						readDescription( page.revisions[ 0 ].slots.main.content );
+				} );
 			}
 
 			const ul = document.createElement( 'ul' );
