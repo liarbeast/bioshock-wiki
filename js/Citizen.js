@@ -248,6 +248,10 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			if ( action ) {
 				item.type = 'button';
 				item.addEventListener( 'click', () => {
+					// Still loading
+					if ( box.hasAttribute( 'aria-busy' ) ) {
+						return;
+					}
 					action();
 					show().then( () => status.scrollIntoView( { block: 'center' } ) ).catch( mw.log.warn );
 				} );
@@ -278,19 +282,25 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		async function show() {
 			const current = matches;
 			box.setAttribute( 'aria-busy', 'true' );
-			// One more than needed, to know if there is a next page
-			while ( rows.length <= start + count && checked < current.length ) {
-				const batches = [];
-				for ( let need = start + count + 1 - rows.length; need > 0; need -= 50 ) {
-					batches.push( current.slice( checked, checked + 50 ) );
-					checked += 50;
+			try {
+				// One more than needed, to know if there is a next page
+				while ( rows.length <= start + count && checked < current.length ) {
+					const batches = [];
+					for ( let need = start + count + 1 - rows.length; need > 0; need -= 50 ) {
+						batches.push( current.slice( checked, checked + 50 ) );
+						checked += 50;
+					}
+					const more = await Promise.all( batches.map( ( batch ) => getRows( api, batch ) ) );
+					// Someone searched for something else in the meantime
+					if ( current !== matches ) {
+						return;
+					}
+					rows.push( ...more.flat() );
 				}
-				const more = await Promise.all( batches.map( ( batch ) => getRows( api, batch ) ) );
-				// Someone searched for something else in the meantime
-				if ( current !== matches ) {
-					return;
+			} finally {
+				if ( current === matches ) {
+					box.removeAttribute( 'aria-busy' );
 				}
-				rows.push( ...more.flat() );
 			}
 			const shown = rows.slice( start, start + count );
 			list.start = start + 1;
@@ -299,7 +309,6 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 				'Showing images ' + ( start + 1 ) + ' to ' + ( start + shown.length ) + '.' :
 				'No missing images with this name.';
 			pagers.forEach( fillPager );
-			box.removeAttribute( 'aria-busy' );
 		}
 
 		function find() {
