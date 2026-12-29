@@ -544,6 +544,11 @@ div.cm-editor .cm-selectionBackground {
 	padding: var( --space-lg );
 }
 
+/* Panels below each other */
+.bw-panel + .bw-panel:not( .bw-grid > * ) {
+	margin-top: var( --space-md );
+}
+
 /* The first line starts at the top, the last one ends at the bottom */
 .bw-panel :first-child:is( h2, h3, p, .mw-heading ),
 .bw-tile :first-child:is( h2, h3, p, .mw-heading ) {
