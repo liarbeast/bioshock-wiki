@@ -46,3 +46,118 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		} );
 	}
 } );
+
+/* Lists of articles that need work, for the Community Portal. An empty
+   <div class="bw-worklist" data-category="Article stubs"></div> gets a random
+   pick of the articles in that category, 5 or the number in data-count. With
+   data-show="missing-images" it lists images those articles use but the wiki
+   doesn't have, with a link to upload each one. */
+mw.hook( 'wikipage.content' ).add( function ( $content ) {
+	const lists = $content.find( '.bw-worklist:empty' ).get();
+	if ( !lists.length ) {
+		return;
+	}
+
+	function shuffle( items ) {
+		for ( let i = items.length - 1; i > 0; i-- ) {
+			const j = Math.floor( Math.random() * ( i + 1 ) );
+			[ items[ i ], items[ j ] ] = [ items[ j ], items[ i ] ];
+		}
+		return items;
+	}
+
+	function link( href, text ) {
+		const a = document.createElement( 'a' );
+		a.href = href;
+		a.textContent = text;
+		return a;
+	}
+
+	// The wiki gives at most 500 pages at a time, in alphabetical order. Starting
+	// at a random letter, towards the far end, gives every article a chance.
+	async function articles( api, category ) {
+		const letter = Math.floor( Math.random() * 26 );
+		const query = {
+			action: 'query',
+			formatversion: 2,
+			list: 'categorymembers',
+			cmtitle: 'Category:' + category,
+			cmnamespace: 0,
+			cmprop: 'title',
+			cmlimit: 500
+		};
+		let data = await api.get( query );
+		if ( data.continue ) {
+			data = await api.get( Object.assign( query, {
+				cmstartsortkeyprefix: String.fromCharCode( 65 + letter ),
+				cmdir: letter < 13 ? 'ascending' : 'descending'
+			} ) );
+		}
+		return shuffle( data.query.categorymembers.map( ( page ) => page.title ) );
+	}
+
+	// At most one image per article: [ file, article ]
+	async function missingImages( api, titles, count ) {
+		const used = await api.get( {
+			action: 'query',
+			formatversion: 2,
+			prop: 'images',
+			imlimit: 'max',
+			titles: titles.slice( 0, 2 * count )
+		} );
+		const perArticle = used.query.pages.map( ( page ) => ( {
+			title: page.title,
+			files: shuffle( ( page.images || [] ).map( ( file ) => file.title )
+				.filter( ( file ) => /\.(png|jpe?g|gif|svg|webp)$/i.test( file ) ) )
+		} ) );
+		const files = [ ...new Set( perArticle.flatMap( ( page ) => page.files ) ) ];
+		const missing = new Set();
+		for ( let i = 0; i < files.length; i += 50 ) {
+			const data = await api.get( {
+				action: 'query',
+				formatversion: 2,
+				titles: files.slice( i, i + 50 )
+			} );
+			// "known" files are on Wikimedia Commons
+			data.query.pages.filter( ( page ) => page.missing && !page.known )
+				.forEach( ( page ) => missing.add( page.title ) );
+		}
+		const picked = new Map();
+		shuffle( perArticle ).forEach( ( page ) => {
+			const file = page.files.find( ( name ) => missing.has( name ) && !picked.has( name ) );
+			if ( file ) {
+				picked.set( file, page.title );
+			}
+		} );
+		return [ ...picked ].slice( 0, count );
+	}
+
+	async function fill( api, list ) {
+		const count = Number( list.dataset.count ) || 5;
+		const titles = await articles( api, list.dataset.category );
+		let rows;
+		if ( list.dataset.show === 'missing-images' && titles.length ) {
+			rows = ( await missingImages( api, titles, count ) ).map( ( [ file, article ] ) => {
+				const name = file.slice( file.indexOf( ':' ) + 1 );
+				const upload = link( mw.util.getUrl( 'Special:Upload', { wpDestFile: name } ), name );
+				upload.className = 'new';
+				return [ upload, ' in ', link( mw.util.getUrl( article ), article ) ];
+			} );
+		} else {
+			rows = titles.slice( 0, count ).map( ( title ) => [ link( mw.util.getUrl( title ), title ) ] );
+		}
+		const ul = document.createElement( 'ul' );
+		rows.forEach( ( row ) => {
+			const li = document.createElement( 'li' );
+			li.append( ...row );
+			ul.append( li );
+		} );
+		list.replaceChildren( rows.length ? ul : 'Nothing at the moment.' );
+	}
+
+	// If the wiki doesn't answer, the link to the whole category is still there
+	mw.loader.using( [ 'mediawiki.api', 'mediawiki.util' ] ).then( function () {
+		const api = new mw.Api();
+		lists.forEach( ( list ) => fill( api, list ).catch( ( error ) => mw.log.warn( error ) ) );
+	} );
+} );

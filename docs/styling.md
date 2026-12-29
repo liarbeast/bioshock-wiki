@@ -45,8 +45,9 @@ The wiki is dark only. The dark colours are in the block below `:root`, and ther
 | Warning | `.bw-notice--warning` | `Mbox` with `type=warning` | Spoilers, No license |
 | Navigation box | `.navbox` | `Navheading`, with `Navboxrow` | All navigation boxes, including the radio messages |
 | Map key | `.bw-key` | None | MapKeyBio1, MapKeyBio2 |
-| Panel | `.bw-panel` | None | The homepage, template help, and the basis of cards and map keys |
-| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage |
+| Panel | `.bw-panel` | None | The homepage, the Community Portal, template help, and the basis of cards and map keys |
+| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage and the Community Portal |
+| List of articles that need work | `.bw-worklist` | None, `js/Citizen.js` fills it | The Community Portal |
 | Text with its own line breaks | `.bw-lines` | None | Letters, lyrics and credits |
 | Sound player | `.bw-audio` | None, `js/Citizen.js` makes it | Every sound file in an article |
 
@@ -177,3 +178,15 @@ The boxes with links to related articles, at the end of an article, are modelled
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
 The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.
+
+### Community Portal
+
+`home/Community Portal.wikitext` is `Project:Community Portal`, modelled on Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It shows what needs work, and nothing on it has to be kept up by hand:
+
+- **The lists** are empty `<div class="bw-worklist" data-category="Article stubs"></div>`s. `js/Citizen.js` fills each one with a random pick from that category on every visit, 5 articles or the number in `data-count`. With `data-show="missing-images"` it looks up which images those articles use but the wiki doesn't have, and links each one to the upload form with the name filled in.
+- **The numbers** come from `{{PAGESINCATEGORY:...}}`, so they count talk and user pages too. The lists only show articles.
+- **The categories** fill themselves as well. MediaWiki keeps "Pages with broken file links". The notices `Template:Stub`, `Template:Fact Cleanup`, `Template:Cleanup` and `Template:Under Construction` put an article in the other four, and removing the notice takes it off the list.
+
+To add a list, copy a panel and change its category. Without JavaScript only the links to the full categories show.
+
+`Special:WantedFiles` also lists missing files, with the most used first, but Miraheze only refreshes it now and then, so the page doesn't use it.

@@ -1,0 +1,57 @@
+__NOTOC____NOEDITSECTION__{{SHORTDESC:Where this wiki needs your help}}
+<div class="bw-panel bw-panel--row">
+<div>
+=== Would you kindly help? ===
+This wiki is written by volunteers like you, and anyone can edit it. Below is what needs work now. The lists fill themselves with a different selection on every visit, so choose whatever you like.
+
+New here? [[Special:CreateAccount|Create an account]], read [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Editing how editing works] and try it out in the [[Project:Sandbox|sandbox]]. The [[Project:Manual of Style|Manual of Style]] explains how articles are written.
+</div>
+<div>[[File:Kashmir Restaurant Inside.png|360px|link=|alt=]]</div>
+</div>
+
+<h2 class="bw-divider">Missing images</h2>
+<div class="bw-grid">
+<div class="bw-panel">
+=== Images we need ===
+These images are used in articles, but aren't on the wiki yet.
+<div class="bw-worklist" data-category="Pages with broken file links" data-show="missing-images" data-count="8"></div>
+[[:Category:Pages with broken file links|See all {{PAGESINCATEGORY:Pages with broken file links}} pages with missing files]]
+</div>
+<div class="bw-panel">
+=== How to add one ===
+# Click an image in the list. The upload form opens with the right name filled in. Keep that name, because the articles use it.
+# Choose your picture, such as a screenshot you took in the game. The [[Project:Image Policy|image policy]] says what makes a good one.
+# Say where it comes from and choose a licence. For anything from the games, that is the first one, "BioShock Image".
+# Upload it. It then appears in the articles by itself.
+</div>
+</div>
+
+<h2 class="bw-divider">Articles that need work</h2>
+<div class="bw-grid">
+<div class="bw-panel">
+=== Too short ===
+Add what is missing about the subject.
+<div class="bw-worklist" data-category="Article stubs"></div>
+[[:Category:Article stubs|See all {{PAGESINCATEGORY:Article stubs}}]]
+</div>
+<div class="bw-panel">
+=== Need sources ===
+Add references for what the article says.
+<div class="bw-worklist" data-category="Articles needing citations"></div>
+[[:Category:Articles needing citations|See all {{PAGESINCATEGORY:Articles needing citations}}]]
+</div>
+</div>
+<div class="bw-grid">
+<div class="bw-panel">
+=== Need cleaning up ===
+Improve the text or the layout.
+<div class="bw-worklist" data-category="Articles needing cleanup"></div>
+[[:Category:Articles needing cleanup|See all {{PAGESINCATEGORY:Articles needing cleanup}}]]
+</div>
+<div class="bw-panel">
+=== Unfinished ===
+Help to complete these articles.
+<div class="bw-worklist" data-category="Under Construction"></div>
+[[:Category:Under Construction|See all {{PAGESINCATEGORY:Under Construction}}]]
+</div>
+</div>
