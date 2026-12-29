@@ -183,9 +183,11 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 `home/Community Portal.wikitext` is `Project:Community Portal`, inspired by Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It has an introduction and one panel about missing images, and nothing on it has to be kept up by hand:
 
-- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` compares the images that pages use with the images the wiki has, and shows a random pick of the missing ones. "Show other images" shows another pick.
-- **`Project:Missing images`** (`home/Missing images.wikitext`) lists all of them, with a search field. It uses the same `<div>` with `data-show="all"`, and `data-count` is how many it shows at a time.
+- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` compares the images that pages use with the images the wiki has, and shows a random pick of the missing ones, from one part of the alphabet to keep it fast. "Show other images" shows another pick.
+- **`Project:Missing images`** (`home/Missing images.wikitext`) lists all of them, with a search field. It uses the same `<div>` with `data-show="all"`, and `data-count` is about how many it shows at a time. The full list is kept in the browser for ten minutes, because it takes about a hundred small requests.
 - **The links:** an image links to its own page, which has the old description and a link to the upload form with the name filled in. An article link ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
+
+The wiki's API skips names when it continues a list of used images (`allfileusages`), so `getNames` splits the list into smaller parts instead.
 
 Images in "Category:Template Icons" are left out, because the game icons at the top of articles are hidden. Sounds and videos are left out too. Without JavaScript the lists stay empty.
 

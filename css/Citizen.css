@@ -662,6 +662,7 @@ div.cm-editor .cm-selectionBackground {
 	column-gap: var( --space-lg );
 }
 
+/* A long file name breaks instead of sticking out */
 .bw-missing-images li {
 	break-inside: avoid;
 	overflow-wrap: anywhere;
