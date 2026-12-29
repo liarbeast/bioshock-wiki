@@ -1,0 +1,27 @@
+__NOTOC____NOEDITSECTION__{{SHORTDESC:Where this wiki needs your help}}
+<div class="bw-panel bw-panel--row">
+<div>
+=== Would you kindly help? ===
+This wiki is written by volunteers like you, and anyone can edit it. What it needs most right now is images.
+
+New here? [[Special:CreateAccount|Create an account]], read [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Editing how editing works] and try it out in the [[Project:Sandbox|sandbox]]. The [[Project:Manual of Style|Manual of Style]] explains how articles are written.
+</div>
+<div>[[File:Kashmir Restaurant Inside.png|360px|link=|alt=]]</div>
+</div>
+
+<div class="bw-panel">
+=== Missing images ===
+These images are used in articles, but aren't on the wiki yet. The list shows a random selection.
+<div class="bw-grid">
+<div>
+<div class="bw-missing-images" data-count="8"></div>
+[[Project:Missing images|See all missing images]]
+</div>
+<div>
+# See what the image should show. Click the article to go to its place there, or click the image for its old description, often with the game and the level.
+# Find or make the picture, such as a screenshot in the game. The [[Project:Image Policy|image policy]] says what makes a good one.
+# On the image's page, choose "upload it". The right name is already filled in. Keep that name, because the articles use it.
+# Choose a licence and upload it. For anything from the games, that is one of the three under "2K Games". The image then appears in the articles by itself.
+</div>
+</div>
+</div>

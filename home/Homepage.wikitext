@@ -19,10 +19,10 @@ The ad-free BioShock wiki.
 <div class="bw-panel bw-panel--row">
 <div>
 === We need your help! ===
-This wiki is written by volunteers like you. Would you kindly fix a mistake?
+This wiki is written by volunteers like you. Would you kindly add a missing image or fix a mistake?
 </div>
 <div class="bw-buttons">
-<div>[[Special:CreateAccount|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--action-progressive cdx-button--weight-primary">Create an account</span>]]</div>
-<div>[[Special:Random|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled">Improve a random article</span>]]</div>
+<div>[[Project:Community Portal|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--action-progressive cdx-button--weight-primary">See where to help</span>]]</div>
+<div>[[Special:CreateAccount|<span class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled">Create an account</span>]]</div>
 </div>
 </div>

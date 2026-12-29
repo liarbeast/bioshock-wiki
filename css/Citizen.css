@@ -544,6 +544,11 @@ div.cm-editor .cm-selectionBackground {
 	padding: var( --space-lg );
 }
 
+/* Panels below each other */
+.bw-panel + .bw-panel:not( .bw-grid > * ) {
+	margin-top: var( --space-md );
+}
+
 /* The first line starts at the top, the last one ends at the bottom */
 .bw-panel :first-child:is( h2, h3, p, .mw-heading ),
 .bw-tile :first-child:is( h2, h3, p, .mw-heading ) {
@@ -571,6 +576,16 @@ div.cm-editor .cm-selectionBackground {
 	gap: var( --space-md );
 	align-items: center;
 	justify-content: space-between;
+}
+
+/* A picture shrinks along with the panel */
+.bw-panel--row > * {
+	min-width: 0;
+}
+
+.bw-panel--row img {
+	max-width: 100%;
+	height: auto;
 }
 
 .bw-panel--row > :first-child {
@@ -639,6 +654,36 @@ div.cm-editor .cm-selectionBackground {
 .bw-card__label {
 	font-weight: var( --font-weight-medium );
 	color: var( --color-emphasized );
+}
+
+/* "previous 50 | next 50" at the list of all missing images: buttons that look
+   like the links in MediaWiki's own lists */
+.bw-missing-images__pager button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var( --bw-link );
+	font: inherit;
+	cursor: pointer;
+}
+
+.bw-missing-images__pager button:hover {
+	text-decoration: underline;
+}
+
+.bw-missing-images[ aria-busy ] ol {
+	opacity: 0.5;
+}
+
+/* A long file name breaks instead of sticking out */
+.bw-missing-images li {
+	overflow-wrap: anywhere;
+}
+
+/* The place of a missing image in an article, after a click in that list */
+.bw-missing-image {
+	outline: 2px solid var( --bw-link );
+	outline-offset: 4px;
 }
 
 /* The key below a map: icons with their meaning */

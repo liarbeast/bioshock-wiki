@@ -45,8 +45,9 @@ The wiki is dark only. The dark colours are in the block below `:root`, and ther
 | Warning | `.bw-notice--warning` | `Mbox` with `type=warning` | Spoilers, No license |
 | Navigation box | `.navbox` | `Navheading`, with `Navboxrow` | All navigation boxes, including the radio messages |
 | Map key | `.bw-key` | None | MapKeyBio1, MapKeyBio2 |
-| Panel | `.bw-panel` | None | The homepage, template help, and the basis of cards and map keys |
-| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage |
+| Panel | `.bw-panel` | None | The homepage, the Community Portal, template help, and the basis of cards and map keys |
+| Tile, grid, divider | `.bw-tile`, `.bw-grid`, `.bw-divider` | None | The homepage, and the grid on the Community Portal |
+| List of missing images | `.bw-missing-images` | None, `js/Citizen.js` fills it | The Community Portal and `Project:Missing images` |
 | Text with its own line breaks | `.bw-lines` | None | Letters, lyrics and credits |
 | Sound player | `.bw-audio` | None, `js/Citizen.js` makes it | Every sound file in an article |
 
@@ -177,3 +178,17 @@ The boxes with links to related articles, at the end of an article, are modelled
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 
 The two featured articles are picked at random by `modules/Homepage featured.lua`, with a new pick every day. They come from two different topics out of the six tiles at the top. The module picks from the articles that the overview pages link to, such as "BioShock Characters", so a new article can appear once it is on such a list and in the matching category. The picture and the text come from the article itself, and it needs a wide picture and an introduction. `templates/Homepage featured.wikitext` holds the settings.
+
+### Community Portal
+
+`home/Community Portal.wikitext` is `Project:Community Portal`, inspired by Tolkien Gateway's. The "We need your help!" block on the homepage links to it. It has an introduction and one panel about missing images, and nothing on it has to be kept up by hand:
+
+- **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` compares the images that pages use with the images the wiki has, and shows a random pick of the missing ones, from one part of the alphabet to keep it fast. "Show other images" shows another pick.
+- **`Project:Missing images`** (`home/Missing images.wikitext`) lists all of them, with a search field. It looks like MediaWiki's own lists, such as `Special:WantedPages`: numbered, straight on the page, with "previous 50 | next 50". It uses the same `<div>` with `data-show="all"`, and `data-count` is how many it shows at first. The full list is kept in the browser for ten minutes, because it takes about a hundred small requests.
+- **The links:** an image links to its own page, which has the old description and a link to the upload form with the name filled in. An article link ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
+
+The wiki's API skips names when it continues a list of used images (`allfileusages`), so `getNames` splits the list into smaller parts instead.
+
+Images in "Category:Template Icons" are left out, because the game icons at the top of articles are hidden. Sounds and videos are left out too. Without JavaScript the lists stay empty.
+
+MediaWiki's own list, `Special:WantedFiles`, is not used, because Miraheze only refreshes it now and then: on 28 December 2026 it had 9 results. Most missing images do have a page with their old description, so check for the image itself, not for its page.

@@ -6,7 +6,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 | --- | --- |
 | `css/`, `js/` | The styling and scripts for every page |
 | `templates/` | Templates. `Name.wikitext` is Template:Name and `Name doc.wikitext` is its help page, Template:Name/doc |
-| `home/`, `modules/` | The homepage |
+| `home/`, `modules/` | The homepage and the Community Portal |
 | `articles/` | Articles that were rewritten once. The wiki has the current versions |
 | `pages/` | Sample pages, to see a change before it is live |
 | `docs/` | The guides below |
