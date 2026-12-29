@@ -4,6 +4,9 @@ name: Give the files for the wiki's update button a new version number
 # for hours. It never has an old copy of a new tag, so every change to main gets
 # one: wiki-1, wiki-2 and so on. The button looks for the highest number, so don't
 # delete or move these tags.
+#
+# The tag also holds changes.json, which says what changed in each file. The button
+# uses it for the comments in the page histories. It is not on main itself.
 
 on:
   push:
@@ -23,7 +26,14 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 .github/list-changes.py
       - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add changes.json
+          git commit --quiet -m 'List what changed in each file'
           last=$(git ls-remote --tags origin 'wiki-*' | sed -nE 's|.*refs/tags/wiki-([0-9]+)$|\1|p' | sort -n | tail -1)
           next="wiki-$(( ${last:-0} + 1 ))"
           git tag "$next"
