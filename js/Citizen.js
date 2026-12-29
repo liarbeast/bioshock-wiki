@@ -200,12 +200,28 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 				li.append( page, ' in ', place );
 				ul.append( li );
 			} );
-			list.replaceChildren( images.length ? ul : 'Nothing at the moment.' );
+			list.replaceChildren( images.length ? ul : 'Nothing at the moment.', button );
 		}
 
-		// If the wiki doesn't answer, the link to the whole category is still there
+		// Under the list: another random pick
+		const button = document.createElement( 'button' );
+		button.type = 'button';
+		button.className = 'cdx-button';
+		button.textContent = 'Show other images';
+
 		mw.loader.using( [ 'mediawiki.api', 'mediawiki.util' ] ).then( function () {
-			fill( new mw.Api() ).catch( ( error ) => mw.log.warn( error ) );
+			const api = new mw.Api();
+			function load() {
+				button.disabled = true;
+				fill( api ).catch( ( error ) => {
+					mw.log.warn( error );
+					list.replaceChildren( 'The list could not be loaded. ', button );
+				} ).then( () => {
+					button.disabled = false;
+				} );
+			}
+			button.addEventListener( 'click', load );
+			load();
 		} );
 	} );
 }() );

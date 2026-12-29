@@ -11,7 +11,7 @@ New here? [[Special:CreateAccount|Create an account]], read [https://www.mediawi
 
 <div class="bw-panel">
 === Missing images ===
-These images are used in articles, but aren't on the wiki yet. The list shows a different selection on every visit.
+These images are used in articles, but aren't on the wiki yet. The list shows a random selection.
 <div class="bw-grid">
 <div class="bw-missing-images" data-count="8"></div>
 <div>
@@ -21,5 +21,4 @@ These images are used in articles, but aren't on the wiki yet. The list shows a 
 # Choose a licence and upload it. For anything from the games, that is one of the three under "2K Games". The image then appears in the articles by itself.
 </div>
 </div>
-[[:Category:Pages with broken file links|See all {{PAGESINCATEGORY:Pages with broken file links}} pages with missing files]]
 </div>

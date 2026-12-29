@@ -185,8 +185,8 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 - **The list** is an empty `<div class="bw-missing-images" data-count="8"></div>`. On every visit `js/Citizen.js` picks random articles from "Pages with broken file links", a category that MediaWiki keeps by itself. It looks up which of their images the wiki doesn't have, and links each one to its own page. That has the old description and a link to the upload form with the name filled in.
 - **The article link** ends in `#missing-image=Name.png`. `js/Citizen.js` then scrolls to the place where the image should be and puts an outline around it (`.bw-missing-image`).
-- **The number** comes from `{{PAGESINCATEGORY:...}}`, so it counts talk and user pages too. The list only shows articles.
+- **"Show other images"** below the list loads another random pick.
 
-Without JavaScript only the link to the whole category shows.
+Without JavaScript the list stays empty.
 
 `Special:WantedFiles` is not used, because it leaves out nearly all of these images (9 results on 28 December 2026). Most missing images do have a page with their old description, so check for the image itself, not for its page.
