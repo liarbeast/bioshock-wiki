@@ -189,4 +189,4 @@ The two featured articles are picked at random by `modules/Homepage featured.lua
 
 To add a list, copy a panel and change its category. Without JavaScript only the links to the full categories show.
 
-`Special:WantedFiles` also lists missing files, with the most used first, but Miraheze only refreshes it now and then, so the page doesn't use it.
+`Special:WantedFiles` is not used, because it leaves out nearly all of these images (9 results on 28 December 2026). Most missing images do have a page with their old description, so check for the image itself, not for its page.

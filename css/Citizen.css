@@ -573,6 +573,11 @@ div.cm-editor .cm-selectionBackground {
 	justify-content: space-between;
 }
 
+/* A picture shrinks along with the panel */
+.bw-panel--row > * {
+	min-width: 0;
+}
+
 .bw-panel--row > :first-child {
 	flex: 1 1 20rem;
 }

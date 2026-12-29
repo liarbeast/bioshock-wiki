@@ -116,10 +116,13 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 			const data = await api.get( {
 				action: 'query',
 				formatversion: 2,
+				prop: 'imageinfo',
 				titles: files.slice( i, i + 50 )
 			} );
-			// "known" files are on Wikimedia Commons
-			data.query.pages.filter( ( page ) => page.missing && !page.known )
+			// The page of a missing image often does exist, with the description from
+			// Fandom. The repository is only empty when there is no image, here or
+			// on Wikimedia Commons.
+			data.query.pages.filter( ( page ) => page.imagerepository === '' )
 				.forEach( ( page ) => missing.add( page.title ) );
 		}
 		const picked = new Map();
