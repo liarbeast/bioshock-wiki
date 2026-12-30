@@ -1144,7 +1144,7 @@ li.gallerybox div.thumb {
 	.mw-body::after,
 	.citizen-body-container::before,
 	.citizen-body-container::after {
-		animation: bw-ray-light 24s var( --bw-delay ) ease-in-out infinite, bw-ray-move 24s var( --bw-delay ) linear infinite;
+		animation: bw-ray-light 24s var( --bw-delay ) steps( 16 ) infinite, bw-ray-move 24s var( --bw-delay ) steps( 384 ) infinite;
 	}
 }
 
@@ -1158,7 +1158,7 @@ li.gallerybox div.thumb {
 		.citizen-body-container::before,
 		.citizen-body-container::after {
 			position: fixed;
-			animation: bw-ray-light 24s var( --bw-delay ) ease-in-out infinite, bw-ray-move 24s var( --bw-delay ) linear infinite, bw-ray-scroll linear both;
+			animation: bw-ray-light 24s var( --bw-delay ) steps( 16 ) infinite, bw-ray-move 24s var( --bw-delay ) steps( 384 ) infinite, bw-ray-scroll linear both;
 			animation-timeline: auto, auto, scroll( root );
 			animation-range: normal, normal, 0px 1000px;
 		}
@@ -1172,9 +1172,10 @@ li.gallerybox div.thumb {
 }
 
 /* The light of a ray: the slow fade in and out times four breaths of 4.8 seconds.
-   Every other keyframe is the bottom of a breath. It is written out as plain opacity,
-   and not as two animations that are multiplied, because browsers can then leave it to
-   the graphics card, which keeps it smooth. */
+   0, 20, 40, 60 and 80% are the tops of the breaths and 10, 30, 50 and 70% the bottoms;
+   the keyframes in between make the turns soft. The steps, here and in the movement
+   below, last 0.05 seconds: 20 changes a second look smooth and cost less than changing
+   all the time. Keep the two equal, so that the browser can draw them in one go. */
 @keyframes bw-ray-light {
 	0%,
 	80%,
@@ -1182,9 +1183,29 @@ li.gallerybox div.thumb {
 		opacity: 0;
 	}
 
+	3.333%,
+	76.667% {
+		opacity: calc( 0.1 * var( --bw-ray-breath ) );
+	}
+
+	6.667%,
+	73.333% {
+		opacity: calc( 0.3 * var( --bw-ray-breath ) );
+	}
+
 	10%,
 	70% {
 		opacity: calc( 0.4 * var( --bw-ray-breath ) );
+	}
+
+	13.333%,
+	66.667% {
+		opacity: calc( 0.2 + 0.3 * var( --bw-ray-breath ) );
+	}
+
+	16.667%,
+	63.333% {
+		opacity: calc( 0.6 + 0.1 * var( --bw-ray-breath ) );
 	}
 
 	20%,
@@ -1192,9 +1213,29 @@ li.gallerybox div.thumb {
 		opacity: 0.8;
 	}
 
+	23.333%,
+	56.667% {
+		opacity: calc( 0.6 + 0.25 * var( --bw-ray-breath ) );
+	}
+
+	26.667%,
+	53.333% {
+		opacity: calc( 0.2 + 0.75 * var( --bw-ray-breath ) );
+	}
+
 	30%,
 	50% {
 		opacity: var( --bw-ray-breath );
+	}
+
+	33.333%,
+	46.667% {
+		opacity: calc( 0.25 + 0.75 * var( --bw-ray-breath ) );
+	}
+
+	36.667%,
+	43.333% {
+		opacity: calc( 0.75 + 0.25 * var( --bw-ray-breath ) );
 	}
 
 	40% {
