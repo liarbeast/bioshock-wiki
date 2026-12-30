@@ -114,7 +114,7 @@
 	--bw-header-opacity: 0.8;
 	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 	--bw-header-scrolled: 0.625;
-	--bw-ray: rgba( 158, 230, 247, 0.24 );
+	--bw-ray: rgba( 158, 230, 247, 0.3 );
 	--bw-line-ink: #fff;
 	--bw-hover: rgba( 255, 255, 255, 0.08 );
 	--bw-active: rgba( 255, 255, 255, 0.14 );
@@ -147,7 +147,7 @@
 		--bw-header-opacity: 0.8;
 		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
 		--bw-header-scrolled: 0.625;
-		--bw-ray: rgba( 158, 230, 247, 0.24 );
+		--bw-ray: rgba( 158, 230, 247, 0.3 );
 		--bw-line-ink: #fff;
 		--bw-hover: rgba( 255, 255, 255, 0.08 );
 		--bw-active: rgba( 255, 255, 255, 0.14 );
