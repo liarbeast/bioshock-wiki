@@ -18,7 +18,7 @@
 	/* Colour and strength of the light rays at the top of the page */
 	--bw-ray: rgba( 235, 252, 255, 0.275 );
 	/* How far a ray dims each time it breathes out: 1 is not at all, 0 is completely */
-	--bw-ray-breath: 0.55;
+	--bw-ray-breath: 0.7;
 	/* Film grain: black specks, turned white in dark mode */
 	--bw-grain-image: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.8 0 0 0 -.6'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E" );
 	--bw-grain-opacity: 0.04;
