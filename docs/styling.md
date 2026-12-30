@@ -26,10 +26,10 @@ So change something in the highest layer that fits. For a new gold, change a set
 | `--color-emphasized`, `--color-base`, `--color-subtle` | Strong, normal and quiet text |
 | `--border-color-base` | Lines and borders |
 | `--bw-link`, `--bw-link-hover`, `--bw-link-active` | Links and small accents |
-| `--bw-button` and the lines below it | Main buttons and selected text |
+| `--bw-button` and the lines below it | Buttons and selected text |
 | `--color-warning`, `--background-color-warning-subtle`, `--border-color-warning` | Warnings |
 | `--bw-font-heading`, `--font-family-citizen-base`, `--bw-font-quote` | Fonts |
-| `--bw-scoop`, `--bw-scoop-small` | The size of the scooped corners |
+| `--bw-scoop`, `--bw-scoop-medium`, `--bw-scoop-small` | The size of the scooped corners |
 | `--space-xs` to `--space-lg` | Space. These come from the Citizen skin |
 
 The wiki is dark only. The dark colours are in the block below `:root`, and there are two copies of them: change both.
@@ -112,7 +112,15 @@ Text colours share one tint, `--bw-text-hue`. The lines below it set the lightne
 
 ### Buttons
 
-Main buttons are soft gold with dark text, and secondary buttons are outlined. Their corners are the Citizen skin's own. The colours are the `--bw-button` lines at the top of `Citizen.css`. The outline is dark in light mode, because gold is too faint on a light background.
+There are three kinds, all with the small curved-in corners of the popups:
+
+- **Primary**: soft gold with dark text, and a thin line just inside the edge.
+- **Secondary**: a gold outline.
+- **Tertiary**: gold text in a thin grey outline. Only in pages and dialogs; the skin's menus, tabs and table of contents use the same kind of button and stay plain.
+
+The colours and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
+
+Small buttons, buttons that are only an icon, and buttons joined to a field or to each other keep the skin's own shape. The list of these exceptions is in `Citizen.css` in two places that must stay the same: "All buttons with a text" and "Scooped corners".
 
 ### Image viewer
 

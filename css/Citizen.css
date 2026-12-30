@@ -32,6 +32,12 @@
 	--bw-button-active: #c4a276;
 	--bw-button-text: #071417;
 	--bw-button-outline: var( --color-emphasized );
+	/* Outline of tertiary buttons, normal and pointed at */
+	--bw-button-quiet-outline: color-mix( in srgb, var( --bw-line-ink ) 18%, var( --color-surface-0 ) );
+	--bw-button-quiet-outline-hover: color-mix( in srgb, var( --bw-line-ink ) 28%, var( --color-surface-0 ) );
+	/* Space beside the text, normal and large buttons */
+	--bw-button-padding: 17px;
+	--bw-button-padding-large: 23px;
 
 	/* Links and small accents: dark gold here, because the button gold is too faint
 	   on a light background. Dark mode uses the button gold. */
@@ -54,10 +60,12 @@
 	--bw-active: rgba( 0, 0, 0, 0.12 );
 
 	/* Popups: solid instead of see-through. They have small curved-in
-	   corners: the second size is for lists under a field and help bubbles. */
+	   corners: the second size is for large buttons, the third for other buttons, lists
+	   under a field and help bubbles. */
 	--opacity-glass: 1 !important;
 	--backdrop-filter-frosted-glass: none !important;
 	--bw-scoop: 10px;
+	--bw-scoop-medium: 8px;
 	--bw-scoop-small: 6px;
 	--bw-line-ink: #000;
 
@@ -339,12 +347,85 @@ div.cm-editor .cm-selectionBackground {
 	--border-color-progressive: var( --bw-button-outline );
 	--border-color-progressive--hover: var( --bw-button-outline );
 	--border-color-progressive--active: var( --bw-button-outline );
+	--bw-line-color: var( --bw-button-outline );
+}
+
+.cdx-button--action-destructive:not( .cdx-button--weight-primary, .cdx-button--weight-quiet ) {
+	--bw-line-color: var( --border-color-destructive );
+}
+
+.cdx-button:disabled:not( .cdx-button--weight-quiet ) {
+	--bw-line-color: transparent !important;
 }
 
 /* Icons and text buttons without their own background */
 .cdx-button--weight-quiet {
 	--background-color-interactive-subtle--hover: var( --bw-hover );
 	--background-color-interactive-subtle--active: var( --bw-active );
+}
+
+/* Tertiary buttons: gold text in a thin, quiet outline. Only in pages and dialogs,
+   because the skin's menus, tabs and table of contents are made of the same buttons.
+   The skin gives them a see-through border, so that is the setting to change. */
+:is( .mw-body-content, .cdx-dialog ) .cdx-button--weight-quiet:where( :not( .cdx-button--icon-only, .cdx-button--size-small ) ) {
+	--color-base: var( --bw-link );
+	--color-base--hover: var( --bw-link );
+	--color-neutral: var( --bw-link );
+	--border-color-transparent: var( --bw-button-quiet-outline );
+	--bw-line-color: var( --bw-button-quiet-outline );
+}
+
+:is( .mw-body-content, .cdx-dialog ) .cdx-button--weight-quiet:where( :not( .cdx-button--icon-only, .cdx-button--size-small ) ):hover {
+	--border-color-transparent: var( --bw-button-quiet-outline-hover );
+	--bw-line-color: var( --bw-button-quiet-outline-hover );
+}
+
+/* All buttons with a text: small curved-in corners and room beside the text. The
+   corners themselves are drawn by "Scooped corners" further down, which has the same
+   two selectors: change both. Left alone are buttons that are only an icon, small
+   ones, ones joined to a field or to each other, and the skin's own menus and tabs. */
+.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
+.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
+	--bw-corner-size: var( --bw-scoop-small );
+	padding-inline: var( --bw-button-padding );
+}
+
+.skin-citizen .cdx-button--size-large:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ) {
+	--bw-corner-size: var( --bw-scoop-medium );
+	padding-inline: var( --bw-button-padding-large );
+}
+
+/* The thin line inside filled buttons: four straight pieces and four curves, 3px
+   from the edge, in a softer version of the text colour. It is a background,
+   because some of these buttons are input fields, which can't have a ::before. */
+.cdx-button--weight-primary:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-button-group * ) ),
+.oo-ui-flaggedElement-primary.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-buttonGroupWidget * ) ) > .oo-ui-buttonElement-button {
+	--bw-line-color: transparent;
+	--bw-inner-ink: color-mix( in srgb, currentColor 50%, transparent );
+	--bw-inner-end: calc( var( --bw-corner ) + 3px );
+	--bw-inner-curve: transparent calc( var( --bw-inner-end ) - 0.25px ), var( --bw-inner-ink ) calc( var( --bw-inner-end ) + 0.25px ) calc( var( --bw-inner-end ) + 0.75px ), transparent calc( var( --bw-inner-end ) + 1.25px );
+	--bw-inner-line:
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		radial-gradient( circle at -3px -3px, var( --bw-inner-curve ) ),
+		radial-gradient( circle at calc( 100% + 3px ) -3px, var( --bw-inner-curve ) ),
+		radial-gradient( circle at -3px calc( 100% + 3px ), var( --bw-inner-curve ) ),
+		radial-gradient( circle at calc( 100% + 3px ) calc( 100% + 3px ), var( --bw-inner-curve ) );
+	background-image: var( --bw-inner-line );
+	background-origin: border-box;
+	background-repeat: no-repeat;
+	background-position: 50% 3px, 50% calc( 100% - 3px ), 3px 50%, calc( 100% - 3px ) 50%, 3px 3px, calc( 100% - 3px ) 3px, 3px calc( 100% - 3px ), calc( 100% - 3px ) calc( 100% - 3px );
+	background-size:
+		calc( 100% - 2 * var( --bw-inner-end ) ) 1px,
+		calc( 100% - 2 * var( --bw-inner-end ) ) 1px,
+		1px calc( 100% - 2 * var( --bw-inner-end ) ),
+		1px calc( 100% - 2 * var( --bw-inner-end ) ),
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner );
 }
 
 /* Image viewer, opened by clicking a picture. While the bar at the bottom is closed,
@@ -357,6 +438,10 @@ div.cm-editor .cm-selectionBackground {
 	--background-color-button-quiet--hover: var( --bw-hover );
 	--background-color-button-quiet--active: var( --bw-active );
 	border-color: var( --bw-button-outline ) !important;
+	--bw-line-color: var( --bw-button-outline );
+	--bw-inner-line: initial;
+	background-position: 0 0;
+	background-size: auto;
 }
 
 .mw-mmv-post-image:not( .mw-mmv-untruncated ) .mw-mmv-title {
@@ -955,8 +1040,10 @@ li.gallerybox div.thumb {
 .navbox,
 .bw-notice,
 .bw-panel,
-.bw-tile {
-	--bw-corner: var( --bw-scoop );
+.bw-tile,
+.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
+.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
+	--bw-corner: var( --bw-corner-size, var( --bw-scoop ) );
 	border-radius: var( --bw-corner );
 	corner-shape: scoop;
 
@@ -974,18 +1061,14 @@ li.gallerybox div.thumb {
 				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
-			background-image: var( --bw-corner-lines );
+			background-image: var( --bw-inner-line, var( --bw-corner-lines ) );
 			background-origin: border-box;
-			-webkit-mask:
-				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
 			mask:
-				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 0 / 51% 51% no-repeat,
-				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 0 / 51% 51% no-repeat,
-				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 0 100% / 51% 51% no-repeat,
-				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ) 100% 100% / 51% 51% no-repeat;
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) );
+			mask-composite: intersect;
 		}
 	}
 }
