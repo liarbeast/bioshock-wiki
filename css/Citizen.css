@@ -1076,8 +1076,7 @@ li.gallerybox div.thumb {
 
 /* Light seen from under water: four soft rays, two on each side, that fall
    from the top of the page and scroll away with it. Each ray fades in and out and turns and drifts a
-   little by itself, in small steps to save the visitor's battery. Two or three show at
-   any time. While a ray shows, it also breathes: it dims and brightens every 4.8 seconds,
+   little by itself. Two or three show at any time. While a ray shows, it also breathes: it dims and brightens every 4.8 seconds,
    on top of the slow fade. The rays breathe one after the other, not together.
    Visitors who prefer reduced motion see all four, fainter and standing still. */
 .citizen-page-container::after,
@@ -1090,9 +1089,7 @@ li.gallerybox div.thumb {
 	top: -20px;
 	height: 800px;
 	background: conic-gradient( at 50% -325px, transparent 171deg, color-mix( in srgb, var( --bw-ray ) 35%, transparent ) 175.5deg, var( --bw-ray ) 180deg, color-mix( in srgb, var( --bw-ray ) 35%, transparent ) 184.5deg, transparent 189deg );
-	--bw-fade: 0.5;
-	--bw-breath: 1;
-	opacity: calc( var( --bw-fade ) * var( --bw-breath ) );
+	opacity: 0.5;
 	-webkit-mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.6 ) 15%, rgba( 0, 0, 0, 0.3 ) 35%, rgba( 0, 0, 0, 0.1 ) 65%, transparent );
 	mask-image: linear-gradient( #000, rgba( 0, 0, 0, 0.6 ) 15%, rgba( 0, 0, 0, 0.3 ) 35%, rgba( 0, 0, 0, 0.1 ) 65%, transparent );
 	transform: rotate( var( --bw-tilt ) );
@@ -1147,7 +1144,7 @@ li.gallerybox div.thumb {
 	.mw-body::after,
 	.citizen-body-container::before,
 	.citizen-body-container::after {
-		animation: bw-ray 24s var( --bw-delay ) steps( 50 ) infinite, bw-ray-breath 4.8s var( --bw-delay ) steps( 5 ) infinite;
+		animation: bw-ray-light 24s var( --bw-delay ) steps( 16 ) infinite, bw-ray-move 24s var( --bw-delay ) steps( 384 ) infinite;
 	}
 }
 
@@ -1161,7 +1158,7 @@ li.gallerybox div.thumb {
 		.citizen-body-container::before,
 		.citizen-body-container::after {
 			position: fixed;
-			animation: bw-ray 24s var( --bw-delay ) steps( 50 ) infinite, bw-ray-breath 4.8s var( --bw-delay ) steps( 5 ) infinite, bw-ray-scroll linear both;
+			animation: bw-ray-light 24s var( --bw-delay ) steps( 16 ) infinite, bw-ray-move 24s var( --bw-delay ) steps( 384 ) infinite, bw-ray-scroll linear both;
 			animation-timeline: auto, auto, scroll( root );
 			animation-range: normal, normal, 0px 1000px;
 		}
@@ -1174,76 +1171,90 @@ li.gallerybox div.thumb {
 	}
 }
 
-/* How far a ray turns (--bw-turn) and moves (--bw-drift) to each side. The steps
-   here and in the breath all take 0.12 seconds, so that the browser draws both, for
-   all rays, in one go. Keep them equal: otherwise it has to draw far more often. */
-@keyframes bw-ray {
+/* The light of a ray: the slow fade in and out times four breaths of 4.8 seconds.
+   0, 20, 40, 60 and 80% are the tops of the breaths and 10, 30, 50 and 70% the bottoms;
+   the keyframes in between make the turns soft. The steps, here and in the movement
+   below, last 0.05 seconds: 20 changes a second look smooth and cost less than changing
+   all the time. Keep the two equal, so that the browser can draw them in one go. */
+@keyframes bw-ray-light {
+	0%,
+	80%,
+	100% {
+		opacity: 0;
+	}
+
+	3.333%,
+	76.667% {
+		opacity: calc( 0.1 * var( --bw-ray-breath ) );
+	}
+
+	6.667%,
+	73.333% {
+		opacity: calc( 0.3 * var( --bw-ray-breath ) );
+	}
+
+	10%,
+	70% {
+		opacity: calc( 0.4 * var( --bw-ray-breath ) );
+	}
+
+	13.333%,
+	66.667% {
+		opacity: calc( 0.2 + 0.3 * var( --bw-ray-breath ) );
+	}
+
+	16.667%,
+	63.333% {
+		opacity: calc( 0.6 + 0.1 * var( --bw-ray-breath ) );
+	}
+
+	20%,
+	60% {
+		opacity: 0.8;
+	}
+
+	23.333%,
+	56.667% {
+		opacity: calc( 0.6 + 0.25 * var( --bw-ray-breath ) );
+	}
+
+	26.667%,
+	53.333% {
+		opacity: calc( 0.2 + 0.75 * var( --bw-ray-breath ) );
+	}
+
+	30%,
+	50% {
+		opacity: var( --bw-ray-breath );
+	}
+
+	33.333%,
+	46.667% {
+		opacity: calc( 0.25 + 0.75 * var( --bw-ray-breath ) );
+	}
+
+	36.667%,
+	43.333% {
+		opacity: calc( 0.75 + 0.25 * var( --bw-ray-breath ) );
+	}
+
+	40% {
+		opacity: 1;
+	}
+}
+
+/* How far a ray turns (--bw-turn) and moves (--bw-drift) to each side while it shows */
+@keyframes bw-ray-move {
 	0% {
-		--bw-fade: 0;
 		rotate: calc( -1 * var( --bw-turn ) );
 		translate: calc( -1 * var( --bw-drift ) );
 	}
 
-	25% {
-		animation-timing-function: steps( 60 );
-		--bw-fade: 1;
-		rotate: calc( -0.375 * var( --bw-turn ) );
-		translate: calc( -0.375 * var( --bw-drift ) );
-	}
-
-	55% {
-		--bw-fade: 1;
-		rotate: calc( 0.375 * var( --bw-turn ) );
-		translate: calc( 0.375 * var( --bw-drift ) );
-	}
-
 	80%,
 	100% {
-		--bw-fade: 0;
 		rotate: var( --bw-turn );
 		translate: var( --bw-drift );
 	}
-}
-
-/* One breath. The ray's opacity is the slow fade times the breath; the steps in
-   between make the turns soft. */
-@keyframes bw-ray-breath {
-	0%,
-	100% {
-		--bw-breath: 1;
-	}
-
-	12.5%,
-	87.5% {
-		--bw-breath: calc( 0.85 + 0.15 * var( --bw-ray-breath ) );
-	}
-
-	25%,
-	75% {
-		--bw-breath: calc( 0.5 + 0.5 * var( --bw-ray-breath ) );
-	}
-
-	37.5%,
-	62.5% {
-		--bw-breath: calc( 0.15 + 0.85 * var( --bw-ray-breath ) );
-	}
-
-	50% {
-		--bw-breath: var( --bw-ray-breath );
-	}
-}
-
-/* Tells the browser that these two are numbers, which it needs to animate them */
-@property --bw-fade {
-	syntax: '<number>';
-	inherits: false;
-	initial-value: 0;
-}
-
-@property --bw-breath {
-	syntax: '<number>';
-	inherits: false;
-	initial-value: 1;
 }
 
 /* Film grain: a fine, still noise over the header image, under the text. It
