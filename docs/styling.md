@@ -118,7 +118,9 @@ There are three kinds, all with the small curved-in corners of the popups:
 - **Secondary**: a gold outline.
 - **Tertiary**: gold text in a thin grey outline. Only in pages and dialogs; the skin's menus, tabs and table of contents use the same kind of button and stay plain.
 
-The colours and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
+The colours, the height and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
+
+The two edit buttons at the top of a page form one shape, with curved-in corners only on the outside. Other boxes can be joined the same way: `--bw-corner-left: 0px` or `--bw-corner-right: 0px` makes that side straight.
 
 Small buttons, buttons that are only an icon, and buttons joined to a field or to each other keep the skin's own shape. The list of these exceptions is in `Citizen.css` in two places that must stay the same: "All buttons with a text" and "Scooped corners".
 

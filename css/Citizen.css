@@ -35,8 +35,10 @@
 	/* Outline of tertiary buttons, normal and pointed at */
 	--bw-button-quiet-outline: color-mix( in srgb, var( --bw-line-ink ) 18%, var( --color-surface-0 ) );
 	--bw-button-quiet-outline-hover: color-mix( in srgb, var( --bw-line-ink ) 28%, var( --color-surface-0 ) );
-	/* Space beside the text, normal and large buttons */
-	--bw-button-padding: 17px;
+	/* Height, and space beside the text, of normal and large buttons */
+	--bw-button-height: 36px;
+	--bw-button-height-large: 44px;
+	--bw-button-padding: 19px;
 	--bw-button-padding-large: 23px;
 
 	/* Links and small accents: dark gold here, because the button gold is too faint
@@ -387,11 +389,25 @@ div.cm-editor .cm-selectionBackground {
 .skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-corner-size: var( --bw-scoop-small );
+	min-height: var( --bw-button-height );
 	padding-inline: var( --bw-button-padding );
+}
+
+.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
+	padding-block: calc( ( var( --bw-button-height ) - 2px - 1.42857143em ) / 2 );
+}
+
+/* The skin rounds the buttons at the top of a page itself */
+@supports ( corner-shape: scoop ) {
+	:is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary,
+	.citizen-page-actions__tabs > .mw-portlet li > .cdx-button--weight-primary {
+		border-radius: var( --bw-left ) var( --bw-right ) var( --bw-right ) var( --bw-left );
+	}
 }
 
 .skin-citizen .cdx-button--size-large:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ) {
 	--bw-corner-size: var( --bw-scoop-medium );
+	min-height: var( --bw-button-height-large );
 	padding-inline: var( --bw-button-padding-large );
 }
 
@@ -424,6 +440,44 @@ div.cm-editor .cm-selectionBackground {
 		1px calc( 100% - 2 * var( --bw-inner-end ) ),
 		var( --bw-corner ) var( --bw-corner ),
 		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner );
+}
+
+/* "Edit" and "edit source" stand side by side at the top of a page: one shape in two
+   halves. Where they meet, the corners are straight and one thin line divides them. */
+:is( #ca-edit, #ca-ve-edit ):has( + :is( #ca-edit, #ca-ve-edit ) ) > .cdx-button--weight-primary {
+	--bw-corner-right: 0px;
+	--bw-inner-line:
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		radial-gradient( circle at -3px -3px, var( --bw-inner-curve ) ),
+		radial-gradient( circle at -3px calc( 100% + 3px ), var( --bw-inner-curve ) );
+	background-position: 100% 3px, 100% calc( 100% - 3px ), 3px 50%, 3px 3px, 3px calc( 100% - 3px );
+	background-size:
+		calc( 100% - var( --bw-inner-end ) ) 1px,
+		calc( 100% - var( --bw-inner-end ) ) 1px,
+		1px calc( 100% - 2 * var( --bw-inner-end ) ),
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-corner ) var( --bw-corner );
+}
+
+:is( #ca-edit, #ca-ve-edit ) + :is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary {
+	--bw-corner-left: 0px;
+	--bw-inner-line:
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
+		radial-gradient( circle at calc( 100% + 3px ) -3px, var( --bw-inner-curve ) ),
+		radial-gradient( circle at calc( 100% + 3px ) calc( 100% + 3px ), var( --bw-inner-curve ) );
+	background-position: 0 3px, 0 calc( 100% - 3px ), 0 50%, calc( 100% - 3px ) 50%, calc( 100% - 3px ) 3px, calc( 100% - 3px ) calc( 100% - 3px );
+	background-size:
+		calc( 100% - var( --bw-inner-end ) ) 1px,
+		calc( 100% - var( --bw-inner-end ) ) 1px,
+		1px calc( 100% - 8px ),
+		1px calc( 100% - 2 * var( --bw-inner-end ) ),
 		var( --bw-corner ) var( --bw-corner ),
 		var( --bw-corner ) var( --bw-corner );
 }
@@ -1025,7 +1079,8 @@ li.gallerybox div.thumb {
    else the same corners, add it to this list. The sizes are --bw-scoop and
    --bw-scoop-small, at the top of this file. Settings for one element:
    --bw-line-background is its background and --bw-line-color its border colour,
-   if they differ from the popups'. */
+   if they differ from the popups'. --bw-corner-left and --bw-corner-right at 0px
+   make that side straight, for boxes that are joined to another. */
 .citizen-menu__card,
 .citizen-command-palette,
 .citizen-share-dialog,
@@ -1044,7 +1099,9 @@ li.gallerybox div.thumb {
 .skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-corner: var( --bw-corner-size, var( --bw-scoop ) );
-	border-radius: var( --bw-corner );
+	--bw-left: var( --bw-corner-left, var( --bw-corner ) );
+	--bw-right: var( --bw-corner-right, var( --bw-corner ) );
+	border-radius: var( --bw-left ) var( --bw-right ) var( --bw-right ) var( --bw-left );
 	corner-shape: scoop;
 
 	/* Browsers without corner-shape: cut the corners out with a mask instead,
@@ -1064,10 +1121,10 @@ li.gallerybox div.thumb {
 			background-image: var( --bw-inner-line, var( --bw-corner-lines ) );
 			background-origin: border-box;
 			mask:
-				radial-gradient( circle at 0 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
-				radial-gradient( circle at 100% 0, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
-				radial-gradient( circle at 0 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) ),
-				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-corner ) - 0.5px ), #000 var( --bw-corner ) );
+				radial-gradient( circle at 0 0, transparent calc( var( --bw-left ) - 0.5px ), #000 var( --bw-left ) ),
+				radial-gradient( circle at 100% 0, transparent calc( var( --bw-right ) - 0.5px ), #000 var( --bw-right ) ),
+				radial-gradient( circle at 0 100%, transparent calc( var( --bw-left ) - 0.5px ), #000 var( --bw-left ) ),
+				radial-gradient( circle at 100% 100%, transparent calc( var( --bw-right ) - 0.5px ), #000 var( --bw-right ) );
 			mask-composite: intersect;
 		}
 	}
