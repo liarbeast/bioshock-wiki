@@ -530,67 +530,127 @@ div.cm-editor .cm-selectionBackground {
 .skin-citizen .mwe-popups {
 	/* The skin builds the preview, and the fade at the end of the text, from this colour */
 	--color-surface-1: var( --color-surface-0 );
-	background: none;
-	box-shadow: none;
 }
 
-/* The box itself. The extension cuts an arrow and square corners out of it, which
-   has to go for the scooped corners. */
-.skin-citizen .mwe-popups .mwe-popups-container {
-	--pointer-height: 0px;
-	position: relative;
-	overflow: hidden;
-	margin-inline: -1px;
-	border: 1px solid var( --border-color-base );
-	clip-path: none;
-}
+/* The outline of a preview: scooped corners, and an arrow that points at the link.
+   Previews don't use the shared rule under "Scooped corners", because that would
+   cut off the arrow. As in the extension's own design, box and arrow are cut out in
+   one piece, so a picture at the top runs on into the arrow.
+   The same outline is used twice: for the preview itself, in the colour of the
+   border, and 1px smaller for the box inside it. What is left is the border.
+   The arrow is 12px high, and its sides are parts of a circle of 14px. They run on
+   for 2px inside the box, which is the ::before.
+   Browsers that don't know shape() show the extension's own box and arrow. */
+@supports ( clip-path: shape( from 0 0, arc to 1px 1px of 1px ccw ) ) {
+	.skin-citizen .mwe-popups,
+	.skin-citizen .mwe-popups .mwe-popups-container {
+		--bw-left: var( --bw-inset );
+		--bw-right: calc( 100% - var( --bw-inset ) );
+		--bw-top: calc( var( --bw-above ) + var( --bw-inset ) );
+		--bw-bottom: calc( 100% - var( --bw-below ) - var( --bw-inset ) );
+		--bw-corner-start: calc( var( --bw-scoop ) + var( --bw-inset ) );
+		/* Clockwise from the top left. The second and third arc are the arrow. */
+		clip-path: shape(
+			from var( --bw-corner-start ) var( --bw-top ),
+			hline to calc( var( --bw-arrow ) - var( --bw-arrow-half ) ),
+			arc to var( --bw-arrow ) calc( var( --bw-above ) - var( --bw-arrow-tip ) ) of var( --bw-arrow-curve ) ccw,
+			arc to calc( var( --bw-arrow ) + var( --bw-arrow-half ) ) var( --bw-top ) of var( --bw-arrow-curve ) ccw,
+			hline to calc( 100% - var( --bw-corner-start ) ),
+			arc to var( --bw-right ) calc( var( --bw-above ) + var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ),
+			arc to calc( 100% - var( --bw-corner-start ) ) var( --bw-bottom ) of var( --bw-corner-start ) ccw,
+			hline to var( --bw-corner-start ),
+			arc to var( --bw-left ) calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to calc( var( --bw-above ) + var( --bw-corner-start ) ),
+			arc to var( --bw-corner-start ) var( --bw-top ) of var( --bw-corner-start ) ccw,
+			close
+		);
+	}
 
-/* The arrow that points at the link: 36px wide, 14px outside the box and 4px
-   inside it, so that its sides cross the border. They curve inwards like the
-   corners of the box. It has two layers: ::before is the line, and ::after is the
-   same shape 1px smaller in the box's colour, which also hides the border behind
-   it. It isn't part of the box, because the scooped corners cut off everything
-   outside. The extension points 26px from the side of the box and leaves 8px for
-   the arrow. The margins add 6px of height, and move the box 10px sideways so that
-   the arrow stays clear of the scooped corner and still points at the same spot. */
-.skin-citizen .mwe-popups {
-	margin: 6px 0 6px -10px;
-}
+	/* The extension points 26px from the side of the box and leaves 8px for the
+	   arrow. The margins add 4px of height, and move the box 10px sideways so that
+	   the arrow stays clear of the scooped corner and still points at the same spot. */
+	.skin-citizen .mwe-popups {
+		--bw-arrow: 36px;
+		--bw-arrow-half: 6.79px;
+		--bw-arrow-tip: 12px;
+		--bw-arrow-curve: 14px;
+		--bw-inset: 0px;
+		/* Room for the arrow inside the element that is cut out */
+		--bw-above: 0px;
+		--bw-below: 0px;
+		margin: 4px 0 4px -10px;
+		border-radius: 0;
+		box-shadow: none;
+		background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
+	}
 
-:root .skin-citizen .mwe-popups.mwe-popups::before,
-:root .skin-citizen .mwe-popups.mwe-popups::after {
-	content: '';
-	display: block;
-	position: absolute;
-	z-index: 1;
-	inset: -14px auto auto 18px;
-	width: 36px;
-	height: 18px;
-	border: 0;
-	background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
-	clip-path: path( 'M0 18A18 18 0 0 0 18 0A18 18 0 0 0 36 18Z' );
-}
+	.skin-citizen .mwe-popups .mwe-popups-container {
+		--pointer-height: 12px;
+		--bw-arrow-half: 6.52px;
+		--bw-arrow-tip: 6.61px;
+		--bw-arrow-curve: 15px;
+		--bw-inset: 1px;
+		--bw-above: 12px;
+	}
 
-:root .skin-citizen .mwe-popups.mwe-popups::after {
-	background: var( --color-surface-0 );
-	clip-path: path( 'M6.1 18A19 19 0 0 0 18 6.1A19 19 0 0 0 29.9 18Z' );
-}
+	:root .skin-citizen .mwe-popups.mwe-popups::before {
+		content: '';
+		display: block;
+		position: absolute;
+		z-index: 1;
+		inset: -12px auto auto 22px;
+		width: 28px;
+		height: 14px;
+		border: 0;
+		background: inherit;
+		clip-path: path( evenodd, 'M0 14A14 14 0 0 0 14 0A14 14 0 0 0 28 14ZM5.39 14A15 15 0 0 0 14 5.39A15 15 0 0 0 22.61 14Z' );
+	}
 
-/* Preview above the link: the arrow is at the bottom and points down */
-:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before,
-:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::after {
-	inset-block: auto -14px;
-	transform: scaleY( -1 );
-}
+	/* The extension's own minimum is for its lower arrow, and leaves a strip at the bottom */
+	:root .skin-citizen .mwe-popups.mwe-popups {
+		min-height: 0;
+	}
 
-/* Preview to the left of the link */
-.skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y ) {
-	margin-left: 10px;
-}
+	/* Preview to the left of the link */
+	.skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y ) {
+		--bw-arrow: calc( 100% - 36px );
+		margin-left: 10px;
+	}
 
-:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before,
-:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::after {
-	inset-inline: auto 18px;
+	:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before {
+		inset-inline: auto 22px;
+	}
+
+	/* Preview above the link: the same outline, with the arrow at the bottom */
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ),
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ) .mwe-popups-container {
+		clip-path: shape(
+			from var( --bw-corner-start ) var( --bw-top ),
+			hline to calc( 100% - var( --bw-corner-start ) ),
+			arc to var( --bw-right ) var( --bw-corner-start ) of var( --bw-corner-start ) ccw,
+			vline to calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ),
+			arc to calc( 100% - var( --bw-corner-start ) ) var( --bw-bottom ) of var( --bw-corner-start ) ccw,
+			hline to calc( var( --bw-arrow ) + var( --bw-arrow-half ) ),
+			arc to var( --bw-arrow ) calc( 100% - var( --bw-below ) + var( --bw-arrow-tip ) ) of var( --bw-arrow-curve ) ccw,
+			arc to calc( var( --bw-arrow ) - var( --bw-arrow-half ) ) var( --bw-bottom ) of var( --bw-arrow-curve ) ccw,
+			hline to var( --bw-corner-start ),
+			arc to var( --bw-left ) calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to var( --bw-corner-start ),
+			arc to var( --bw-corner-start ) var( --bw-top ) of var( --bw-corner-start ) ccw,
+			close
+		);
+	}
+
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ) .mwe-popups-container {
+		--bw-above: 0px;
+		--bw-below: 12px;
+	}
+
+	:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before {
+		inset-block: auto -12px;
+		transform: scaleY( -1 );
+	}
 }
 
 /* See-through pictures get a dark background instead of light grey */
@@ -1154,7 +1214,6 @@ li.gallerybox div.thumb {
 .cdx-menu,
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup,
-.skin-citizen .mwe-popups .mwe-popups-container,
 .portable-infobox,
 .navbox,
 .bw-notice,
@@ -1204,7 +1263,6 @@ li.gallerybox div.thumb {
 	}
 
 	.bw-tile::after,
-	.mwe-popups-container::after,
 	.portable-infobox::after {
 		content: '';
 		position: absolute;
