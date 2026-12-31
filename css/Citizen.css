@@ -549,11 +549,12 @@ div.cm-editor .cm-selectionBackground {
    curve inwards like the corners of the box. It has two layers: ::before is the
    line, and ::after is the same shape 1px smaller in the box's colour, which also
    covers the border below it. It sits outside the box, because the scooped
-   corners cut off everything there. The extension places the preview so that the
-   link is 26px from the side of the box, and leaves 8px for the arrow; the margin
-   adds the other 6px. */
+   corners cut off everything there. The extension points 26px from the side of
+   the box and leaves 8px for the arrow. The margins add 6px of height, and move
+   the box 10px sideways so that the arrow stays clear of the scooped corner and
+   still points at the same spot. */
 .skin-citizen .mwe-popups {
-	margin-block: 6px;
+	margin: 6px 0 6px -10px;
 }
 
 :root .skin-citizen .mwe-popups.mwe-popups::before,
@@ -562,7 +563,7 @@ div.cm-editor .cm-selectionBackground {
 	display: block;
 	position: absolute;
 	z-index: 1;
-	inset: -14px auto auto 12px;
+	inset: -14px auto auto 22px;
 	width: 28px;
 	height: 15px;
 	border: 0;
@@ -583,9 +584,13 @@ div.cm-editor .cm-selectionBackground {
 }
 
 /* Preview to the left of the link */
+.skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y ) {
+	margin-left: 10px;
+}
+
 :root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before,
 :root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::after {
-	inset-inline: auto 12px;
+	inset-inline: auto 22px;
 }
 
 /* See-through pictures get a dark background instead of light grey */
