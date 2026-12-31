@@ -187,7 +187,7 @@ The boxes with links to related articles, at the end of an article, are modelled
 `home/Homepage.wikitext` is modelled on Tolkien Gateway's homepage. It is made of building blocks from `Citizen.css` that work on any page:
 
 - `.bw-panel`: a block with the infobox's colour, border and corners. `.bw-panel--row` puts text on the left and buttons (`.bw-buttons`) on the right.
-- `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text.
+- `.bw-tile`: a link on top of a picture. `.bw-tile--large` is the version for articles, with a title and text. It shows no page preview on hover, because the tile already has a picture and text; `js/Citizen.js` takes care of that.
 - `.bw-grid`: equal columns that wrap on small screens, narrower with `.bw-grid--small`.
 - `.bw-divider`: a centred title between the same stepped lines as in infoboxes.
 

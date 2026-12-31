@@ -47,6 +47,13 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	}
 } );
 
+/* Featured articles on the homepage. They already show a picture and the first
+   lines, so they need no page preview (Popups extension). Popups skips links
+   without a title, and has no setting to leave out a part of a page. */
+mw.hook( 'wikipage.content' ).add( function ( $content ) {
+	$content.find( '.bw-tile--large a[title]' ).removeAttr( 'title' );
+} );
+
 /* Missing images, for the list on the Community Portal. MediaWiki shows the name
    or the caption of an image that isn't on the wiki, as a red link. */
 ( function () {
