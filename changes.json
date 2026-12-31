@@ -1,0 +1,804 @@
+{
+	"css/Citizen.css": [
+		{
+			"text": "Let the arrow of page previews flow into the border",
+			"before": "bfe59943a899bf1b"
+		},
+		{
+			"text": "Give page previews the look of the other popups, and fix empty ones",
+			"before": "00410e41c6206e61"
+		},
+		{
+			"text": "Make every page dark, whatever theme a device or browser asks for",
+			"before": "dd094370047dfe7c"
+		},
+		{
+			"text": "Join the two edit buttons into one shape and give buttons more room",
+			"before": "d5052f5cfcc7cd6a"
+		},
+		{
+			"text": "Give buttons curved-in corners, an inner line and more room",
+			"before": "55247e58837d403f"
+		},
+		{
+			"text": "Make the breathing of the light rays smooth",
+			"before": "73c05517239ea48b"
+		},
+		{
+			"text": "Make the light rays brighter and let them breathe",
+			"before": "e9e0516f32817257"
+		},
+		{
+			"text": "Add a Community Portal for missing images",
+			"before": "7c4c962df73244e0"
+		},
+		{
+			"text": "Keep the diamond line for quotes only",
+			"before": "d3cc7a0a02719404"
+		},
+		{
+			"text": "Diamond in lines without text, and beside quotes",
+			"before": "ff906a0194fe7f83"
+		},
+		{
+			"text": "Make the image viewer's buttons readable",
+			"before": "33b757f0317ebd1f"
+		},
+		{
+			"text": "Fit DiscussionTools to our styling",
+			"before": "0e15675c066e4ec1"
+		},
+		{
+			"text": "Make item cards as wide as the article",
+			"before": "911591586907e1ed"
+		},
+		{
+			"text": "Give pictures at the top of info boxes the same room above as beside",
+			"before": "1bc981229c960f5e"
+		},
+		{
+			"text": "Show the art deco lines on every section title in info boxes",
+			"before": "d1cf1b0cdc581d88"
+		},
+		{
+			"text": "Show the corner lines on boxes with a picture",
+			"before": "f610cf2e5728f66b"
+		},
+		{
+			"text": "Centre the titles in info boxes",
+			"before": "8489a20bfea9e065"
+		},
+		{
+			"text": "Say in the info box that an article is an audio diary",
+			"before": "77dbfac209feec42"
+		},
+		{
+			"text": "Replace the last Fandom-coloured templates",
+			"before": "62a16e54c12f340e"
+		},
+		{
+			"text": "Hide the source editor icon on section headings",
+			"before": "68948e09c9383f2b"
+		},
+		{
+			"text": "Play audio files inside articles",
+			"before": "a9c64ae07ed7bf17"
+		},
+		{
+			"text": "Restyle navigation boxes after Tolkien Gateway",
+			"before": "c8c7e2d8552ab2f6"
+		},
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": "c8b5e881cb83f399"
+		},
+		{
+			"text": "Darken the header image to 75% on scroll instead of 80%",
+			"before": "2f2a9ffe830d7401"
+		},
+		{
+			"text": "Restyle the wiki: new header image, light rays, sea mist text",
+			"before": "9649805893ca203e"
+		},
+		{
+			"text": "Scooped corners for popups and infoboxes, soft gold buttons and links",
+			"before": "875ba6131da46536"
+		},
+		{
+			"text": "Add header, background colour and yellow buttons",
+			"before": "690d48cd06524ac9"
+		},
+		{
+			"text": "Add heading and body fonts",
+			"before": null
+		}
+	],
+	"home/styles.css": [
+		{
+			"text": "Give the homepage its own stylesheet",
+			"before": null
+		}
+	],
+	"js/Citizen.js": [
+		{
+			"text": "Fix page previews of articles that start with an infobox, and cut-off lines",
+			"before": "77a5ca1dbab96172"
+		},
+		{
+			"text": "Turn off page previews on the homepage's featured articles",
+			"before": "0e394a2594434fa0"
+		},
+		{
+			"text": "Add a Community Portal for missing images",
+			"before": "d97b1a3a75455006"
+		},
+		{
+			"text": "Move the audio player script to Citizen.js",
+			"before": null
+		}
+	],
+	"modules/Homepage featured.lua": [
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"templates/Spoilers.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "1cec9e653223b66f"
+		},
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"templates/SpoilersInfinite.wikitext": [
+		{
+			"text": "Replace Fandom's spoiler image and notice box",
+			"before": null
+		}
+	],
+	"templates/Mbox.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "6ebc22435a726138"
+		},
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"templates/Fact Cleanup.wikitext": [
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"templates/Novelsource.wikitext": [
+		{
+			"text": "Show the novel and DLC source notes as standard notices",
+			"before": null
+		}
+	],
+	"templates/Novelsource doc.wikitext": [
+		{
+			"text": "Show the novel and DLC source notes as standard notices",
+			"before": null
+		}
+	],
+	"templates/Protectorsource.wikitext": [
+		{
+			"text": "Show the novel and DLC source notes as standard notices",
+			"before": null
+		}
+	],
+	"templates/Protectorsource doc.wikitext": [
+		{
+			"text": "Show the novel and DLC source notes as standard notices",
+			"before": null
+		}
+	],
+	"templates/Quote.wikitext": [
+		{
+			"text": "Make Template:Quote a real quotation, so it gets the quote font",
+			"before": null
+		}
+	],
+	"templates/Caption.wikitext": [
+		{
+			"text": "Make Template:Caption a real quotation too",
+			"before": null
+		}
+	],
+	"templates/Navheading.wikitext": [
+		{
+			"text": "Restyle navigation boxes after Tolkien Gateway",
+			"before": null
+		}
+	],
+	"templates/Vigors.wikitext": [
+		{
+			"text": "Restyle navigation boxes after Tolkien Gateway",
+			"before": null
+		}
+	],
+	"templates/Pcs.wikitext": [
+		{
+			"text": "Restyle navigation boxes after Tolkien Gateway",
+			"before": null
+		}
+	],
+	"templates/PersonInfobox.wikitext": [
+		{
+			"text": "Show the art deco lines on every section title in info boxes",
+			"before": null
+		}
+	],
+	"templates/Enemies.wikitext": [
+		{
+			"text": "Restyle navigation boxes after Tolkien Gateway",
+			"before": null
+		}
+	],
+	"templates/Documentation.wikitext": [
+		{
+			"text": "Restyle the documentation box on template pages",
+			"before": null
+		}
+	],
+	"templates/Documentationpage.wikitext": [
+		{
+			"text": "Restyle the documentation box on template pages",
+			"before": null
+		}
+	],
+	"templates/Navheading doc.wikitext": [
+		{
+			"text": "Restyle the documentation box on template pages",
+			"before": null
+		}
+	],
+	"templates/Audio Diary doc.wikitext": [
+		{
+			"text": "Give audio diaries a short description under the page title",
+			"before": "4d0bb09b277a825a"
+		},
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Caption doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Charinfobox doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/For doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Main doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Quote doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Spoilers doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Voxophone doc.wikitext": [
+		{
+			"text": "Document the most used templates with TemplateData",
+			"before": null
+		}
+	],
+	"templates/Ammo.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "ba79adf37c67615c"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Approved image.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Audio Diary 2.wikitext": [
+		{
+			"text": "Give audio diaries a short description under the page title",
+			"before": "34f311c4eceaa31e"
+		},
+		{
+			"text": "Say in the info box that an article is an audio diary",
+			"before": "c003af5047d82c75"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Audio Diary.wikitext": [
+		{
+			"text": "Give audio diaries a short description under the page title",
+			"before": "16fb5d9386ee44eb"
+		},
+		{
+			"text": "Say in the info box that an article is an audio diary",
+			"before": "243a4fa4e71c5edc"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Copyrightbox.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Disambig.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Gearinfo.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "b06e7100dcbc6324"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Kinetoscope.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Listen.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/MapKeyBio1.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/MapKeyBio2.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Mbox1.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/No license.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "88dc775546efb7fe"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Overview.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Pbox.wikitext": [
+		{
+			"text": "Remove the notices from Fandom's editor projects",
+			"before": null
+		}
+	],
+	"templates/Plasmidinfo.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "ce6fa8152e674068"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Radio Messages1.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Radio Messages2.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Radio MessagesMD.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Tonicinfo.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "576448a9f144ee28"
+		},
+		{
+			"text": "Replace the last Fandom-coloured templates",
+			"before": null
+		}
+	],
+	"templates/TalkPage.wikitext": [
+		{
+			"text": "Turn the discussion page banner into one of our own notices",
+			"before": null
+		}
+	],
+	"templates/TalkPage doc.wikitext": [
+		{
+			"text": "Turn the discussion page banner into one of our own notices",
+			"before": null
+		}
+	],
+	"templates/Under Construction.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Unused Radio Messages2.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Unused Radio MessagesMD.wikitext": [
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Upgrades.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "c7d44c7f5a89b660"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Vigorinfo.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "cb2b67a24deb41f9"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Voxophone.wikitext": [
+		{
+			"text": "Replace the last Fandom-coloured templates",
+			"before": null
+		}
+	],
+	"templates/Weapon Upgrades.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": "9939b8ef437390a6"
+		},
+		{
+			"text": "Restyle the last templates with Fandom's colours",
+			"before": null
+		}
+	],
+	"templates/Little Sisters.wikitext": [
+		{
+			"text": "Restyle the achievement, Little Sister and linked file templates",
+			"before": null
+		}
+	],
+	"templates/AaTRow.wikitext": [
+		{
+			"text": "Restyle the achievement, Little Sister and linked file templates",
+			"before": null
+		}
+	],
+	"templates/AaTList.wikitext": [
+		{
+			"text": "Restyle the achievement, Little Sister and linked file templates",
+			"before": null
+		}
+	],
+	"templates/UsedFile.wikitext": [
+		{
+			"text": "Restyle the achievement, Little Sister and linked file templates",
+			"before": null
+		}
+	],
+	"templates/Ammo doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Audio Diary 2 doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Card doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Card row doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Card row.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Card.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Copyrightbox doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Gearinfo doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Kinetoscope doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Listen doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Little Sisters doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/MapKeyBio1 doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/MapKeyBio2 doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Mbox doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Mbox1 doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Overview doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Pbox doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Plasmidinfo doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Tonicinfo doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Under Construction doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Upgrades doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/UsedFile doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Vigorinfo doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Weapon Upgrades doc.wikitext": [
+		{
+			"text": "Share one base template per kind of box and document the styling",
+			"before": null
+		}
+	],
+	"templates/Homepage featured.wikitext": [
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"home/Homepage.wikitext": [
+		{
+			"text": "Add a Community Portal that shows what needs work",
+			"before": "5268eb9e3856976f"
+		},
+		{
+			"text": "Replace Fandom's notices and homepage",
+			"before": null
+		}
+	],
+	"home/Community Portal.wikitext": [
+		{
+			"text": "Add a Community Portal for missing images",
+			"before": null
+		}
+	],
+	"home/Missing images.wikitext": [
+		{
+			"text": "Add a Community Portal for missing images",
+			"before": null
+		}
+	],
+	"templates/BioShock Image.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/BioShock Image doc.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/2K Audio.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/2K Audio doc.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/2K Video.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/2K Video doc.wikitext": [
+		{
+			"text": "Rewrite the copyright notice for game images, sounds and videos",
+			"before": null
+		}
+	],
+	"templates/Flickr4.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	],
+	"templates/Flickr4 doc.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	],
+	"templates/Photobucket.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	],
+	"templates/Photobucket doc.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	],
+	"templates/SITS Audio File.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	],
+	"templates/SITS Audio File doc.wikitext": [
+		{
+			"text": "Bring back the credit notices for photos and the Something in the Sea sound box",
+			"before": null
+		}
+	]
+}
