@@ -545,14 +545,14 @@ div.cm-editor .cm-selectionBackground {
 	clip-path: none;
 }
 
-/* The arrow that points at the link: 28px wide and 14px high, with sides that
-   curve inwards like the corners of the box. It has two layers: ::before is the
-   line, and ::after is the same shape 1px smaller in the box's colour, which also
-   covers the border below it. It sits outside the box, because the scooped
-   corners cut off everything there. The extension points 26px from the side of
-   the box and leaves 8px for the arrow. The margins add 6px of height, and move
-   the box 10px sideways so that the arrow stays clear of the scooped corner and
-   still points at the same spot. */
+/* The arrow that points at the link: 36px wide, 14px outside the box and 4px
+   inside it, so that its sides cross the border. They curve inwards like the
+   corners of the box. It has two layers: ::before is the line, and ::after is the
+   same shape 1px smaller in the box's colour, which also hides the border behind
+   it. It isn't part of the box, because the scooped corners cut off everything
+   outside. The extension points 26px from the side of the box and leaves 8px for
+   the arrow. The margins add 6px of height, and move the box 10px sideways so that
+   the arrow stays clear of the scooped corner and still points at the same spot. */
 .skin-citizen .mwe-popups {
 	margin: 6px 0 6px -10px;
 }
@@ -563,17 +563,17 @@ div.cm-editor .cm-selectionBackground {
 	display: block;
 	position: absolute;
 	z-index: 1;
-	inset: -14px auto auto 22px;
-	width: 28px;
-	height: 15px;
+	inset: -14px auto auto 18px;
+	width: 36px;
+	height: 18px;
 	border: 0;
 	background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
-	clip-path: path( 'M0 14A14 14 0 0 0 14 0A14 14 0 0 0 28 14Z' );
+	clip-path: path( 'M0 18A18 18 0 0 0 18 0A18 18 0 0 0 36 18Z' );
 }
 
 :root .skin-citizen .mwe-popups.mwe-popups::after {
 	background: var( --color-surface-0 );
-	clip-path: path( 'M0 15A15 15 0 0 0 14 5.4A15 15 0 0 0 28 15Z' );
+	clip-path: path( 'M6.1 18A19 19 0 0 0 18 6.1A19 19 0 0 0 29.9 18Z' );
 }
 
 /* Preview above the link: the arrow is at the bottom and points down */
@@ -590,7 +590,7 @@ div.cm-editor .cm-selectionBackground {
 
 :root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before,
 :root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::after {
-	inset-inline: auto 22px;
+	inset-inline: auto 18px;
 }
 
 /* See-through pictures get a dark background instead of light grey */
