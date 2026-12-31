@@ -523,6 +523,157 @@ div.cm-editor .cm-selectionBackground {
 	background-color: var( --color-surface-0 );
 }
 
+/* Page previews: the popup with a picture and the first lines, when you point at a
+   link in an article (Popups extension). It gets the same look as the other
+   popups. The extension's own styles load after this file, which is why these
+   selectors start with .skin-citizen. */
+.skin-citizen .mwe-popups {
+	/* The skin builds the preview, and the fade at the end of the text, from this colour */
+	--color-surface-1: var( --color-surface-0 );
+}
+
+/* The outline of a preview: scooped corners, and an arrow that points at the link.
+   Previews don't use the shared rule under "Scooped corners", because that would
+   cut off the arrow. As in the extension's own design, box and arrow are cut out in
+   one piece, so a picture at the top runs on into the arrow.
+   The same outline is used twice: for the preview itself, in the colour of the
+   border, and 1px smaller for the box inside it. What is left is the border.
+   The arrow is 12px high, and its sides are parts of a circle of 20px. The
+   ::before draws their line, which runs on for 2px inside the box and has round ends.
+   Browsers that don't know shape() show the extension's own box and arrow. */
+@supports ( clip-path: shape( from 0 0, arc to 1px 1px of 1px ccw ) ) {
+	.skin-citizen .mwe-popups,
+	.skin-citizen .mwe-popups .mwe-popups-container {
+		--bw-left: var( --bw-inset );
+		--bw-right: calc( 100% - var( --bw-inset ) );
+		--bw-top: calc( var( --bw-above ) + var( --bw-inset ) );
+		--bw-bottom: calc( 100% - var( --bw-below ) - var( --bw-inset ) );
+		--bw-corner-start: calc( var( --bw-scoop ) + var( --bw-inset ) );
+		/* Clockwise from the top left. The second and third arc are the arrow. */
+		clip-path: shape(
+			from var( --bw-corner-start ) var( --bw-top ),
+			hline to calc( var( --bw-arrow ) - var( --bw-arrow-half ) ),
+			arc to var( --bw-arrow ) calc( var( --bw-above ) - var( --bw-arrow-tip ) ) of var( --bw-arrow-curve ) ccw,
+			arc to calc( var( --bw-arrow ) + var( --bw-arrow-half ) ) var( --bw-top ) of var( --bw-arrow-curve ) ccw,
+			hline to calc( 100% - var( --bw-corner-start ) ),
+			arc to var( --bw-right ) calc( var( --bw-above ) + var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ),
+			arc to calc( 100% - var( --bw-corner-start ) ) var( --bw-bottom ) of var( --bw-corner-start ) ccw,
+			hline to var( --bw-corner-start ),
+			arc to var( --bw-left ) calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to calc( var( --bw-above ) + var( --bw-corner-start ) ),
+			arc to var( --bw-corner-start ) var( --bw-top ) of var( --bw-corner-start ) ccw,
+			close
+		);
+	}
+
+	/* The extension points 26px from the side of the box and leaves 8px for the
+	   arrow. The margins add 4px of height, and move the box 10px sideways so that
+	   the arrow stays clear of the scooped corner and still points at the same spot. */
+	.skin-citizen .mwe-popups {
+		--bw-arrow: 36px;
+		--bw-arrow-half: 6.8px;
+		--bw-arrow-tip: 12px;
+		--bw-arrow-curve: 20px;
+		--bw-inset: 0px;
+		/* Room for the arrow inside the element that is cut out */
+		--bw-above: 0px;
+		--bw-below: 0px;
+		margin: 4px 0 4px -10px;
+		border-radius: 0;
+		box-shadow: none;
+		background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
+	}
+
+	.skin-citizen .mwe-popups .mwe-popups-container {
+		--pointer-height: 12px;
+		--bw-arrow-half: 6.44px;
+		--bw-arrow-tip: 8.07px;
+		--bw-arrow-curve: 21px;
+		--bw-inset: 1px;
+		--bw-above: 12px;
+	}
+
+	:root .skin-citizen .mwe-popups.mwe-popups::before {
+		content: '';
+		display: block;
+		position: absolute;
+		z-index: 1;
+		inset: -12px auto auto 25px;
+		width: 22px;
+		height: 16px;
+		border: 0;
+		background: inherit;
+		mask: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='16' fill='none' stroke='%23000' stroke-linecap='round' stroke-miterlimit='20'%3E%3Cpath d='M1.51 14.5A20.5 20.5 0 0 0 11 2.31A20.5 20.5 0 0 0 20.49 14.5'/%3E%3C/svg%3E" ) no-repeat;
+	}
+
+	/* The extension's own minimum is for its lower arrow, and leaves a strip at the bottom */
+	:root .skin-citizen .mwe-popups.mwe-popups {
+		min-height: 0;
+	}
+
+	/* Preview to the left of the link */
+	.skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y ) {
+		--bw-arrow: calc( 100% - 36px );
+		margin-left: 10px;
+	}
+
+	:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before {
+		inset-inline: auto 25px;
+	}
+
+	/* Preview above the link: the same outline, with the arrow at the bottom */
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ),
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ) .mwe-popups-container {
+		clip-path: shape(
+			from var( --bw-corner-start ) var( --bw-top ),
+			hline to calc( 100% - var( --bw-corner-start ) ),
+			arc to var( --bw-right ) var( --bw-corner-start ) of var( --bw-corner-start ) ccw,
+			vline to calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ),
+			arc to calc( 100% - var( --bw-corner-start ) ) var( --bw-bottom ) of var( --bw-corner-start ) ccw,
+			hline to calc( var( --bw-arrow ) + var( --bw-arrow-half ) ),
+			arc to var( --bw-arrow ) calc( 100% - var( --bw-below ) + var( --bw-arrow-tip ) ) of var( --bw-arrow-curve ) ccw,
+			arc to calc( var( --bw-arrow ) - var( --bw-arrow-half ) ) var( --bw-bottom ) of var( --bw-arrow-curve ) ccw,
+			hline to var( --bw-corner-start ),
+			arc to var( --bw-left ) calc( 100% - var( --bw-below ) - var( --bw-corner-start ) ) of var( --bw-corner-start ) ccw,
+			vline to var( --bw-corner-start ),
+			arc to var( --bw-corner-start ) var( --bw-top ) of var( --bw-corner-start ) ccw,
+			close
+		);
+	}
+
+	.skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y ) .mwe-popups-container {
+		--bw-above: 0px;
+		--bw-below: 12px;
+	}
+
+	:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before {
+		inset-block: auto -12px;
+		transform: scaleY( -1 );
+	}
+}
+
+/* See-through pictures get a dark background instead of light grey */
+:root .skin-citizen .mwe-popups .mwe-popups-thumbnail {
+	background-color: var( --color-surface-2 );
+	outline: 0;
+}
+
+/* Whole lines of 20px, and 4px below them: 7 lines, or 10 beside a tall picture.
+   The extension's own sizes cut the last line in half. */
+.skin-citizen .mwe-popups.mwe-popups-is-not-tall .mwe-popups-extract {
+	max-height: 144px;
+}
+
+.skin-citizen .mwe-popups.mwe-popups-is-tall .mwe-popups-extract {
+	height: 204px;
+}
+
+/* The article's name, in bold at the start of the text */
+.mwe-popups-extract b {
+	color: var( --color-emphasized );
+}
+
 /* Infoboxes. The colours are repeated here because the PortableInfobox
    extension uses its own fixed near-black, not the skin's. */
 .portable-infobox {

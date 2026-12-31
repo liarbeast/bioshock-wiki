@@ -148,6 +148,8 @@ Selected text is dark on the button gold.
 
 Menus, search, dialogs and notices have the page's background colour and small curved-in ("scooped") corners, sized by `--bw-scoop`, or `--bw-scoop-small` for lists under a field and help bubbles. They are all drawn by one rule, "Scooped corners" in `Citizen.css`. To give something else the same corners, add it to the list there. Browsers that don't support the CSS property `corner-shape` get the same corners from a mask.
 
+Page previews (`.mwe-popups`, from the Popups extension) are the popups with a picture and the first lines, shown when you point at a link in an article. They look like the other popups: page background colour, thin border, scooped corners and no shadow. An arrow points at the link, because an article has many links close together. Box and arrow are cut out in one piece with the CSS function `shape()`, so a picture at the top runs on into the arrow. That is why previews are not in the "Scooped corners" list. Browsers without `shape()` show the extension's own box and arrow. The article's name is in the heading colour.
+
 ### Infoboxes
 
 Infoboxes and picture galleries use the skin's "surface 1" colour, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black.

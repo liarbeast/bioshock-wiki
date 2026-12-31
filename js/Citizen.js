@@ -54,6 +54,12 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	$content.find( '.bw-tile--large a[title]' ).removeAttr( 'title' );
 } );
 
+/* Page previews (Popups extension) use the text above the first heading. The title
+   of an infobox counts as a heading, so an article that starts with one had no text
+   and its preview showed an error. This is the extension's own setting to take the
+   first lines of the whole article instead, without the infobox. */
+mw.config.set( 'wgPopupsTextExtractsIntroOnly', false );
+
 /* Missing images, for the list on the Community Portal. MediaWiki shows the name
    or the caption of an image that isn't on the wiki, as a red link. */
 ( function () {
