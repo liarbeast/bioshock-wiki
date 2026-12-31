@@ -523,6 +523,37 @@ div.cm-editor .cm-selectionBackground {
 	background-color: var( --color-surface-0 );
 }
 
+/* Page previews: the popup with a picture and the first lines, when you point at a
+   link in an article (Popups extension). It gets the same look as the other
+   popups. The extension's own styles load after this file, which is why these
+   selectors start with .skin-citizen. */
+.skin-citizen .mwe-popups {
+	/* The skin builds the preview, and the fade at the end of the text, from this colour */
+	--color-surface-1: var( --color-surface-0 );
+	overflow: hidden;
+	border: 1px solid var( --border-color-base );
+	box-shadow: none;
+}
+
+/* No arrow, like the menus. The extension cuts the arrow and square corners out of
+   the content, so that has to go too. */
+.skin-citizen .mwe-popups .mwe-popups-container {
+	--pointer-height: 0px;
+	position: relative;
+	clip-path: none;
+}
+
+/* See-through pictures get a dark background instead of light grey */
+:root .skin-citizen .mwe-popups .mwe-popups-thumbnail {
+	background-color: var( --color-surface-2 );
+	outline: 0;
+}
+
+/* The article's name, in bold at the start of the text */
+.mwe-popups-extract b {
+	color: var( --color-emphasized );
+}
+
 /* Infoboxes. The colours are repeated here because the PortableInfobox
    extension uses its own fixed near-black, not the skin's. */
 .portable-infobox {
@@ -1063,6 +1094,7 @@ li.gallerybox div.thumb {
 .cdx-menu,
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup,
+.skin-citizen .mwe-popups,
 .portable-infobox,
 .navbox,
 .bw-notice,
@@ -1104,7 +1136,8 @@ li.gallerybox div.thumb {
 
 /* A picture that fills the box covers those curves, so draw them again on top of
    it. The layer is as large as the box including its border. Add other boxes
-   with a picture up to the edge here too, if their ::after is still free. */
+   with a picture up to the edge here too, if their ::after is still free. Page
+   previews use the ::after of the box inside, because theirs is taken. */
 @supports not ( corner-shape: scoop ) {
 	.bw-tile,
 	.portable-infobox {
@@ -1112,6 +1145,7 @@ li.gallerybox div.thumb {
 	}
 
 	.bw-tile::after,
+	.mwe-popups-container::after,
 	.portable-infobox::after {
 		content: '';
 		position: absolute;
