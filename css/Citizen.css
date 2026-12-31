@@ -65,10 +65,12 @@
 	--bw-active: rgba( 255, 255, 255, 0.14 );
 
 	/* Popups: solid instead of see-through. They have small curved-in
-	   corners: the second size is for large buttons, the third for other buttons, lists
-	   under a field and help bubbles. */
+	   corners: the first size is for the article's corner under the top bar, the third
+	   for large buttons, the fourth for other buttons, lists under a field and help
+	   bubbles. */
 	--opacity-glass: 1 !important;
 	--backdrop-filter-frosted-glass: none !important;
+	--bw-scoop-large: 14px;
 	--bw-scoop: 10px;
 	--bw-scoop-medium: 8px;
 	--bw-scoop-small: 6px;
@@ -1278,6 +1280,35 @@ li.gallerybox div.thumb {
 .oo-ui-popupWidget-popup,
 .bw-grid--small .bw-tile {
 	--bw-corner: var( --bw-scoop-small );
+}
+
+/* Top bar with the article's title, on wide screens: it forms one shape with the
+   sidebar. A strip on the edge of the sidebar covers the line between the two, and ends
+   in a scooped corner for the article. It moves with the skin's own animation of the top
+   bar, so keep the transition the same as that of .citizen-sticky-header-container. The
+   curve is a background, because corner-shape would leave out the line along it. */
+@media screen and ( min-width: 1120px ) {
+	.citizen-header-position-left .citizen-header::before {
+		--bw-corner-line: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 100%;
+		width: calc( var( --bw-scoop-large ) + 1px );
+		height: calc( var( --height-sticky-header ) + var( --bw-scoop-large ) );
+		background:
+			linear-gradient( var( --color-surface-0 ), var( --color-surface-0 ) ) 0 0 / 100% calc( 100% - var( --bw-scoop-large ) - 1px ) no-repeat,
+			radial-gradient( circle at 0 0, var( --color-surface-0 ) calc( var( --bw-scoop-large ) - 0.5px ), var( --bw-corner-line ) var( --bw-scoop-large ) calc( var( --bw-scoop-large ) + 0.5px ), transparent calc( var( --bw-scoop-large ) + 1px ) ) 0 100% / 100% calc( var( --bw-scoop-large ) + 1px ) no-repeat;
+		visibility: hidden;
+		transform: translateY( -100% );
+		transition: transform var( --transition-duration-medium ) var( --transition-timing-function-ease-out ), visibility var( --transition-duration-medium ) var( --transition-timing-function-ease-out );
+		pointer-events: none;
+	}
+
+	.citizen-header-position-left .citizen-sticky-header-visible .citizen-header::before {
+		visibility: visible;
+		transform: none;
+	}
 }
 
 /* Footer: no background of its own, with a line above it */
