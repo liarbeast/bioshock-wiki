@@ -549,6 +549,16 @@ div.cm-editor .cm-selectionBackground {
 	outline: 0;
 }
 
+/* Whole lines of 20px, and 4px below them: 7 lines, or 10 beside a tall picture.
+   The extension's own sizes cut the last line in half. */
+.skin-citizen .mwe-popups.mwe-popups-is-not-tall .mwe-popups-extract {
+	max-height: 144px;
+}
+
+.skin-citizen .mwe-popups.mwe-popups-is-tall .mwe-popups-extract {
+	height: 204px;
+}
+
 /* The article's name, in bold at the start of the text */
 .mwe-popups-extract b {
 	color: var( --color-emphasized );
