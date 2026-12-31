@@ -530,17 +530,46 @@ div.cm-editor .cm-selectionBackground {
 .skin-citizen .mwe-popups {
 	/* The skin builds the preview, and the fade at the end of the text, from this colour */
 	--color-surface-1: var( --color-surface-0 );
-	overflow: hidden;
-	border: 1px solid var( --border-color-base );
+	background: none;
 	box-shadow: none;
 }
 
-/* No arrow, like the menus. The extension cuts the arrow and square corners out of
-   the content, so that has to go too. */
+/* The box itself. The extension cuts an arrow and square corners out of it, which
+   has to go for the scooped corners. */
 .skin-citizen .mwe-popups .mwe-popups-container {
 	--pointer-height: 0px;
 	position: relative;
+	overflow: hidden;
+	margin-inline: -1px;
+	border: 1px solid var( --border-color-base );
 	clip-path: none;
+}
+
+/* The arrow that points at the link, in the gold of the links. Its sides curve
+   inwards like the corners of the box. It sits outside the box, because the
+   scooped corners cut off everything there. The extension places the preview so
+   that the link is 26px from the side of the box. */
+:root .skin-citizen .mwe-popups.mwe-popups::before {
+	content: '';
+	display: block;
+	position: absolute;
+	inset: -8px auto auto 18px;
+	width: 16px;
+	height: 8px;
+	border: 0;
+	background: var( --bw-link );
+	clip-path: path( 'M0 8A8 8 0 0 0 8 0A8 8 0 0 0 16 8Z' );
+}
+
+/* Preview above the link: the arrow is at the bottom and points down */
+:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before {
+	inset-block: auto -8px;
+	transform: scaleY( -1 );
+}
+
+/* Preview to the left of the link */
+:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before {
+	inset-inline: auto 18px;
 }
 
 /* See-through pictures get a dark background instead of light grey */
@@ -1104,7 +1133,7 @@ li.gallerybox div.thumb {
 .cdx-menu,
 .oo-ui-menuSelectWidget,
 .oo-ui-popupWidget-popup,
-.skin-citizen .mwe-popups,
+.skin-citizen .mwe-popups .mwe-popups-container,
 .portable-infobox,
 .navbox,
 .bw-notice,
@@ -1146,8 +1175,7 @@ li.gallerybox div.thumb {
 
 /* A picture that fills the box covers those curves, so draw them again on top of
    it. The layer is as large as the box including its border. Add other boxes
-   with a picture up to the edge here too, if their ::after is still free. Page
-   previews use the ::after of the box inside, because theirs is taken. */
+   with a picture up to the edge here too, if their ::after is still free. */
 @supports not ( corner-shape: scoop ) {
 	.bw-tile,
 	.portable-infobox {
