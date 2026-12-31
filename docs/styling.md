@@ -154,6 +154,8 @@ Page previews (`.mwe-popups`, from the Popups extension) are the popups with a p
 
 On wide screens, the bar with the article's title appears once you scroll past the title. It forms one shape with the sidebar: the line between them is hidden while the bar shows, and the article gets a scooped corner there (`--bw-scoop-large`). The skin slides the bar in and out, and the corner moves along with it. At the top of an article the sidebar keeps its full line.
 
+The skin's line between the logo and the buttons of the sidebar is hidden.
+
 ### Infoboxes
 
 Infoboxes and picture galleries use the skin's "surface 1" colour, with a thin border. Infoboxes also have stepped lines beside the section titles and the same scooped corners as popups. The rule is needed because the PortableInfobox extension otherwise uses a fixed near-black.

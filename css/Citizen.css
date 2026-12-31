@@ -1305,6 +1305,13 @@ li.gallerybox div.thumb {
 	}
 }
 
+/* Sidebar: no line between the logo and the buttons. The space stays. */
+@media screen and ( min-width: 1120px ) {
+	.citizen-header-position-left .citizen-header__logo {
+		border-bottom-color: transparent;
+	}
+}
+
 /* Footer: no background of its own, with a line above it */
 .citizen-footer {
 	background-color: transparent;
