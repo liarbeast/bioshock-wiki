@@ -525,13 +525,9 @@ div.cm-editor .cm-selectionBackground {
 
 /* Page previews: the popup with a picture and the first lines, when you point at a
    link in an article (Popups extension). It gets the same look as the other
-   popups. The extension's own styles load after this file, which is why these
+   popups, but one shade lighter than the page ("surface 1", which the skin sets),
+   to stand out from the text around it. The extension's own styles load after this file, which is why these
    selectors start with .skin-citizen. */
-.skin-citizen .mwe-popups {
-	/* The skin builds the preview, and the fade at the end of the text, from this colour */
-	--color-surface-1: var( --color-surface-0 );
-}
-
 /* The outline of a preview: scooped corners, and an arrow that points at the link.
    Previews don't use the shared rule under "Scooped corners", because that would
    cut off the arrow. As in the extension's own design, box and arrow are cut out in
@@ -583,7 +579,7 @@ div.cm-editor .cm-selectionBackground {
 		margin: 4px 0 4px -10px;
 		border-radius: 0;
 		box-shadow: none;
-		background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
+		background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-1 ) );
 	}
 
 	.skin-citizen .mwe-popups .mwe-popups-container {
