@@ -545,31 +545,47 @@ div.cm-editor .cm-selectionBackground {
 	clip-path: none;
 }
 
-/* The arrow that points at the link, in the gold of the links. Its sides curve
-   inwards like the corners of the box. It sits outside the box, because the
-   scooped corners cut off everything there. The extension places the preview so
-   that the link is 26px from the side of the box. */
-:root .skin-citizen .mwe-popups.mwe-popups::before {
+/* The arrow that points at the link: 28px wide and 14px high, with sides that
+   curve inwards like the corners of the box. It has two layers: ::before is the
+   line, and ::after is the same shape 1px smaller in the box's colour, which also
+   covers the border below it. It sits outside the box, because the scooped
+   corners cut off everything there. The extension places the preview so that the
+   link is 26px from the side of the box, and leaves 8px for the arrow; the margin
+   adds the other 6px. */
+.skin-citizen .mwe-popups {
+	margin-block: 6px;
+}
+
+:root .skin-citizen .mwe-popups.mwe-popups::before,
+:root .skin-citizen .mwe-popups.mwe-popups::after {
 	content: '';
 	display: block;
 	position: absolute;
-	inset: -8px auto auto 18px;
-	width: 16px;
-	height: 8px;
+	z-index: 1;
+	inset: -14px auto auto 12px;
+	width: 28px;
+	height: 15px;
 	border: 0;
-	background: var( --bw-link );
-	clip-path: path( 'M0 8A8 8 0 0 0 8 0A8 8 0 0 0 16 8Z' );
+	background: color-mix( in srgb, var( --bw-line-ink ) 10%, var( --color-surface-0 ) );
+	clip-path: path( 'M0 14A14 14 0 0 0 14 0A14 14 0 0 0 28 14Z' );
+}
+
+:root .skin-citizen .mwe-popups.mwe-popups::after {
+	background: var( --color-surface-0 );
+	clip-path: path( 'M0 15A15 15 0 0 0 14 5.4A15 15 0 0 0 28 15Z' );
 }
 
 /* Preview above the link: the arrow is at the bottom and points down */
-:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before {
-	inset-block: auto -8px;
+:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::before,
+:root .skin-citizen .mwe-popups:is( .flipped-y, .flipped-x-y )::after {
+	inset-block: auto -14px;
 	transform: scaleY( -1 );
 }
 
 /* Preview to the left of the link */
-:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before {
-	inset-inline: auto 18px;
+:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before,
+:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::after {
+	inset-inline: auto 12px;
 }
 
 /* See-through pictures get a dark background instead of light grey */
