@@ -538,9 +538,9 @@ div.cm-editor .cm-selectionBackground {
    one piece, so a picture at the top runs on into the arrow.
    The same outline is used twice: for the preview itself, in the colour of the
    border, and 1px smaller for the box inside it. What is left is the border.
-   The arrow is 12px high, and its sides are parts of a circle of 20px. Its
-   line runs straight on into the border. The ::before only gives it colour, because
-   the background of the preview stops at the top of the box.
+   The arrow is 12px high. Its sides are quarter circles, like the scooped corners,
+   so they flow into the border. The ::before only gives the arrow its colour,
+   because the background of the preview stops at the top of the box.
    Browsers that don't know shape() show the extension's own box and arrow. */
 @supports ( clip-path: shape( from 0 0, arc to 1px 1px of 1px ccw ) ) {
 	.skin-citizen .mwe-popups,
@@ -573,9 +573,9 @@ div.cm-editor .cm-selectionBackground {
 	   the arrow stays clear of the scooped corner and still points at the same spot. */
 	.skin-citizen .mwe-popups {
 		--bw-arrow: 36px;
-		--bw-arrow-half: 6.8px;
+		--bw-arrow-half: 12px;
 		--bw-arrow-tip: 12px;
-		--bw-arrow-curve: 20px;
+		--bw-arrow-curve: 12px;
 		--bw-inset: 0px;
 		/* Room for the arrow inside the element that is cut out */
 		--bw-above: 0px;
@@ -588,9 +588,8 @@ div.cm-editor .cm-selectionBackground {
 
 	.skin-citizen .mwe-popups .mwe-popups-container {
 		--pointer-height: 12px;
-		--bw-arrow-half: 6.44px;
-		--bw-arrow-tip: 8.07px;
-		--bw-arrow-curve: 21px;
+		--bw-arrow-tip: 7px;
+		--bw-arrow-curve: 13px;
 		--bw-inset: 1px;
 		--bw-above: 12px;
 	}
@@ -600,8 +599,8 @@ div.cm-editor .cm-selectionBackground {
 		display: block;
 		position: absolute;
 		z-index: auto;
-		inset: -12px auto auto 25px;
-		width: 22px;
+		inset: -12px auto auto 23px;
+		width: 26px;
 		height: 13px;
 		border: 0;
 		background: inherit;
@@ -619,7 +618,7 @@ div.cm-editor .cm-selectionBackground {
 	}
 
 	:root .skin-citizen .mwe-popups:is( .flipped-x, .flipped-x-y )::before {
-		inset-inline: auto 25px;
+		inset-inline: auto 23px;
 	}
 
 	/* Preview above the link: the same outline, with the arrow at the bottom */
