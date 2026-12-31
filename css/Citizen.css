@@ -1,4 +1,5 @@
-/* BioShock Wiki: styling for the Citizen skin */
+/* BioShock Wiki: styling for the Citizen skin.
+   The wiki is dark only: there is no light theme. */
 
 :root {
 	/* Body text and interface */
@@ -12,14 +13,17 @@
 	--bw-header-image: url( 'https://static.wikitide.net/bioshockwiki/b/b9/Site-header.jpg' );
 	--bw-header-position: 50% 0%;
 	--bw-header-height: clamp( 360px, 38vw, 760px );
-	--bw-header-opacity: 0.32;
-	/* A see-through layer over the image, only used in dark mode */
-	--bw-header-shade: transparent;
+	--bw-header-opacity: 0.8;
+	/* A see-through black layer over the image. After 120px of scrolling it gets
+	   darker: --bw-header-scrolled is the part of the image's light that is left. */
+	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
+	--bw-header-scrolled: 0.625;
 	/* Colour and strength of the light rays at the top of the page */
-	--bw-ray: rgba( 235, 252, 255, 0.275 );
+	--bw-ray: rgba( 158, 230, 247, 0.3 );
 	/* How far a ray dims each time it breathes out: 1 is not at all, 0 is completely */
 	--bw-ray-breath: 0.7;
-	/* Film grain: black specks, turned white in dark mode */
+	/* Film grain and pattern: drawn in black, turned white by the filter */
+	--bw-pattern-filter: invert( 1 );
 	--bw-grain-image: url( "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.8 0 0 0 -.6'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E" );
 	--bw-grain-opacity: 0.04;
 	--bw-pattern-image: none;
@@ -31,7 +35,7 @@
 	--bw-button-hover: #e6cba8;
 	--bw-button-active: #c4a276;
 	--bw-button-text: #071417;
-	--bw-button-outline: var( --color-emphasized );
+	--bw-button-outline: var( --bw-button );
 	/* Outline of tertiary buttons, normal and pointed at */
 	--bw-button-quiet-outline: color-mix( in srgb, var( --bw-line-ink ) 18%, var( --color-surface-0 ) );
 	--bw-button-quiet-outline-hover: color-mix( in srgb, var( --bw-line-ink ) 28%, var( --color-surface-0 ) );
@@ -41,25 +45,24 @@
 	--bw-button-padding: 19px;
 	--bw-button-padding-large: 23px;
 
-	/* Links and small accents: dark gold here, because the button gold is too faint
-	   on a light background. Dark mode uses the button gold. */
-	--bw-link: #7d5a2b;
-	--bw-link-hover: #8f6833;
-	--bw-link-active: #624520;
+	/* Links and small accents: the button gold */
+	--bw-link: var( --bw-button );
+	--bw-link-hover: var( --bw-button-hover );
+	--bw-link-active: var( --bw-button-active );
 	--color-progressive: var( --bw-link );
 	--color-progressive--hover: var( --bw-link-hover );
 	--color-progressive--active: var( --bw-link-active );
 	--color-progressive--focus: var( --bw-link );
 	--border-color-progressive--focus: var( --bw-link );
-	/* Ticked boxes and other small fills: dark gold in both modes, so the white
+	/* Ticked boxes and other small fills: dark gold, so the white
 	   tick stays visible. Buttons set their own colours further down. */
 	--background-color-progressive: #7d5a2b;
 	--background-color-progressive--hover: #8f6833;
 	--background-color-progressive--active: #624520;
 
 	/* Hovered and pressed menu items: see-through, so they suit any background */
-	--bw-hover: rgba( 0, 0, 0, 0.06 );
-	--bw-active: rgba( 0, 0, 0, 0.12 );
+	--bw-hover: rgba( 255, 255, 255, 0.08 );
+	--bw-active: rgba( 255, 255, 255, 0.14 );
 
 	/* Popups: solid instead of see-through. They have small curved-in
 	   corners: the second size is for large buttons, the third for other buttons, lists
@@ -69,41 +72,16 @@
 	--bw-scoop: 10px;
 	--bw-scoop-medium: 8px;
 	--bw-scoop-small: 6px;
-	--bw-line-ink: #000;
+	--bw-line-ink: #fff;
 
-	/* Background colours: page background (0) to strongest highlight (4).
-	   The hue, 0-360, is shared by all of them and separate from the link colour. */
+	/* Background colours: page background (0) to strongest highlight (4), a deep
+	   blue-green instead of Citizen's near-black. The hue, 0-360, is shared by all
+	   of them and separate from the link colour. The second number, colour strength,
+	   grows with the first, lightness. That way every layer looks equally blue-green,
+	   and none looks grey.
+	   To go back to the earlier, lighter version: page 18% 0.025,
+	   then 20% 0.028, 22% 0.031, 24% 0.034 and 26% 0.036. */
 	--bw-background-hue: 215;
-	--color-surface-0: oklch( 96% 0.01 var( --bw-background-hue ) );
-	--color-surface-1: oklch( 94% 0.015 var( --bw-background-hue ) );
-	--color-surface-2: oklch( 92% 0.02 var( --bw-background-hue ) );
-	--color-surface-3: oklch( 90% 0.03 var( --bw-background-hue ) );
-	--color-surface-4: oklch( 88% 0.04 var( --bw-background-hue ) );
-	/* Text: headings, body text (and pointed at), quiet text such as captions, and
-	   hints in empty fields. A grey with a little of the page's blue-green. */
-	--bw-text-hue: 212;
-	--color-emphasized: oklch( 16% 0.03 var( --bw-text-hue ) );
-	--color-base: oklch( 26% 0.035 var( --bw-text-hue ) );
-	--color-base--hover: oklch( 16% 0.03 var( --bw-text-hue ) );
-	--color-subtle: oklch( 42% 0.045 var( --bw-text-hue ) );
-	--color-placeholder: oklch( 48% 0.04 var( --bw-text-hue ) );
-	/* Warnings: text and icon, background and border. These are the skin's own
-	   settings, so every warning on the wiki is this orange, not only our bars. */
-	--color-warning: oklch( 50% 0.12 65 );
-	--background-color-warning-subtle: oklch( 95% 0.03 75 );
-	--border-color-warning: oklch( 84% 0.07 75 );
-	/* Behind open menus on small screens */
-	--background-color-backdrop-light: color-mix( in oklch, var( --color-surface-0 ) calc( var( --backdrop-opacity ) * 100% ), transparent );
-}
-
-/* Dark mode: a deep blue-green instead of Citizen's near-black.
-   The second number, colour strength, grows with the first, lightness. That way
-   every layer looks equally blue-green, and none looks grey.
-   To go back to the earlier, lighter version: page 18% 0.025,
-   then 20% 0.028, 22% 0.031, 24% 0.034 and 26% 0.036.
-   The two blocks are the same: chosen dark mode, and dark set by the device. */
-:root.skin-theme-clientpref-night,
-:root.skin-theme-clientpref-black {
 	--color-surface-0: oklch( 15% 0.021 var( --bw-background-hue ) );
 	--color-surface-1: oklch( 18% 0.025 var( --bw-background-hue ) );
 	--color-surface-2: oklch( 20% 0.028 var( --bw-background-hue ) );
@@ -113,65 +91,73 @@
 	--color-surface-1--active: oklch( 14% 0.02 var( --bw-background-hue ) );
 	--color-surface-2--hover: oklch( 24% 0.034 var( --bw-background-hue ) );
 	--color-surface-2--active: oklch( 16% 0.022 var( --bw-background-hue ) );
+	/* Text: headings, body text (and pointed at), quiet text such as captions, and
+	   hints in empty fields. A grey with a little of the page's blue-green. */
+	--bw-text-hue: 212;
 	--color-emphasized: oklch( 95% 0.01 var( --bw-text-hue ) );
 	--color-base: oklch( 84% 0.02 var( --bw-text-hue ) );
 	--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
 	--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
 	--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
+	/* Warnings: text and icon, background and border. These are the skin's own
+	   settings, so every warning on the wiki is this orange, not only our bars. */
 	--color-warning: oklch( 71% 0.164 75 );
 	--background-color-warning-subtle: oklch( 16% 0.032 46 );
 	--border-color-warning: oklch( 25% 0.06 46 );
-	--bw-header-opacity: 0.8;
-	--bw-header-shade: rgba( 0, 0, 0, 0.6 );
-	--bw-header-scrolled: 0.625;
-	--bw-ray: rgba( 158, 230, 247, 0.3 );
-	--bw-line-ink: #fff;
-	--bw-hover: rgba( 255, 255, 255, 0.08 );
-	--bw-active: rgba( 255, 255, 255, 0.14 );
-	--bw-pattern-filter: invert( 1 );
-	--bw-button-outline: var( --bw-button );
-	--bw-link: var( --bw-button );
-	--bw-link-hover: var( --bw-button-hover );
-	--bw-link-active: var( --bw-button-active );
+	/* Behind open menus on small screens */
+	--background-color-backdrop-light: color-mix( in oklch, var( --color-surface-0 ) calc( var( --backdrop-opacity ) * 100% ), transparent );
 }
 
-@media ( prefers-color-scheme: dark ) {
-	:root.skin-theme-clientpref-os {
-		--color-surface-0: oklch( 15% 0.021 var( --bw-background-hue ) );
-		--color-surface-1: oklch( 18% 0.025 var( --bw-background-hue ) );
-		--color-surface-2: oklch( 20% 0.028 var( --bw-background-hue ) );
-		--color-surface-3: oklch( 22% 0.031 var( --bw-background-hue ) );
-		--color-surface-4: oklch( 24% 0.034 var( --bw-background-hue ) );
-		--color-surface-1--hover: oklch( 22% 0.031 var( --bw-background-hue ) );
-		--color-surface-1--active: oklch( 14% 0.02 var( --bw-background-hue ) );
-		--color-surface-2--hover: oklch( 24% 0.034 var( --bw-background-hue ) );
-		--color-surface-2--active: oklch( 16% 0.022 var( --bw-background-hue ) );
-		--color-emphasized: oklch( 95% 0.01 var( --bw-text-hue ) );
-		--color-base: oklch( 84% 0.02 var( --bw-text-hue ) );
-		--color-base--hover: oklch( 95% 0.01 var( --bw-text-hue ) );
-		--color-subtle: oklch( 75% 0.03 var( --bw-text-hue ) );
-		--color-placeholder: oklch( 62% 0.03 var( --bw-text-hue ) );
-		--color-warning: oklch( 71% 0.164 75 );
-		--background-color-warning-subtle: oklch( 16% 0.032 46 );
-		--border-color-warning: oklch( 25% 0.06 46 );
-		--bw-header-opacity: 0.8;
-		--bw-header-shade: rgba( 0, 0, 0, 0.6 );
-		--bw-header-scrolled: 0.625;
-		--bw-ray: rgba( 158, 230, 247, 0.3 );
-		--bw-line-ink: #fff;
-		--bw-hover: rgba( 255, 255, 255, 0.08 );
-		--bw-active: rgba( 255, 255, 255, 0.14 );
-		--bw-pattern-filter: invert( 1 );
-		--bw-button-outline: var( --bw-button );
-		--bw-link: var( --bw-button );
-		--bw-link-hover: var( --bw-button-hover );
-		--bw-link-active: var( --bw-button-active );
-	}
+/* Some pages still ask the skin for its light theme: older copies in the wiki's
+   cache, which follow the visitor's device, and browsers that remember an earlier
+   choice for light. For those pages these are the skin's own dark settings. The
+   colours above already apply everywhere. */
+:root:not( .skin-theme-clientpref-night, .skin-theme-clientpref-black ) {
+	--delta-lightness-surface-base: 2%;
+	--color-progressive-oklch__l: 60%;
+	--color-surface-0-oklch__l: 14%;
+	--color-base-oklch__l: 80%;
+	--color-disabled-oklch__l: 50%;
+	--color-disabled-oklch__c: 0.01;
+	--color-destructive__l: 50%;
+	--color-success__l: 35%;
+	--color-warning__l: 60%;
+	--background-color-subtle__s: 85%;
+	--background-color-subtle__l: 5%;
+	--color-syntax-red: #fe95b2;
+	--color-syntax-orange: #fab387;
+	--color-syntax-yellow: #f9e2af;
+	--color-syntax-green: #a6e3a1;
+	--color-syntax-cyan: #94e2d5;
+	--color-syntax-blue: #8bb6fc;
+	--color-syntax-paleblue: #a3d7e1;
+	--color-syntax-purple: #cba6f7;
+	--color-syntax-brown: #ebc9b3;
+	--color-syntax-pink: #f5c2e7;
+	--color-syntax-violet: #b4befe;
+	--color-syntax-gray: #c0c2ce;
+	--background-color-button-quiet--hover: rgba( 255, 255, 255, 0.04 );
+	--background-color-button-quiet--active: rgba( 255, 255, 255, 0.08 );
+	--background-color-icon: rgba( 255, 255, 255, var( --opacity-icon-base ) );
+	--background-color-icon--hover: rgba( 255, 255, 255, var( --opacity-icon-base--hover ) );
+	--background-color-icon--active: rgba( 255, 255, 255, var( --opacity-icon-base--active ) );
+	--border-color-base: rgb( 255 255 255 / 0.1 );
+	--border-color-subtle: rgb( 255 255 255 / 0.05 );
+	--border-color-muted: rgb( 255 255 255 / 0.03 );
+	--border-color-interactive: rgb( 255 255 255 / 0.1 );
+	--border-color-interactive--hover: rgb( 255 255 255 / 0.2 );
+	--border-color-interactive--active: rgb( 255 255 255 / 0.3 );
+	--color-disabled-emphasized: var( --color-placeholder );
+	--mix-blend-mode-blend: screen;
+	--shadow-color-oklch__l: 6%;
+	--shadow-opacity: 0.44;
+	--filter-invert: invert( 1 ) hue-rotate( 180deg );
+	color-scheme: dark;
 }
 
-/* Dark mode for visitors who switched on "pure black": no colour in the background.
+/* For visitors who switched on "pure black": no colour in the background.
    In Citizen 4 this is a theme of its own, called black. */
-:root.skin-theme-clientpref-night.citizen-feature-pure-black-clientpref-1,
+:root.citizen-feature-pure-black-clientpref-1,
 :root.skin-theme-clientpref-black {
 	--color-surface-0: oklch( 0% 0 0 );
 	--color-surface-1: oklch( 2% 0 0 );
@@ -182,20 +168,6 @@
 	--color-surface-1--active: oklch( 0% 0 0 );
 	--color-surface-2--hover: oklch( 8% 0 0 );
 	--color-surface-2--active: oklch( 0% 0 0 );
-}
-
-@media ( prefers-color-scheme: dark ) {
-	:root.skin-theme-clientpref-os.citizen-feature-pure-black-clientpref-1 {
-		--color-surface-0: oklch( 0% 0 0 );
-		--color-surface-1: oklch( 2% 0 0 );
-		--color-surface-2: oklch( 4% 0 0 );
-		--color-surface-3: oklch( 6% 0 0 );
-		--color-surface-4: oklch( 8% 0 0 );
-		--color-surface-1--hover: oklch( 6% 0 0 );
-		--color-surface-1--active: oklch( 0% 0 0 );
-		--color-surface-2--hover: oklch( 8% 0 0 );
-		--color-surface-2--active: oklch( 0% 0 0 );
-	}
 }
 
 /* Performance mode, for slower devices: no decorative images */
@@ -293,7 +265,7 @@ blockquote cite {
 	white-space: pre-line;
 }
 
-/* Selected text: dark on gold in both modes, also in the editors */
+/* Selected text: dark on gold, also in the editors */
 ::selection,
 .ve-ce-attachedRootNode::selection,
 .ve-ce-attachedRootNode *::selection,
@@ -552,7 +524,7 @@ div.cm-editor .cm-selectionBackground {
 }
 
 /* Infoboxes. The colours are repeated here because the PortableInfobox
-   extension uses its own fixed near-black in dark mode, not the skin's. */
+   extension uses its own fixed near-black, not the skin's. */
 .portable-infobox {
 	--pi-background: var( --color-surface-1 );
 	--bw-line-background: var( --color-surface-1 );
@@ -1164,7 +1136,7 @@ li.gallerybox div.thumb {
 }
 
 /* Header image: a gradient darkens it from top to bottom, into the
-   background colour. In light mode it lightens instead. */
+   background colour. */
 .citizen-page-container::before {
 	content: '';
 	position: absolute;
@@ -1201,16 +1173,16 @@ li.gallerybox div.thumb {
 	}
 }
 
-/* Dark mode: the image gets darker over the first 120px of scrolling, from
+/* The image gets darker over the first 120px of scrolling, from
    60% to 75% black. --bw-header-scrolled is the part of its light that is
-   left: 0.25 / 0.4 = 0.625. Light mode has no value, so nothing changes. */
+   left: 0.25 / 0.4 = 0.625. */
 @keyframes bw-header-dim {
 	from {
 		filter: brightness( 1 );
 	}
 
 	to {
-		filter: brightness( var( --bw-header-scrolled, 1 ) );
+		filter: brightness( var( --bw-header-scrolled ) );
 	}
 }
 
@@ -1407,7 +1379,7 @@ body::after {
 	inset: 0 0 auto;
 	height: var( --bw-header-height );
 	background: var( --bw-grain-image ) 0 0 / 200px;
-	filter: var( --bw-pattern-filter, none );
+	filter: var( --bw-pattern-filter );
 	opacity: var( --bw-grain-opacity );
 	-webkit-mask-image: linear-gradient( #000 40%, transparent );
 	mask-image: linear-gradient( #000 40%, transparent );
@@ -1422,7 +1394,7 @@ body::after {
 	z-index: -1;
 	inset: 0;
 	background: var( --bw-pattern-image ) 0 0 / var( --bw-pattern-size );
-	filter: var( --bw-pattern-filter, none );
+	filter: var( --bw-pattern-filter );
 	opacity: var( --bw-pattern-opacity );
 	-webkit-mask-image: linear-gradient( transparent, #000 50% );
 	mask-image: linear-gradient( transparent, #000 50% );

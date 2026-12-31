@@ -23,7 +23,7 @@ Styling for the [BioShock Wiki](https://bioshock.miraheze.org), which runs on Mi
 3. Commit the file and push it to `main`, or open a pull request.
 4. Once it is on `main`, wait about a minute. Then choose **Update from GitHub** in your user menu on the wiki, check the list and press **Update**.
 
-The pages are `home.html` (the homepage), `article.html`, `elements.html` (every element) and `menus.html` (menus and popups). The small round button in the bottom right corner switches between dark and light mode.
+The pages are `home.html` (the homepage), `article.html`, `elements.html` (every element) and `menus.html` (menus and popups).
 
 Miraheze's Cloudflare check blocks automatic uploads from GitHub's servers, so the wiki fetches the files itself, when you press the button.
 
@@ -40,6 +40,6 @@ This repository is the master copy. Don't edit the CSS on the wiki directly, bec
 
 ## The sample pages
 
-The pages use the wiki software's own styling (`pages/skin.css`, from Citizen 3.24.0 and MediaWiki 1.47.1) with `css/Citizen.css` on top. They need no server, only an internet connection for the fonts and the header image. The text and pictures are stand-ins. `pages/sample.css` arranges the samples and `pages/switch.js` is the dark mode button. Neither is part of the wiki.
+The pages use the wiki software's own styling (`pages/skin.css`, from Citizen 3.24.0 and MediaWiki 1.47.1) with `css/Citizen.css` on top. They need no server, only an internet connection for the fonts and the header image. The text and pictures are stand-ins. `pages/sample.css` arranges the samples and `pages/switch.js` makes the navigation boxes open and close and loads new CSS. Neither is part of the wiki.
 
 `pages/` contains code from Citizen, MediaWiki, Codex and PortableInfobox, under the GNU General Public License in `pages/LICENSE`.
