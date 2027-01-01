@@ -44,6 +44,13 @@
 	--bw-button-height-large: 44px;
 	--bw-button-padding: 19px;
 	--bw-button-padding-large: 23px;
+	/* Emboss, as if light falls on the button from above: a soft gradient over the
+	   button, and a thin light edge at the top that fades out along the sides. The
+	   outlined buttons only have a gradient. Pressed buttons are darker at the top. */
+	--bw-button-sheen: linear-gradient( rgba( 255, 255, 255, 0.24 ), rgba( 255, 255, 255, 0 ) 50%, rgba( 0, 0, 0, 0.12 ) );
+	--bw-button-sheen-pressed: linear-gradient( rgba( 0, 0, 0, 0.14 ), rgba( 0, 0, 0, 0 ) 60% );
+	--bw-button-sheen-outlined: linear-gradient( rgba( 255, 255, 255, 0.12 ), rgba( 255, 255, 255, 0.03 ) );
+	--bw-button-edge: rgba( 255, 255, 255, 0.5 );
 
 	/* Links and small accents: the button gold */
 	--bw-link: var( --bw-button );
@@ -363,8 +370,11 @@ div.cm-editor .cm-selectionBackground {
 .skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-corner-size: var( --bw-scoop-small );
+	--bw-emboss: var( --bw-button-sheen-outlined );
 	min-height: var( --bw-button-height );
 	padding-inline: var( --bw-button-padding );
+	background-image: var( --bw-emboss );
+	background-origin: border-box;
 }
 
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
@@ -385,10 +395,14 @@ div.cm-editor .cm-selectionBackground {
 	padding-inline: var( --bw-button-padding-large );
 }
 
-/* The thin line inside filled buttons: four straight pieces and four curves, 3px
-   from the edge, in a softer version of the text colour. It is a background,
-   because some of these buttons are input fields, which can't have a ::before. */
-.cdx-button--weight-primary:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-button-group * ) ),
+/* Filled buttons: a thin line inside, and the emboss under it. Both are backgrounds,
+   because some of these buttons are input fields, which can't have a ::before.
+   The line (--bw-inner-line) is four straight pieces and four curves, 3px from the
+   edge, in a softer version of the text colour. The emboss (--bw-emboss) is a light
+   edge in five pieces (top, two corners, two sides) and a gradient. A straight side,
+   where two buttons are joined, gets no light edge. Every list of positions and sizes
+   below ends with those of the emboss. */
+.skin-citizen .cdx-button--weight-primary:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-button-group * ) ),
 .oo-ui-flaggedElement-primary.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-buttonGroupWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-line-color: transparent;
 	--bw-inner-ink: color-mix( in srgb, currentColor 50%, transparent );
@@ -403,10 +417,26 @@ div.cm-editor .cm-selectionBackground {
 		radial-gradient( circle at calc( 100% + 3px ) -3px, var( --bw-inner-curve ) ),
 		radial-gradient( circle at -3px calc( 100% + 3px ), var( --bw-inner-curve ) ),
 		radial-gradient( circle at calc( 100% + 3px ) calc( 100% + 3px ), var( --bw-inner-curve ) );
-	background-image: var( --bw-inner-line );
-	background-origin: border-box;
+	--bw-emboss-sheen: var( --bw-button-sheen );
+	--bw-emboss-edge: var( --bw-button-edge );
+	--bw-emboss:
+		linear-gradient( var( --bw-emboss-edge ), var( --bw-emboss-edge ) ),
+		radial-gradient( circle at 0 0, transparent calc( var( --bw-left ) - 0.25px ), var( --bw-emboss-edge ) calc( var( --bw-left ) + 0.25px ) calc( var( --bw-left ) + 0.75px ), transparent calc( var( --bw-left ) + 1.25px ) ),
+		radial-gradient( circle at 100% 0, transparent calc( var( --bw-right ) - 0.25px ), var( --bw-emboss-edge ) calc( var( --bw-right ) + 0.25px ) calc( var( --bw-right ) + 0.75px ), transparent calc( var( --bw-right ) + 1.25px ) ),
+		linear-gradient( var( --bw-emboss-edge ), transparent ),
+		linear-gradient( var( --bw-emboss-edge ), transparent ),
+		var( --bw-emboss-sheen );
+	--bw-emboss-position: var( --bw-left ) 0, 0 0, 100% 0, 0 var( --bw-left ), 100% var( --bw-right ), 0 0;
+	--bw-emboss-size:
+		calc( 100% - var( --bw-left ) - var( --bw-right ) ) 1px,
+		calc( var( --bw-left ) + 1px ) calc( var( --bw-left ) + 1px ),
+		calc( var( --bw-right ) + 1px ) calc( var( --bw-right ) + 1px ),
+		min( 1px, var( --bw-left ) ) 50%,
+		min( 1px, var( --bw-right ) ) 50%,
+		100% 100%;
+	background-image: var( --bw-inner-line, none ), var( --bw-emboss );
 	background-repeat: no-repeat;
-	background-position: 50% 3px, 50% calc( 100% - 3px ), 3px 50%, calc( 100% - 3px ) 50%, 3px 3px, calc( 100% - 3px ) 3px, 3px calc( 100% - 3px ), calc( 100% - 3px ) calc( 100% - 3px );
+	background-position: 50% 3px, 50% calc( 100% - 3px ), 3px 50%, calc( 100% - 3px ) 50%, 3px 3px, calc( 100% - 3px ) 3px, 3px calc( 100% - 3px ), calc( 100% - 3px ) calc( 100% - 3px ), var( --bw-emboss-position );
 	background-size:
 		calc( 100% - 2 * var( --bw-inner-end ) ) 1px,
 		calc( 100% - 2 * var( --bw-inner-end ) ) 1px,
@@ -415,7 +445,8 @@ div.cm-editor .cm-selectionBackground {
 		var( --bw-corner ) var( --bw-corner ),
 		var( --bw-corner ) var( --bw-corner ),
 		var( --bw-corner ) var( --bw-corner ),
-		var( --bw-corner ) var( --bw-corner );
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-emboss-size );
 }
 
 /* "Edit" and "edit source" stand side by side at the top of a page: one shape in two
@@ -428,13 +459,14 @@ div.cm-editor .cm-selectionBackground {
 		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
 		radial-gradient( circle at -3px -3px, var( --bw-inner-curve ) ),
 		radial-gradient( circle at -3px calc( 100% + 3px ), var( --bw-inner-curve ) );
-	background-position: 100% 3px, 100% calc( 100% - 3px ), 3px 50%, 3px 3px, 3px calc( 100% - 3px );
+	background-position: 100% 3px, 100% calc( 100% - 3px ), 3px 50%, 3px 3px, 3px calc( 100% - 3px ), var( --bw-emboss-position );
 	background-size:
 		calc( 100% - var( --bw-inner-end ) ) 1px,
 		calc( 100% - var( --bw-inner-end ) ) 1px,
 		1px calc( 100% - 2 * var( --bw-inner-end ) ),
 		var( --bw-corner ) var( --bw-corner ),
-		var( --bw-corner ) var( --bw-corner );
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-emboss-size );
 }
 
 :is( #ca-edit, #ca-ve-edit ) + :is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary {
@@ -446,14 +478,27 @@ div.cm-editor .cm-selectionBackground {
 		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
 		radial-gradient( circle at calc( 100% + 3px ) -3px, var( --bw-inner-curve ) ),
 		radial-gradient( circle at calc( 100% + 3px ) calc( 100% + 3px ), var( --bw-inner-curve ) );
-	background-position: 0 3px, 0 calc( 100% - 3px ), 0 50%, calc( 100% - 3px ) 50%, calc( 100% - 3px ) 3px, calc( 100% - 3px ) calc( 100% - 3px );
+	background-position: 0 3px, 0 calc( 100% - 3px ), 0 50%, calc( 100% - 3px ) 50%, calc( 100% - 3px ) 3px, calc( 100% - 3px ) calc( 100% - 3px ), var( --bw-emboss-position );
 	background-size:
 		calc( 100% - var( --bw-inner-end ) ) 1px,
 		calc( 100% - var( --bw-inner-end ) ) 1px,
 		1px calc( 100% - 8px ),
 		1px calc( 100% - 2 * var( --bw-inner-end ) ),
 		var( --bw-corner ) var( --bw-corner ),
-		var( --bw-corner ) var( --bw-corner );
+		var( --bw-corner ) var( --bw-corner ),
+		var( --bw-emboss-size );
+}
+
+/* Pressed buttons, and buttons that can't be used */
+.cdx-button--weight-primary:is( :active, .cdx-button--is-active ),
+.oo-ui-flaggedElement-primary.oo-ui-buttonElement-framed.oo-ui-labelElement > .oo-ui-buttonElement-button:active {
+	--bw-emboss-sheen: var( --bw-button-sheen-pressed );
+	--bw-emboss-edge: transparent;
+}
+
+.skin-citizen .cdx-button:is( :disabled, .cdx-button--fake-button--disabled ),
+.oo-ui-buttonElement-framed.oo-ui-widget-disabled > .oo-ui-buttonElement-button {
+	--bw-emboss: none !important;
 }
 
 /* Image viewer, opened by clicking a picture. While the bar at the bottom is closed,
@@ -468,6 +513,7 @@ div.cm-editor .cm-selectionBackground {
 	border-color: var( --bw-button-outline ) !important;
 	--bw-line-color: var( --bw-button-outline );
 	--bw-inner-line: initial;
+	--bw-emboss: var( --bw-button-sheen-outlined );
 	background-position: 0 0;
 	background-size: auto;
 }
@@ -1237,7 +1283,7 @@ li.gallerybox div.thumb {
 				radial-gradient( circle at 100% 0, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 0 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) ),
 				radial-gradient( circle at 100% 100%, var( --bw-line ) calc( var( --bw-corner ) + 0.5px ), transparent calc( var( --bw-corner ) + 1px ) );
-			background-image: var( --bw-inner-line, var( --bw-corner-lines ) );
+			background-image: var( --bw-inner-line, var( --bw-corner-lines ) ), var( --bw-emboss, none );
 			background-origin: border-box;
 			mask:
 				radial-gradient( circle at 0 0, transparent calc( var( --bw-left ) - 0.5px ), #000 var( --bw-left ) ),

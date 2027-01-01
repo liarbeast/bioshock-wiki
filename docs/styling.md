@@ -124,6 +124,8 @@ There are three kinds, all with the small curved-in corners of the popups:
 
 The colours, the height and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
 
+Buttons have a subtle emboss, as if light falls on them from above: a soft gradient, and on primary buttons also a thin light edge along the top. Pressed primary buttons are darker at the top, and buttons that can't be used stay flat. Its strength is set by `--bw-button-sheen`, `--bw-button-sheen-pressed`, `--bw-button-sheen-outlined` and `--bw-button-edge` at the top of `Citizen.css`.
+
 The two edit buttons at the top of a page form one shape, with curved-in corners only on the outside. Other boxes can be joined the same way: `--bw-corner-left: 0px` or `--bw-corner-right: 0px` makes that side straight.
 
 Small buttons, buttons that are only an icon, and buttons joined to a field or to each other keep the skin's own shape. The list of these exceptions is in `Citizen.css` in two places that must stay the same: "All buttons with a text" and "Scooped corners".
