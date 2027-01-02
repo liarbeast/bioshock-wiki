@@ -124,9 +124,11 @@ There are three kinds, all with the small curved-in corners of the popups:
 
 The colours, the height and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
 
-The two edit buttons at the top of a page form one shape, with curved-in corners only on the outside. Other boxes can be joined the same way: `--bw-corner-left: 0px` or `--bw-corner-right: 0px` makes that side straight.
+The buttons at the top of a page (history, edit, edit source, view source, page, discussion) all look the same: an icon and grey text, with a soft background on hover. The skin makes the edit buttons main buttons and joins them into one shape; `Citizen.css` undoes that under "Edit" and "Edit source".
 
-Small buttons, buttons that are only an icon, and buttons joined to a field or to each other keep the skin's own shape. The list of these exceptions is in `Citizen.css` in two places that must stay the same: "All buttons with a text" and "Scooped corners".
+To join two boxes into one shape, use `--bw-corner-left: 0px` or `--bw-corner-right: 0px`, which makes that side straight.
+
+Small buttons, buttons that are only an icon, the buttons at the top of a page, and buttons joined to a field or to each other keep the skin's own shape. The list of these exceptions is in `Citizen.css` in two places that must stay the same: "All buttons with a text" and "Scooped corners".
 
 ### Image viewer
 

@@ -359,8 +359,9 @@ div.cm-editor .cm-selectionBackground {
 /* All buttons with a text: small curved-in corners and room beside the text. The
    corners themselves are drawn by "Scooped corners" further down, which has the same
    two selectors: change both. Left alone are buttons that are only an icon, small
-   ones, ones joined to a field or to each other, and the skin's own menus and tabs. */
-.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
+   ones, ones joined to a field or to each other, the buttons at the top of a page,
+   and the skin's own menus and tabs. */
+.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ), .citizen-page-actions * ) ),
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-corner-size: var( --bw-scoop-small );
 	min-height: var( --bw-button-height );
@@ -371,15 +372,7 @@ div.cm-editor .cm-selectionBackground {
 	padding-block: calc( ( var( --bw-button-height ) - 2px - 1.42857143em ) / 2 );
 }
 
-/* The skin rounds the buttons at the top of a page itself */
-@supports ( corner-shape: scoop ) {
-	:is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary,
-	.citizen-page-actions__tabs > .mw-portlet li > .cdx-button--weight-primary {
-		border-radius: var( --bw-left ) var( --bw-right ) var( --bw-right ) var( --bw-left );
-	}
-}
-
-.skin-citizen .cdx-button--size-large:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ) {
+.skin-citizen .cdx-button--size-large:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ), .citizen-page-actions * ) ) {
 	--bw-corner-size: var( --bw-scoop-medium );
 	min-height: var( --bw-button-height-large );
 	padding-inline: var( --bw-button-padding-large );
@@ -388,7 +381,7 @@ div.cm-editor .cm-selectionBackground {
 /* The thin line inside filled buttons: four straight pieces and four curves, 3px
    from the edge, in a softer version of the text colour. It is a background,
    because some of these buttons are input fields, which can't have a ::before. */
-.cdx-button--weight-primary:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-button-group * ) ),
+.cdx-button--weight-primary:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-button-group *, .citizen-page-actions * ) ),
 .oo-ui-flaggedElement-primary.oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-buttonGroupWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-line-color: transparent;
 	--bw-inner-ink: color-mix( in srgb, currentColor 50%, transparent );
@@ -418,42 +411,31 @@ div.cm-editor .cm-selectionBackground {
 		var( --bw-corner ) var( --bw-corner );
 }
 
-/* "Edit" and "edit source" stand side by side at the top of a page: one shape in two
-   halves. Where they meet, the corners are straight and one thin line divides them. */
-:is( #ca-edit, #ca-ve-edit ):has( + :is( #ca-edit, #ca-ve-edit ) ) > .cdx-button--weight-primary {
-	--bw-corner-right: 0px;
-	--bw-inner-line:
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		radial-gradient( circle at -3px -3px, var( --bw-inner-curve ) ),
-		radial-gradient( circle at -3px calc( 100% + 3px ), var( --bw-inner-curve ) );
-	background-position: 100% 3px, 100% calc( 100% - 3px ), 3px 50%, 3px 3px, 3px calc( 100% - 3px );
-	background-size:
-		calc( 100% - var( --bw-inner-end ) ) 1px,
-		calc( 100% - var( --bw-inner-end ) ) 1px,
-		1px calc( 100% - 2 * var( --bw-inner-end ) ),
-		var( --bw-corner ) var( --bw-corner ),
-		var( --bw-corner ) var( --bw-corner );
+/* "Edit" and "Edit source" at the top of a page: plain, like the buttons beside them.
+   The skin makes them main buttons and joins them into one, so undo both here. */
+:is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary {
+	--color-inverted-fixed: var( --color-neutral );
+	--background-color-progressive: transparent;
+	--background-color-progressive--hover: var( --bw-hover );
+	--background-color-progressive--active: var( --bw-active );
+	--box-shadow-color-inverted: transparent;
 }
 
-:is( #ca-edit, #ca-ve-edit ) + :is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary {
-	--bw-corner-left: 0px;
-	--bw-inner-line:
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		linear-gradient( var( --bw-inner-ink ), var( --bw-inner-ink ) ),
-		radial-gradient( circle at calc( 100% + 3px ) -3px, var( --bw-inner-curve ) ),
-		radial-gradient( circle at calc( 100% + 3px ) calc( 100% + 3px ), var( --bw-inner-curve ) );
-	background-position: 0 3px, 0 calc( 100% - 3px ), 0 50%, calc( 100% - 3px ) 50%, calc( 100% - 3px ) 3px, calc( 100% - 3px ) calc( 100% - 3px );
-	background-size:
-		calc( 100% - var( --bw-inner-end ) ) 1px,
-		calc( 100% - var( --bw-inner-end ) ) 1px,
-		1px calc( 100% - 8px ),
-		1px calc( 100% - 2 * var( --bw-inner-end ) ),
-		var( --bw-corner ) var( --bw-corner ),
-		var( --bw-corner ) var( --bw-corner );
+:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged {
+	margin-left: 0;
+}
+
+:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged > a {
+	font-size: inherit;
+	border-left-color: transparent;
+	border-radius: var( --border-radius-medium );
+}
+
+/* On wide screens these buttons show their text, so leave room beside the icon */
+@media screen and ( min-width: 1120px ) {
+	:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged > a {
+		gap: var( --space-xs );
+	}
 }
 
 /* Image viewer, opened by clicking a picture. While the bar at the bottom is closed,
@@ -1215,7 +1197,7 @@ li.gallerybox div.thumb {
 .bw-notice,
 .bw-panel,
 .bw-tile,
-.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ) ) ),
+.skin-citizen .cdx-button:where( :not( .cdx-button--icon-only, .cdx-button--size-small, .cdx-toggle-button, .cdx-button-group *, .cdx-search-input__end-button, .cdx-button--weight-quiet:not( .mw-body-content *, .cdx-dialog * ), .citizen-page-actions * ) ),
 .oo-ui-buttonElement-framed.oo-ui-labelElement:where( :not( .oo-ui-iconElement, .oo-ui-indicatorElement, .oo-ui-buttonGroupWidget *, .oo-ui-buttonSelectWidget * ) ) > .oo-ui-buttonElement-button {
 	--bw-corner: var( --bw-corner-size, var( --bw-scoop ) );
 	--bw-left: var( --bw-corner-left, var( --bw-corner ) );
