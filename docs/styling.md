@@ -124,7 +124,7 @@ There are three kinds, all with the small curved-in corners of the popups:
 
 The colours, the height and the space beside the text are the `--bw-button` lines at the top of `Citizen.css`. Normal buttons use `--bw-scoop-small` for their corners and large ones `--bw-scoop-medium`. The inner line is drawn as a background, because some buttons in the editor are input fields, which can't have a `::before`.
 
-The buttons at the top of a page (history, edit, edit source, view source, page, discussion) all look the same: an icon and grey text, with a soft background on hover. The skin makes the edit buttons main buttons and joins them into one shape; `Citizen.css` undoes that under "Edit" and "Edit source".
+The buttons at the top of a page (history, edit, view source, page, discussion) all look the same: an icon and grey text, with a soft background on hover. The skin makes the edit button a main button; `Citizen.css` undoes that.
 
 To join two boxes into one shape, use `--bw-corner-left: 0px` or `--bw-corner-right: 0px`, which makes that side straight.
 
@@ -136,7 +136,7 @@ Clicking a picture opens it on a black background, with a bar at the bottom. "Mo
 
 ### Edit icons
 
-Section headings only show the pencil (visual editor), not the source editor's [[ ]] icon. To edit the source, switch inside the visual editor or use the button at the top of the page. Pages without the visual editor, such as templates and talk pages, keep their source link.
+Section headings only show the pencil (visual editor), not the source editor's [[ ]] icon. The top of the page only shows "Edit", not "Edit source". To edit the source, switch inside the visual editor. Pages without the visual editor, such as templates and talk pages, keep their source links and button.
 
 ### Links
 
