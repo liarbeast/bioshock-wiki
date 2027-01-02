@@ -411,8 +411,8 @@ div.cm-editor .cm-selectionBackground {
 		var( --bw-corner ) var( --bw-corner );
 }
 
-/* "Edit" and "Edit source" at the top of a page: plain, like the buttons beside them.
-   The skin makes them main buttons and joins them into one, so undo both here. */
+/* "Edit" at the top of a page: plain, like the buttons beside it. The skin makes it a
+   main button, so undo that here. */
 :is( #ca-edit, #ca-ve-edit ) > .cdx-button--weight-primary {
 	--color-inverted-fixed: var( --color-neutral );
 	--background-color-progressive: transparent;
@@ -421,21 +421,17 @@ div.cm-editor .cm-selectionBackground {
 	--box-shadow-color-inverted: transparent;
 }
 
-:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged {
-	margin-left: 0;
+/* No "Edit source" beside "Edit", also not in the bar that stays on top while
+   scrolling. Pages without the visual editor, such as templates and talk pages, keep
+   it: there it is the only edit button. */
+#ca-edit.citizen-ve-edit-merged,
+body:has( #ca-ve-edit ) #ca-edit-sticky-header {
+	display: none;
 }
 
-:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged > a {
-	font-size: inherit;
-	border-left-color: transparent;
+/* The skin joins "Edit" to the hidden button, with straight corners on that side */
+#ca-ve-edit.citizen-ve-edit-merged > a {
 	border-radius: var( --border-radius-medium );
-}
-
-/* On wide screens these buttons show their text, so leave room beside the icon */
-@media screen and ( min-width: 1120px ) {
-	:is( #ca-edit, #ca-ve-edit ).citizen-ve-edit-merged > a {
-		gap: var( --space-xs );
-	}
 }
 
 /* Image viewer, opened by clicking a picture. While the bar at the bottom is closed,
